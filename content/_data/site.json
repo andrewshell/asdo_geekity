@@ -6,7 +6,6 @@
   "locale": "en-US",
   "timezone": "America/Chicago",
   "author": "andrew",
-  "postsPage": "essays",
   "postsPerPage": 10,
   "feedSize": 10,
   "contentSignalSearch": "yes",

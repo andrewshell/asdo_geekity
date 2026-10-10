@@ -40,6 +40,7 @@ import { uploadPath, uploadReferences } from './validate.mjs';
 
 const CONTACT_PAGE = 'pages/contact.md';
 const SEARCH_PAGE_ID = 183;
+const ESSAYS_PAGE_ID = 180;
 const MEDIA_PATH = '_data/media.json';
 /** 11ty notes that never reached WordPress, restored as draft pages (Andrew, 2026-10-10). */
 const DRAFT_NOTES = ['how-to-docker-caddy'];
@@ -59,6 +60,10 @@ const TRANSFORMS = [
   },
   function retireSearchPage(item) {
     if (item.wpId === SEARCH_PAGE_ID) item.doc.front.draft = true;
+  },
+  // asdo-theme drew /essays/ as every post grouped by month, which is core's archive page.
+  function essaysArchive(item) {
+    if (item.wpId === ESSAYS_PAGE_ID) item.doc.front.archive = true;
   },
   function eleventyFrontMatter(item, context) {
     if (item.eleventy === undefined) return;
