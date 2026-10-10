@@ -11,7 +11,7 @@ canonical_href: https://andrewshell.substack.com/p/think-you-cant-turn-it-around
 enclosure:
   url: /uploads/2025/02/turn-it-around-in-40s.mp3
   type: audio/mp3
-  length: 3000000
+  length: 3176085
 ---
 
 In September, I stepped on the scale, and I felt like I would puke. I clocked in at 307.1 lbs, an all-time high.

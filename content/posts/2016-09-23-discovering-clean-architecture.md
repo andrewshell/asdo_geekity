@@ -14,7 +14,7 @@ Several years ago I came across the following video. It was a keynote from a Rub
 
 https://www.youtube.com/watch?v=WpkDN78P884
 
-[![UML Diagram](/uploads/2016/09/architecture-uml-2x.png)](/uploads/2015/12/architecture-uml.pdf)
+[![UML Diagram](/uploads/2015/12/architecture-uml-2x.png)](/uploads/2015/12/architecture-uml.pdf)
 
 Watching this opened my eyes. The idea that the framework is a delivery mechanism and not your app was completely new to me. I had been working on an app that I built using [Kohana](https://kohanaframework.org/) which was getting really hard to maintain.
 

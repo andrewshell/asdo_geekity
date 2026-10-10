@@ -11,7 +11,7 @@ canonical_href: https://andrewshell.substack.com/p/how-im-deciding-which-project
 enclosure:
   url: /uploads/2025/03/shell-framework.mp3
   type: audio/mp3
-  length: 5700000
+  length: 5993548
 ---
 
 I’m overwhelmed, tired, and not getting anything done.

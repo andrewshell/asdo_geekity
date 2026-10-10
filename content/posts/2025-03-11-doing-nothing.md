@@ -11,7 +11,7 @@ canonical_href: https://andrewshell.substack.com/p/the-discipline-of-doing-nothi
 enclosure:
   url: /uploads/2025/03/doing-nothing.mp3
   type: audio/mp3
-  length: 7700000
+  length: 7709592
 ---
 
 The trail was covered in ice. Where people had walked, the snow was compacted and slick, and I was heading downhill over a lot of rocks. It’s easier to be present when you’re just trying not to slip and crack your head open.

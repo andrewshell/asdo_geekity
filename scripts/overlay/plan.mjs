@@ -5,13 +5,12 @@ import {
   d1Rows,
   eleventyBody,
   eleventyCopy,
-  eleventyShortcodes,
   followLegacyLink,
   isoDate,
   localDay,
 } from './eleventy.mjs';
-import { relativizeSiteLinks, rewriteLinks, textOutsideCode } from './rewrite.mjs';
-import { markdownText } from './text.mjs';
+import { rewriteLinks, siteRelative, textOutsideCode } from './rewrite.mjs';
+import { markdownText, sameLinks } from './text.mjs';
 import { uploadPath, uploadReferences } from './validate.mjs';
 
 /**
@@ -34,9 +33,9 @@ import { uploadPath, uploadReferences } from './validate.mjs';
  *   notes: string[],
  * }} Item
  * @typedef {{ path: string, text: string, swapped: boolean }} Write
- * @typedef {{ wpId: number, title: string, path: string, permalink: string,
- *   wordpress: Text, eleventy: Text, codeAlsoDiffers: boolean }} ProseDiff
- * @typedef {{ writes: Write[], rows: string[][], diffs: ProseDiff[], failures: string[], unmatched: string[] }} Plan
+ * @typedef {{ wpId: number, title: string, path: string, permalink: string, match: 'prose-diff' | 'link-diff',
+ *   wordpress: Text, eleventy: Text, codeAlsoDiffers: boolean }} BodyDiff
+ * @typedef {{ writes: Write[], rows: string[][], diffs: BodyDiff[], failures: string[], unmatched: string[] }} Plan
  */
 
 const CONTACT_PAGE = 'pages/contact.md';
@@ -65,34 +64,21 @@ const TRANSFORMS = [
       item.doc.front,
       carryOver(item.eleventy, {
         upload: (url) => {
-          const relative = url.replace(/^https?:\/\/(?:blog\.)?andrewshell\.org(?=\/uploads\/)/, '');
+          const relative = context.upload(url.replace(/^https?:\/\/(?:blog\.)?andrewshell\.org(?=\/uploads\/)/, ''));
           context.assets.ensure(uploadPath(relative));
           return relative;
         },
+        bytes: (url) => context.assets.size(uploadPath(url)),
         alt: (url, alt) => context.addAlt(item, uploadPath(url), alt),
         note: (text) => item.notes.push(text),
       }),
     );
-    const enclosure = item.doc.front.enclosure;
-    if (enclosure !== undefined) {
-      const bytes = context.assets.size(uploadPath(enclosure.url));
-      if (bytes !== enclosure.length) item.notes.push(`enclosure length ${enclosure.length} but the file is ${bytes} bytes`);
-    }
-  },
-  function legacyEssayLinks(item, context) {
-    if (item.decision.source === '11ty') return;
-    item.doc.body = rewriteLinks(item.doc.body, (url) =>
-      followLegacyLink(context.sources, url, 'wordpress', { note: (text) => item.notes.push(text) }),
-    );
-  },
-  function rootRelativeLinks(item) {
-    item.doc.body = relativizeSiteLinks(item.doc.body);
   },
 ];
 
 /**
  * @typedef {{ sources: Sources, assets: Assets, media: Record<string, { alt: string }>,
- *   addAlt: (item: Item, path: string, alt: string) => void }} Context
+ *   addAlt: (item: Item, path: string, alt: string) => void, upload: (url: string) => string }} Context
  */
 
 /**
@@ -113,9 +99,14 @@ export function buildPlan(sources, content, assets) {
       if (media[path] === undefined) media[path] = { alt };
       else if (media[path].alt !== alt) item.notes.push(`media.json already has alt for ${path}: ${media[path].alt}`);
     },
+    upload(url) {
+      const path = uploadPath(url);
+      const resolved = assets.resolve(path);
+      return resolved === path ? url : `/uploads/${resolved}`;
+    },
   };
 
-  const items = [...importedItems(sources, content, failures), ...d1Items(sources)];
+  const items = [...importedItems(context, content, failures), ...d1Items(sources)];
   for (const item of items) {
     item.doc.body = chosenBody(item, context, failures);
     for (const transform of TRANSFORMS) transform(item, context);
@@ -148,12 +139,13 @@ export function buildPlan(sources, content, assets) {
     .filter((doc) => !matched.has(doc))
     .map((doc) => `${doc.kind}/${doc.file}`);
   const diffs = items.flatMap((item) =>
-    item.decision.source === 'wordpress' && item.decision.match === 'prose-diff'
+    item.decision.source === 'wordpress' && item.decision.match !== 'override'
       ? [{
           wpId: /** @type {number} */ (item.wpId),
           title: String(item.doc.front.title ?? ''),
           path: item.path,
           permalink: String(item.doc.front.permalink),
+          match: item.decision.match,
           wordpress: item.comparison.wordpressText,
           eleventy: item.comparison.eleventyText,
           codeAlsoDiffers: item.decision.codeAlsoDiffers,
@@ -180,21 +172,37 @@ function chosenBody(item, context, failures) {
   const note = (text) => item.notes.push(text);
   if (decision.source === '11ty') {
     return eleventyBody(context.sources, /** @type {EleventyDoc} */ (item.eleventy), {
-      placeImage: (doc, url) => placeImage(context.assets, doc, url),
+      placeImage: (doc, url) => placeImage(context.assets.place, doc, url),
+      upload: context.upload,
       note,
       fail: (text) => failures.push(text),
     });
   }
   if (comparison?.wordpress.kind === 'markdown' && decision.source !== 'importer') {
-    return rewriteLinks(comparison.wordpress.markdown, uploadsUrl);
+    return wordpressLinks(context.sources, comparison.wordpress.markdown, note);
   }
-  if (comparison !== undefined && markdownText(item.doc.body).prose !== comparison.wordpressText.prose) {
+  const body = wordpressLinks(context.sources, item.doc.body, note);
+  // Links count too: a body swapped for a link-diff item has the same prose.
+  const held = markdownText(body);
+  if (comparison !== undefined && (held.prose !== comparison.wordpressText.prose || !sameLinks(held, comparison.wordpressText))) {
     failures.push(
       `${item.path} no longer holds the importer's body (an earlier overlay run swapped it). ` +
         'Delete the file, rerun the import, then rerun the overlay.',
     );
   }
-  return item.doc.body;
+  return body;
+}
+
+/**
+ * A WordPress body's links as the overlay writes them: uploads at their
+ * original file, 11ty essay links at their final URL, site links root-relative.
+ */
+function wordpressLinks(sources, body, note) {
+  return rewriteLinks(body, (url) => {
+    const upload = uploadsUrl(url) ?? url;
+    const moved = followLegacyLink(sources, upload, 'wordpress', { note }) ?? upload;
+    return siteRelative(moved) ?? moved;
+  });
 }
 
 /** HTML element names outside code, for the report. */
@@ -209,14 +217,21 @@ function decisionNotes(item) {
   if (decision.source !== 'wordpress') return [];
   const body = comparison?.wordpress.kind === 'markdown' ? 'Jetpack Markdown body' : "importer's body";
   if (decision.match === 'override') return [`override to WordPress: ${body}`];
+  if (decision.match === 'link-diff') {
+    return [
+      `link destinations differ from 11ty: ${body}, see overlay-diffs.md`,
+      ...(decision.codeAlsoDiffers ? ['code also differs'] : []),
+    ];
+  }
   return [
     `prose differs from 11ty: ${body}, see overlay-diffs.md`,
     ...(decision.codeAlsoDiffers ? ['code also differs: probably WordPress prose with 11ty code, a hand merge'] : []),
   ];
 }
 
-/** @returns {Item[]} */
-function importedItems(sources, content, failures) {
+/** @param {Context} context @returns {Item[]} */
+function importedItems(context, content, failures) {
+  const { sources } = context;
   const idByPath = new Map([...sources.pathById].map(([id, path]) => [path, id]));
   return [...content.files].flatMap(([path, text]) => {
     const wpId = idByPath.get(path);
@@ -231,10 +246,23 @@ function importedItems(sources, content, failures) {
     const item = { path, wpId, origin: 'import', doc, eleventy, comparison: undefined, decision: { source: 'importer' }, notes: [] };
     if (eleventy === undefined && !sources.filtered.has(wpId)) return [item];
     const wordpress = wordpressBody(sources, wpId);
+    // Both sides with the link rewrites their written body would get, but
+    // without placing anything: the item may not take the 11ty body.
+    const ignore = () => {};
     const comparison = {
       wordpress,
-      wordpressText: wordpressText(wordpress),
-      eleventyText: eleventy === undefined ? undefined : markdownText(eleventyShortcodes(eleventy, () => {})),
+      wordpressText: wordpressText(wordpress, (body) => wordpressLinks(sources, body, ignore)),
+      eleventyText:
+        eleventy === undefined
+          ? undefined
+          : markdownText(
+              eleventyBody(sources, eleventy, {
+                placeImage: (doc, url) => placeImage((source, path) => `/uploads/${context.assets.locate(source, path)}`, doc, url),
+                upload: context.upload,
+                note: ignore,
+                fail: ignore,
+              }),
+            ),
     };
     item.comparison = comparison;
     item.decision = decideBody({ wordpress, wordpressText: comparison.wordpressText, eleventy: comparison.eleventyText, override });
@@ -276,12 +304,15 @@ function d1Items(sources) {
 
 const IMAGE_FOLDERS = /^(?:(img)|\/(essays|notes)\/img)\/([^/?#]+)$/;
 
-/** Moves an 11ty `img/` image under /uploads/ by the document's month. */
-function placeImage(assets, doc, url) {
+/**
+ * Moves an 11ty `img/` image under /uploads/ by the document's month.
+ * @param {(source: string, path: string) => string} place
+ */
+function placeImage(place, doc, url) {
   const match = url.match(IMAGE_FOLDERS);
   if (match === null) return undefined;
   const kind = match[2] ?? doc.kind;
   const file = decodeURIComponent(match[3]);
   const month = localDay(doc.front.date).slice(0, 7).replace('-', '/');
-  return assets.place(`${doc.root}/content/${kind}/img/${file}`, `${month}/${file}`);
+  return place(`${doc.root}/content/${kind}/img/${file}`, `${month}/${file}`);
 }

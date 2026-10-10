@@ -3,7 +3,7 @@
  * is, the D1 drafts that never reached WordPress, and turning an 11ty body
  * and its front matter into what Geekity reads.
  */
-import { mapOutsideCode, rewriteLinks } from './rewrite.mjs';
+import { mapOutsideCode, rewriteLinks, siteRelative } from './rewrite.mjs';
 
 const BLOG_ESSAY_GUID = 'https://blog.andrewshell.org/essays/';
 // Posts that came over from 11ty without a blog.andrewshell.org guid.
@@ -116,15 +116,21 @@ export function eleventyShortcodes(doc, fail) {
 
 /**
  * An 11ty body as Geekity markdown: shortcodes as above, 11ty-era links
- * pointing at their final URLs, and `img/` images moved under /uploads/.
+ * pointing at their final URLs, site links root-relative, and `img/` images
+ * moved under /uploads/.
  * @param {Sources} sources
  * @param {EleventyDoc} doc
- * @param {{ placeImage: (doc: EleventyDoc, url: string) => string | undefined, note: (text: string) => void, fail: (text: string) => void }} context
+ * @param {{ placeImage: (doc: EleventyDoc, url: string) => string | undefined, upload: (url: string) => string,
+ *   note: (text: string) => void, fail: (text: string) => void }} context
  */
 export function eleventyBody(sources, doc, context) {
-  return rewriteLinks(eleventyShortcodes(doc, context.fail), (url) =>
-    context.placeImage(doc, url) ?? followLegacyLink(sources, url, 'eleventy', context),
-  );
+  return rewriteLinks(eleventyShortcodes(doc, context.fail), (url) => {
+    const image = context.placeImage(doc, url);
+    if (image !== undefined) return image;
+    const moved = followLegacyLink(sources, url, 'eleventy', context) ?? url;
+    const relative = siteRelative(moved) ?? moved;
+    return relative.startsWith('/uploads/') ? context.upload(relative) : relative;
+  });
 }
 
 /** Rewrites one link through {@link legacyLink}, noting what can't be resolved. */
@@ -143,7 +149,8 @@ export function followLegacyLink(sources, url, body, context) {
  * The 11ty front matter keys Geekity reads, mapped to its names; the rest are
  * reported so nothing is dropped silently.
  * @param {EleventyDoc} doc
- * @param {{ upload: (url: string) => string, alt: (path: string, alt: string) => void, note: (text: string) => void }} context
+ * @param {{ upload: (url: string) => string, bytes: (url: string) => number | undefined,
+ *   alt: (path: string, alt: string) => void, note: (text: string) => void }} context
  */
 export function carryOver(doc, context) {
   const front = doc.front;
@@ -152,7 +159,10 @@ export function carryOver(doc, context) {
   if (front.canonical_name !== undefined) context.note(`canonical_name dropped: ${front.canonical_name}`);
   if (front.enclosure !== undefined) {
     const { url, size, type } = /** @type {Record<string, string>} */ (front.enclosure);
-    carried.enclosure = { url: context.upload(url), type, length: Number(size) };
+    const upload = context.upload(url);
+    const bytes = context.bytes(upload);
+    if (bytes !== Number(size)) context.note(`11ty enclosure size ${size} but the file is ${bytes} bytes`);
+    carried.enclosure = { url: upload, type, length: bytes ?? Number(size) };
     if (type === 'audio/mp3') context.note('enclosure type audio/mp3 is non-standard');
   }
   if (typeof front.image === 'string') {

@@ -10,7 +10,7 @@ guid: https://blog.andrewshell.org/essays/understanding-javascript-object-refere
 migrated: true
 ---
 
-Today I was in a class learning about [Kinvey](https://www.progress.com/kinvey) and my instructor was stuck on a problem in a node.js app he was working on.
+Today I was in a class learning about [Kinvey](https://web.archive.org/web/20190818184400/https://www.progress.com/kinvey) and my instructor was stuck on a problem in a node.js app he was working on.
 
 He wanted to use `map` on an array of rows but pass an additional parameter to the callback.
 

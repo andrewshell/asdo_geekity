@@ -63,8 +63,3 @@ export function siteRelative(url) {
   if (match === null) return undefined;
   return match[1] ?? '/';
 }
-
-/** Any link to the site itself, made root-relative. */
-export function relativizeSiteLinks(source) {
-  return rewriteLinks(source, siteRelative);
-}

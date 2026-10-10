@@ -1,17 +1,17 @@
 /**
  * D2: which body an item keeps. The 11ty markdown wins when it still says
- * what WordPress says; WordPress wins when the prose moved on, and Andrew
- * reviews the word diff.
+ * what WordPress says and links where WordPress links; WordPress wins when
+ * the prose or a link destination moved on, and Andrew reviews the diff.
  */
 import { mapFences } from './rewrite.mjs';
-import { decodeEntities, htmlText, markdownText, sameCode } from './text.mjs';
+import { decodeEntities, htmlText, markdownText, sameCode, sameLinks } from './text.mjs';
 
 /**
  * @typedef {import('./text.mjs').Text} Text
  * @typedef {{ source: 'importer' }
  *   | { source: 'filtered' }
  *   | { source: '11ty', match: 'text' | 'code-only' | 'override' | 'draft' }
- *   | { source: 'wordpress', match: 'prose-diff', codeAlsoDiffers: boolean }
+ *   | { source: 'wordpress', match: 'prose-diff' | 'link-diff', codeAlsoDiffers: boolean }
  *   | { source: 'wordpress', match: 'override' }} BodyDecision
  * @typedef {{ kind: 'markdown', markdown: string } | { kind: 'html', html: string }} WordPressBody
  */
@@ -37,9 +37,13 @@ export function wordpressBody(sources, wpId) {
   return { kind: 'html', html: /** @type {import('./sources.mjs').WxrItem} */ (sources.wxr.get(wpId)).html };
 }
 
-/** @param {WordPressBody} body @returns {Text} */
-export function wordpressText(body) {
-  return body.kind === 'markdown' ? markdownText(body.markdown) : htmlText(body.html);
+/**
+ * @param {WordPressBody} body
+ * @param {(source: string) => string} rewriteLinks the link rewrites the written body gets
+ * @returns {Text}
+ */
+export function wordpressText(body, rewriteLinks) {
+  return body.kind === 'markdown' ? markdownText(rewriteLinks(body.markdown)) : htmlText(rewriteLinks(body.html));
 }
 
 /**
@@ -52,17 +56,18 @@ export function decideBody({ wordpress, eleventy, override, wordpressText: wp })
   if (override === '11ty') return { source: '11ty', match: 'override' };
   if (override === 'wordpress') return { source: 'wordpress', match: 'override' };
   const codeEqual = sameCode(wp, eleventy);
-  if (wp.prose === eleventy.prose) return { source: '11ty', match: codeEqual ? 'text' : 'code-only' };
-  return { source: 'wordpress', match: 'prose-diff', codeAlsoDiffers: !codeEqual };
+  if (wp.prose !== eleventy.prose) return { source: 'wordpress', match: 'prose-diff', codeAlsoDiffers: !codeEqual };
+  if (!sameLinks(wp, eleventy)) return { source: 'wordpress', match: 'link-diff', codeAlsoDiffers: !codeEqual };
+  return { source: '11ty', match: codeEqual ? 'text' : 'code-only' };
 }
 
 /**
- * `wp-content/uploads` links, on the site or on staging, as `/uploads/` paths
+ * `wp-content/uploads` links, on the site, on staging or root-relative, as `/uploads/` paths
  * to the original file rather than a resized variant. Validation fails the run
  * if that original is not in content/uploads.
  */
 export function uploadsUrl(url) {
-  const match = url.match(/^https?:\/\/(?:staging\.)?andrewshell\.org\/wp-content\/uploads\/([^?#]+)/i);
+  const match = url.match(/^(?:https?:\/\/(?:staging\.)?andrewshell\.org)?\/wp-content\/uploads\/([^?#]+)/i);
   if (match === null) return undefined;
   return `/uploads/${match[1].replace(/-(?:\d+x\d+|scaled)(?=\.\w+$)/, '')}`;
 }

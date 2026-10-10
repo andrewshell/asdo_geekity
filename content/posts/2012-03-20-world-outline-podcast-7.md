@@ -16,4 +16,6 @@ enclosure:
 
 Yesterday on the [World Outline Podcast](http://podcast.worldoutline.org/) with [Dave Winer](http://scripting.com/) and [Adam Curry](http://curry.com/) they mentioned me and my projects [RT Proxy](/2012/03/rt-proxy/) and [TwitOPML](/2011/04/shipping-is-scary/).
 
-If you're interested in listening you can hear the [clip](/uploads/2012/03/worldoutline1.mp3) or the [entire episode](http://adam.curry.com/2012/03/19/wop720120319final.mp3).
+<!--more-->
+
+If you're interested in listening you can hear the [clip](/uploads/2012/03/worldoutline1.mp3) or the [entire episode](/uploads/2012/03/wop720120319final.mp3).

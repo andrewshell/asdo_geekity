@@ -9,19 +9,21 @@ export function renderMarkdown(source) {
   return markdown.render(source);
 }
 
-/** @typedef {{ prose: string, code: string[] }} Text */
+/** @typedef {{ prose: string, code: string[], links: string[] }} Text */
 
 const BLOCK_TAGS =
   'address|article|aside|blockquote|br|dd|div|dl|dt|figcaption|figure|footer|h[1-6]|header|hr|li|ol|p|section|table|tbody|td|tfoot|th|thead|tr|ul';
 
 /**
- * What a reader reads in a rendered body: its prose, and its code blocks
- * separately, so a body whose prose matches can still be told apart by its code.
- * Link targets, markup and typography are not text; video embeds are a token.
+ * What a reader reads in a rendered body: its prose, its code blocks, and
+ * where its links and images point, each kept apart so a body whose prose
+ * matches can still be told apart by its code or its links. Markup and
+ * typography are not text; video embeds are a token.
  * @returns {Text}
  */
 export function htmlText(html) {
   const code = [];
+  const links = [];
   const withoutCode = html
     .replace(/<!--[\s\S]*?-->/g, ' ')
     .replace(/<pre\b[^>]*>([\s\S]*?)<\/pre>/gi, (_, inner) => {
@@ -30,10 +32,26 @@ export function htmlText(html) {
     })
     .replace(/<iframe\b[^>]*\bsrc=(["'])(.*?)\1[^>]*>[\s\S]*?<\/iframe>/gi, ' $2 ')
     .replace(/<(script|style)\b[\s\S]*?<\/\1>/gi, ' ');
+  for (const [, , value] of withoutCode.matchAll(LINK_ATTRIBUTE)) links.push(destination(value));
   const prose = decodeEntities(
     withoutCode.replace(new RegExp(`</?(?:${BLOCK_TAGS})\\b[^>]*>`, 'gi'), ' ').replace(/<[^>]*>/g, ''),
   );
-  return { prose: foldProse(prose), code };
+  return { prose: foldProse(prose), code, links };
+}
+
+const LINK_ATTRIBUTE = /<(?:a\b[^>]*?\shref|img\b[^>]*?\ssrc)\s*=\s*(["']?)((?<=")[^"]*|(?<=')[^']*|[^\s"'>]*)\1/gi;
+
+/**
+ * An href or src as the browser resolves it, so markdown escaping and percent
+ * encoding don't count as a difference; a trailing slash doesn't either.
+ */
+function destination(value) {
+  const url = decodeEntities(value.trim());
+  let decoded = url;
+  try {
+    decoded = decodeURI(url);
+  } catch {}
+  return decoded.replace(/\/+(?=[?#]|$)/, '');
 }
 
 export function markdownText(source) {
@@ -66,6 +84,26 @@ export function decodeEntities(text) {
 /** @param {Text} a @param {Text} b */
 export function sameCode(a, b) {
   return a.code.length === b.code.length && a.code.every((block, index) => block === b.code[index]);
+}
+
+/** Same destinations, in any order. @param {Text} a @param {Text} b */
+export function sameLinks(a, b) {
+  const { wordpressOnly, eleventyOnly } = linkDiff(a.links, b.links);
+  return wordpressOnly.length === 0 && eleventyOnly.length === 0;
+}
+
+/** Destinations only one side has, counting repeats. */
+export function linkDiff(wordpress, eleventy) {
+  const remaining = new Map();
+  for (const link of eleventy) remaining.set(link, (remaining.get(link) ?? 0) + 1);
+  const wordpressOnly = [];
+  for (const link of wordpress) {
+    const count = remaining.get(link) ?? 0;
+    if (count > 0) remaining.set(link, count - 1);
+    else wordpressOnly.push(link);
+  }
+  const eleventyOnly = [...remaining].flatMap(([link, count]) => Array(count).fill(link));
+  return { wordpressOnly, eleventyOnly };
 }
 
 /**
