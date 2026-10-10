@@ -50,12 +50,12 @@ const general = posts.filter((doc) => Array.isArray(doc.front.categories) && doc
 
 const checks = [
   ['post files', posts.length, 220],
-  ['page files', pages.length, 17],
+  ['page files', pages.length, 18],
   ['D1 drafts', d1.length, 59],
   ['D1 permalinks equal to their Caddy target', d1Targets.length, 59],
   ['D1 drafts with migrated: true', d1.filter((doc) => doc.front.migrated === true && doc.front.draft === true).length, 59],
   ['D1 drafts with activitypub', d1.filter((doc) => doc.front.activitypub !== undefined).length, 0],
-  ['drafts', drafts.length, 62],
+  ['drafts', drafts.length, 63],
   ['unresolved /uploads/ references', missing.length, 0],
   ['bodies with class="token', tokens.length, 0],
   ['bodies with {% %} outside code', shortcodes.length, 0],

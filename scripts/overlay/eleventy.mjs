@@ -156,7 +156,8 @@ export function carryOver(doc, context) {
   const front = doc.front;
   const carried = {};
   if (typeof front.canonical_href === 'string') carried.canonical_href = front.canonical_href;
-  if (front.canonical_name !== undefined) context.note(`canonical_name dropped: ${front.canonical_name}`);
+  // Core doesn't read canonical_name yet (TASK-316) but keeps it, so it is in place when that lands.
+  if (typeof front.canonical_name === 'string') carried.canonical_name = front.canonical_name;
   if (front.enclosure !== undefined) {
     const { url, size, type } = /** @type {Record<string, string>} */ (front.enclosure);
     const upload = context.upload(url);

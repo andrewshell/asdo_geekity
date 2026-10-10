@@ -25,7 +25,7 @@ import { uploadPath, uploadReferences } from './validate.mjs';
  * @typedef {{
  *   path: string,
  *   wpId: number | undefined,
- *   origin: 'import' | 'd1',
+ *   origin: 'import' | 'd1' | 'note',
  *   doc: Doc,
  *   eleventy: EleventyDoc | undefined,
  *   comparison: Comparison | undefined,
@@ -41,6 +41,8 @@ import { uploadPath, uploadReferences } from './validate.mjs';
 const CONTACT_PAGE = 'pages/contact.md';
 const SEARCH_PAGE_ID = 183;
 const MEDIA_PATH = '_data/media.json';
+/** 11ty notes that never reached WordPress, restored as draft pages (Andrew, 2026-10-10). */
+const DRAFT_NOTES = ['how-to-docker-caddy'];
 
 /**
  * Applied to every item, in this order, after its body is chosen. Each one
@@ -106,7 +108,7 @@ export function buildPlan(sources, content, assets) {
     },
   };
 
-  const items = [...importedItems(context, content, failures), ...d1Items(sources)];
+  const items = [...importedItems(context, content, failures), ...d1Items(sources), ...noteDraftItems(sources)];
   for (const item of items) {
     item.doc.body = chosenBody(item, context, failures);
     for (const transform of TRANSFORMS) transform(item, context);
@@ -302,7 +304,28 @@ function d1Items(sources) {
   });
 }
 
-const IMAGE_FOLDERS = /^(?:(img)|\/(essays|notes)\/img)\/([^/?#]+)$/;
+/** @returns {Item[]} */
+function noteDraftItems(sources) {
+  return DRAFT_NOTES.map((slug) => {
+    const eleventy = sources.eleventy.get(`notes/${slug}`);
+    if (eleventy === undefined) throw new Error(`draft note ${slug} has no 11ty note`);
+    return {
+      path: `pages/${slug}.md`,
+      wpId: undefined,
+      origin: 'note',
+      doc: {
+        front: { title: eleventy.front.title, permalink: `/notes/${slug}/`, draft: true, author: 'andrew', migrated: true },
+        body: '',
+      },
+      eleventy,
+      comparison: undefined,
+      decision: { source: '11ty', match: 'draft' },
+      notes: [],
+    };
+  });
+}
+
+const IMAGE_FOLDERS =/^(?:(img)|\/(essays|notes)\/img)\/([^/?#]+)$/;
 
 /**
  * Moves an 11ty `img/` image under /uploads/ by the document's month.
