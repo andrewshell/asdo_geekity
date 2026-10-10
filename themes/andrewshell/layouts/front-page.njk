@@ -3,7 +3,7 @@
   then Recent Posts, then links to the essays, the notes and search.
 
   The bio is left out because the home page's own words carry the h-card and
-  its rel="me" link. Until TASK-317, recentPosts is core's choice of posts.
+  its rel="me" link.
 #}
 {% extends "layouts/base.njk" %}
 
@@ -13,7 +13,7 @@
 </div>
 
 <h2 class="section-title">Recent Posts</h2>
-{% set posts = recentPosts %}
+{% set posts = newestPosts(5) %}
 {% set feedHeading = 3 %}
 {% include "partials/post-list.njk" %}
 
