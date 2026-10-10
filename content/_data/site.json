@@ -75,6 +75,20 @@
         "label": "Fediring",
         "url": "https://fediring.net/"
       }
+    ],
+    "front": [
+      {
+        "label": "See all essays",
+        "url": "/essays/"
+      },
+      {
+        "label": "See all notes",
+        "url": "/notes/"
+      },
+      {
+        "label": "Search",
+        "url": "/search/"
+      }
     ]
   },
   "plugins": {
