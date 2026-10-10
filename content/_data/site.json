@@ -82,5 +82,6 @@
       "enabled": true
     }
   },
-  "homepage": "home-page"
+  "homepage": "home-page",
+  "theme": "andrewshell"
 }
