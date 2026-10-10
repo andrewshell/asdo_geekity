@@ -42,13 +42,26 @@ const CONTACT_PAGE = 'pages/contact.md';
 const SEARCH_PAGE_ID = 183;
 const ESSAYS_PAGE_ID = 180;
 const MEDIA_PATH = '_data/media.json';
+/**
+ * Posts that become photo posts (Andrew, 2026-10-10): the photo moves to front
+ * matter, and `drop` lists the body paragraphs it replaces.
+ */
+const PHOTO_POSTS = new Map([
+  [813, {
+    photo: {
+      url: '/uploads/2026/08/img_8587-1.jpg',
+      alt: 'Andrew smiling in a selfie at WordCamp US, wearing a black I ♥ RSS t-shirt and a #WCUS lanyard.',
+    },
+    drop: ['![](/uploads/2026/08/img_8587-1.jpg)', 'Andrew at WordCamp US'],
+  }],
+]);
 /** 11ty notes that never reached WordPress, restored as draft pages (Andrew, 2026-10-10). */
 const DRAFT_NOTES = ['how-to-docker-caddy'];
 
 /**
  * Applied to every item, in this order, after its body is chosen. Each one
  * edits `item.doc` in place.
- * @type {((item: Item, context: Context) => void)[]}
+ * @type {((item: Item, context: Context, failures: string[]) => void)[]}
  */
 const TRANSFORMS = [
   function dropGeneralCategory(item) {
@@ -64,6 +77,18 @@ const TRANSFORMS = [
   // asdo-theme drew /essays/ as every post grouped by month, which is core's archive page.
   function essaysArchive(item) {
     if (item.wpId === ESSAYS_PAGE_ID) item.doc.front.archive = true;
+  },
+  function photoPost(item, context, failures) {
+    const spec = item.wpId === undefined ? undefined : PHOTO_POSTS.get(item.wpId);
+    if (spec === undefined) return;
+    const paragraphs = item.doc.body.split(/\n{2,}/);
+    const missing = spec.drop.filter((text) => !paragraphs.includes(text));
+    if (missing.length > 0 && !('photo' in item.doc.front)) {
+      failures.push(`${item.path}: photo post paragraphs not found: ${missing.join(' | ')}`);
+      return;
+    }
+    item.doc.front.photo = [spec.photo];
+    item.doc.body = paragraphs.filter((text) => !spec.drop.includes(text)).join('\n\n');
   },
   function eleventyFrontMatter(item, context) {
     if (item.eleventy === undefined) return;
@@ -116,7 +141,7 @@ export function buildPlan(sources, content, assets) {
   const items = [...importedItems(context, content, failures), ...d1Items(sources), ...noteDraftItems(sources)];
   for (const item of items) {
     item.doc.body = chosenBody(item, context, failures);
-    for (const transform of TRANSFORMS) transform(item, context);
+    for (const transform of TRANSFORMS) transform(item, context, failures);
     if (swapsBody(item)) {
       const tags = leftoverTags(item.doc.body);
       if (tags.length > 0) item.notes.push(`HTML tags left in body: ${tags.join(', ')}`);
@@ -189,9 +214,10 @@ function chosenBody(item, context, failures) {
     return wordpressLinks(context.sources, comparison.wordpress.markdown, note);
   }
   const body = wordpressLinks(context.sources, item.doc.body, note);
-  // Links count too: a body swapped for a link-diff item has the same prose.
+  // Only an item with an 11ty copy can have been swapped. Links count too: a
+  // body swapped for a link-diff item has the same prose.
   const held = markdownText(body);
-  if (comparison !== undefined && (held.prose !== comparison.wordpressText.prose || !sameLinks(held, comparison.wordpressText))) {
+  if (item.eleventy !== undefined && comparison !== undefined && (held.prose !== comparison.wordpressText.prose || !sameLinks(held, comparison.wordpressText))) {
     failures.push(
       `${item.path} no longer holds the importer's body (an earlier overlay run swapped it). ` +
         'Delete the file, rerun the import, then rerun the overlay.',
