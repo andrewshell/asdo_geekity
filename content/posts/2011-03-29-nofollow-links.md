@@ -10,7 +10,7 @@ activitypub:
 migrated: true
 ---
 
-_Note: As of March 23, 2021 I've closed the Nofollow Links plugin. It had some use, but since the links panel wasn't enabled by default in WordPress anymore, I decided to put it to rest._
+<em>Note: As of March 23, 2021 I've closed the Nofollow Links plugin. It had some use, but since the links panel wasn't enabled by default in WordPress anymore, I decided to put it to rest.</em>
 
 This is a plugin designed to allow you to append nofollow to the rel attribute of selected links in your blogroll.
 
@@ -29,9 +29,9 @@ Installation
 
 ## Screenshots
 
-[![Screenshot of the Nofollow Links UI](/uploads/2026/03/screenshot-1.png)](/uploads/2026/03/screenshot-1.png)
+<a href="/uploads/2026/03/screenshot-1.png"><img src="/uploads/2026/03/screenshot-1.png" alt="Screenshot of the Nofollow Links UI" width="300" height="218" class="alignnone size-medium wp-image-380" /></a>
 
 Translations Provided by:
 
-- Lithuanian translation was provided by Vincent Grinius
-- Serbo-Croatian translation was provided by Andrijana Nikolic
+* Lithuanian translation was provided by Vincent Grinius
+* Serbo-Croatian translation was provided by Andrijana Nikolic

@@ -12,11 +12,11 @@ activitypub:
 migrated: true
 ---
 
-I have several projects I'd like to build soon. One thing they have in common is there will be a lot of data entry via forms. Back in the day I used to use [HTML\_QuickForm](https://pear.php.net/package/HTML_QuickForm) but I haven't used it for a long time.
+<span data-mce-type="bookmark" style="display: inline-block; width: 0px; overflow: hidden; line-height: 0;" class="mce_SELRES_start">﻿</span>I have several projects I'd like to build soon. One thing they have in common is there will be a lot of data entry via forms. Back in the day I used to use [HTML_QuickForm](https://pear.php.net/package/HTML_QuickForm) but I haven't used it for a long time.
 
 For my projects at work, one uses a custom solution I built and the other uses AngularJS. I figured it was time to look around and find a current solution.
 
-The two I came across was [Symfony Form Component](http://symfony.com/doc/current/components/form.html) and [Zend\\Form](https://framework.zend.com/manual/2.4/en/modules/zend.form.intro.html). I've used many Symfony components so I figured I'd start with theirs.
+The two I came across was [Symfony Form Component](http://symfony.com/doc/current/components/form.html) and [Zend\Form](https://framework.zend.com/manual/2.4/en/modules/zend.form.intro.html). I've used many Symfony components so I figured I'd start with theirs.
 
 I really dig [Radar](/radar-under-the-hood/) but I know that not everything easily fits in the Action-Domain-Responder model.
 
@@ -30,7 +30,7 @@ The first caveat that I want to express is that I wanted to leverage as much of 
 
 The first issue I found was with having to use multiple setters to build objects.
 
-[Symfony Translation Component](http://symfony.com/doc/current/components/translation.html) uses `addLoader` and `addResource` to be configured correctly. FormFactoryBuilder and Twig\_Environment use `addExtension`.
+[Symfony Translation Component](http://symfony.com/doc/current/components/translation.html) uses `addLoader` and `addResource` to be configured correctly. FormFactoryBuilder and Twig_Environment use `addExtension`.
 
 ```php
 // there are built-in translations for the core error messages
@@ -52,7 +52,7 @@ Aura.Di doesn't really handle this use case. You can define a single parameter t
 
 I was able to work around this using two strategies.
 
-The first was to find or create setters that can take an array of objects instead of having to call the single method multiple times in the container. FormFactoryBuilder already has `addExtensions` that I can use, but `Translator` needed to be extended so I could have `addLoaders` and `addResources` methods. `Twig_Extension` has `setExtensions` ~~but I was unable to use that (I'll explain why later)~~.
+The first was to find or create setters that can take an array of objects instead of having to call the single method multiple times in the container. FormFactoryBuilder already has `addExtensions` that I can use, but `Translator` needed to be extended so I could have `addLoaders` and `addResources` methods. `Twig_Extension` has `setExtensions` <del>but I was unable to use that (I'll explain why later)</del>.
 
 ```php
 /** FormFactoryBuilder */
@@ -76,11 +76,11 @@ $di->setters[FormFactoryBuilder::class]['addExtensions'] = new LazyArray([
 ]);
 ```
 
-~~Now, why wasn't I able to use the `setExtensions` method from `Twig_Environment`? Circular dependencies.~~
+<del>Now, why wasn't I able to use the `setExtensions` method from `Twig_Environment`? Circular dependencies.</del>
 
-~~The `Twig_Environment` extension `FormExtension` requires a `TwigRenderer` which requires a `TwigRendererEngine` which requires the `Twig_Environment`. Aura.di can't resolve this.~~
+<del>The `Twig_Environment` extension `FormExtension` requires a `TwigRenderer` which requires a `TwigRendererEngine` which requires the `Twig_Environment`. Aura.di can't resolve this.</del>
 
-~~The way around it is either to not use that extension, or to configure the `Twig_Environment` extensions in `modify`. I chose the second option.~~
+<del>The way around it is either to not use that extension, or to configure the `Twig_Environment` extensions in `modify`. I chose the second option.</del>
 
 ### Update!
 

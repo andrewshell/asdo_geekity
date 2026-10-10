@@ -11,13 +11,11 @@ migrated: true
 
 When you're trying to change your behavior, it's easy to fall into old habits. You've practiced these bad habits for a long time and it's foolish to think you can just decide to change and make it happen.
 
-<!--more-->
-
 It takes work and it takes practice. However, there is a skill that if you learn will make this process much easier.
 
 ## Stimulus
 
-The trick is to identify what are the triggers that cause you to behave with your default reaction.
+The trick is to identify what are the triggers that cause you to behave with your default reaction. 
 
 For example, let's say you want to stop grazing on food all day and only eat at mealtimes. What are the triggers or stimulus that makes you go to the fridge to get a snack? Maybe it's when you feel bored, or if you're stuck on a hard problem.
 

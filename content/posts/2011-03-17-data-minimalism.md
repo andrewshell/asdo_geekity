@@ -11,8 +11,6 @@ migrated: true
 
 I previously railed against the trend of digital sharecropping in my post [Giving Up On Web Ownership](/2011/02/giving-up-on-web-ownership/). The task of taking ownership of your digital identity can be very difficult when you try to replicate the functionality of all the different sites you might use.
 
-<!--more-->
-
 Trying to create owned versions of Twitter, Facebook, Quora, Delicious, Flickr and all of the other places where you have a presence could easily be a full-time job. Who has the time?
 
 This is where the concept of Data Minimalism comes into play. First, try to figure out which of these sites actually add value to your life. If you really think about it, most of them are just noise. Now you have a shorter list. How can you replicate this yourself? I bet you can migrate most of these use cases into one or two sites that you manage.

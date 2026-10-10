@@ -11,8 +11,6 @@ migrated: true
 
 A number of years ago when I worked for [Brazen Careerist](https://techcrunch.com/2009/08/24/brazen-careerist-a-professional-network-that-realizes-youre-more-than-just-a-resume/) I had an idea for the company. We could create a white label social news site that was a window into a larger network of social news sites. Management didn't see this as a useful direction for the company so it didn't happen.
 
-<!--more-->
-
 Lately, I've been thinking of the concept again. I've been seeing some people working on [decentralized social networks](https://web.archive.org/web/20190405122017/https://tent.io/), but to be honest I'm less interested in a decentralized Twitter and more of a decentralized [Hacker News](http://news.ycombinator.com/). I'm also fond of the Unix philosophy of small parts loosely coupled.
 
 This is how I see this working on a high level. Individual people would have sites set up that is their profile. I could self-host this or host it on another service. On this site I would post content like links to articles I like, original posts of my own, pictures uploaded from my phone, it doesn't really matter. If I was posting content hosted on my site, it would implement the protocols I will be explaining in a moment. If it was a link to another site, there could be a fallback default behavior, but ideally, that site would also be implementing these protocols. That could be done by either the site being one of these social news profiles or possibly a plugin for WordPress or something like that.

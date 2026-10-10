@@ -7,7 +7,7 @@ migrated: true
 
 ## rssCloud
 
-This year I've been putting a lot of work into the [rssCloud Server](https://rpc.rsscloud.io/).
+This year I've been putting a lot of work into the [rssCloud Server](https://rpc.rsscloud.io/). 
 
 In early May I worked to clean up the old codebase to a 3.0 release that mostly updated dependencies and removed the old MongoDB database. I might put MongoDB back in, but as an optional plugin. I didn't want it in core. I also added some [stats](https://rpc.rsscloud.io/stats) visibility.
 

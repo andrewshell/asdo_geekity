@@ -9,11 +9,9 @@ guid: https://blog.andrewshell.org/essays/8-steps-to-decide-project-priorities/
 migrated: true
 ---
 
-## Does this sound familiar?
+## Does this sound familiar? 
 
 You have a great idea for a new project. You're so excited about this project that you immediately drop everything else you're working on and focus on nothing else for the next few days, maybe weeks.
-
-<!--more-->
 
 Soon you hit a tough spot. You realize that this project is going to take you months to finish. Other parts of your life decide they no longer like being ignored. You pause the project. Just until you get other things sorted out.
 

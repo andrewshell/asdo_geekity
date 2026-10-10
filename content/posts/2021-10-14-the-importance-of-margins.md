@@ -11,8 +11,6 @@ migrated: true
 
 Every weekday morning I either take my daughter to school, or meet her at school (when she’s with her mom.) That way, I can see her, give her a hug, and send her off to first grade.
 
-<!--more-->
-
 Even on days when all I need to do is roll out of bed, and drive to school, I still get up an hour before I need to leave. This is because I value margin.
 
 Margin is the space around things. I like to give myself space.

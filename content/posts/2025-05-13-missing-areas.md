@@ -16,8 +16,6 @@ enclosure:
 
 It’s 5:30 a.m. My house is still. My mind isn’t.
 
-<!--more-->
-
 Every morning before my daughter wakes up, I pull a tarot card and ask ChatGPT to give me an inspired journal prompt. I spend time mining my subconscious, bringing thoughts and feelings that had been buried to the surface.
 
 But what if the most important parts of your life never make it into your journal?

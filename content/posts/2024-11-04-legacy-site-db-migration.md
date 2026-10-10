@@ -11,8 +11,6 @@ migrated: true
 
 I've taken on the challenge of resurrecting a website that's been offline for more than a decade.
 
-<!--more-->
-
 It had a very expansive and well-normalized database using MySQL. I've been out of the SQL game for about six years, as all my recent projects have used MongoDB. It's been fun getting back into it.
 
 Due to the vast amount of data this website managed, and how out of date most of it is, I've had to really think about how I want to approach this project.

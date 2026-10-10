@@ -11,8 +11,6 @@ migrated: true
 
 Today my essay is a little later in the day. There are a lot of things going on right now. I have an accepted offer on a house I'm buying and my daughter is sick with a stomach bug.
 
-<!--more-->
-
 This stuff is part of life and therefore needs to be a part of productivity. This is why leaving margin in your life (asdo.one/margin) is so important. If my days were booked solid with projects and deadlines I'd be freaking out right now. But I'm not.
 
 I find that I'm actually way more productive when I aim to do less. There are times in my life when I have a lot on my plate and productivity grinds to a halt. It's like being on the highway during rush hour. If there is no space between the cars, nobody is going anywhere.

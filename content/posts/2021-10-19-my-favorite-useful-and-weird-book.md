@@ -11,8 +11,6 @@ migrated: true
 
 Yesterday I mentioned one of my favorite books. It contains many practical and useful practices for helping your subconscious help you. The book is "Ask and It Is Given" by Esther and Jerry Hicks.
 
-<!--more-->
-
 Now, I also mentioned that it's a weird book. If you're not familiar with Esther & Jerry Hicks, the gist is Esther channels a non-physical consciousness that they call Abraham, and Abraham (through Esther) teaches about how the universe works and how to align with source energy to live your best life.
 
 However, you don't need to believe any of this to find the book incredibly useful. The second half of the book is a list of 22 processes to align with source energy, which also just happen to be really great methods for changing your mood and programming your subconscious to work in your favor.

@@ -16,8 +16,6 @@ enclosure:
 
 “Hey Dad, do you want to hear some popular music?”
 
-<!--more-->
-
 I looked up from my phone. My daughter was sitting next to me on the couch, already queuing up her favorite songs. Then she jumped up and started showing me the dances she’d learned from YouTube.
 
 It was spontaneous and surprisingly sweet.

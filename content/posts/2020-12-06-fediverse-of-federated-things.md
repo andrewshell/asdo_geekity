@@ -10,9 +10,7 @@ guid: https://blog.andrewshell.org/essays/fediverse-of-federated-things/
 migrated: true
 ---
 
-I'm pretty new to the idea of the [Fediverse](https://en.wikipedia.org/wiki/Fediverse) and [Federation](https://en.wikipedia.org/wiki/Federation_\(information_technology\)) in general. I recently signed up for [Mastodon](https://joinmastodon.org/) to participate in the [Podcast Index Community](https://podcastindex.social/about).
-
-<!--more-->
+I'm pretty new to the idea of the [Fediverse](https://en.wikipedia.org/wiki/Fediverse) and [Federation](https://en.wikipedia.org/wiki/Federation_(information_technology)) in general. I recently signed up for [Mastodon](https://joinmastodon.org/) to participate in the [Podcast Index Community](https://podcastindex.social/about). 
 
 Mastodon is built on top of a protocol [ActivityPub](https://www.w3.org/TR/activitypub/), which seems pretty straightforward.
 

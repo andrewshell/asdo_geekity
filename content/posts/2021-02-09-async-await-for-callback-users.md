@@ -25,7 +25,7 @@ function timedMessage (message, callback) {
       }
     }, 1000)
   }
-
+  
 function handleMessage (err, message) {
   if (err) {
     console.error(err);
@@ -33,12 +33,12 @@ function handleMessage (err, message) {
     }
   console.log(message);
   }
-
+  
 timedMessage ('hello', handleMessage); // hello
 timedMessage (false, handleMessage); // not a string
 ```
 
-We follow the standard format of a callback with the first param err and the second param the value. If the message is not a string it displays an error message, otherwise, it displays the message. This uses setTimeout to make things asynchronous.
+We follow the standard format of a callback with the first param err and the second param the value.  If the message is not a string it displays an error message, otherwise, it displays the message. This uses setTimeout to make things asynchronous.
 
 Next, we're going to rewrite this code to use a slightly different syntax and split the callback into two functions.
 
@@ -98,7 +98,7 @@ timedMessage (false).then (handleMessage).catch (handleError); // not a string
 
 One thing you can do with promises is chain promises together. If handleMessage returned a promise we could have multiple `then` calls, each with the next step of execution. I'm not going to overcomplicate this example with that use case, but it's important to understand that this is desirable to avoid "callback hell" with nested callbacks. Doing this allows you to flatten the logic and break out of the flow and not continue if an error occurs.
 
-The final step will be to convert this to use async/await syntax. Because, we're using setTimeout which requires a callback, we won't actually rewrite timedMessage. Instead we'll encapsulate our calls to it within an async function.
+The final step will be to convert this to use async/await syntax.  Because, we're using setTimeout which requires a callback, we won't actually rewrite timedMessage. Instead we'll encapsulate our calls to it within an async function.
 
 ```javascript
 function timedMessage (message) {

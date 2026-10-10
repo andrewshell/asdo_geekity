@@ -16,8 +16,6 @@ enclosure:
 
 In September, I stepped on the scale, and I felt like I would puke. I clocked in at 307.1 lbs, an all-time high.
 
-<!--more-->
-
 All year, I had been hovering around 300, which was frustrating because I was trying to lose weight. In May, I walked 6,500 steps every day, and in August, I had a grilled chicken salad every day for lunch. Why wasn't I losing weight?
 
 The donuts. It was probably the donuts.

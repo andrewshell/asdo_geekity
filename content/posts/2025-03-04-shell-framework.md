@@ -16,8 +16,6 @@ enclosure:
 
 I’m overwhelmed, tired, and not getting anything done.
 
-<!--more-->
-
 I know I want to focus on foundational skills and habits to help improve my day-to-day, but there are so many different things I could work on.
 
 Do I improve my software development skills? If I need to switch jobs, I should really study data structures and algorithms because that will be needed for higher-paying jobs. I haven’t needed it so far in my 20-year career, but I’m not getting any younger, and I need to compete with younger folks. However, I don’t want to drill LeetCode. That sounds boring. Besides, do I even want to stay in this career?

@@ -11,8 +11,6 @@ migrated: true
 
 The number one thing that sabotages me regularly is a lack of clarity.
 
-<!--more-->
-
 Clarity is a sneaky thing, and it plays a part in so many aspects of your life. Clarity is a lack of confusion, and it leads to confidence.
 
 So many days, I struggle because I'm not clear about what I should do, what I want to do, and how I'm going to do it. I wonder why I should bother doing something or why I should continue doing things.

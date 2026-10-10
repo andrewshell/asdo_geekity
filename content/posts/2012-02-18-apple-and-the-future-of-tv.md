@@ -11,8 +11,6 @@ migrated: true
 
 I just came across Dave Winer's post [Samsung is wrong about TV](http://scripting.com/stories/2012/02/18/samsungIsWrongAboutTv.html) which is a response to the earlier TechCrunch article [Samsung Not Worried About Apple’s TV: "TVs are ultimately about picture quality"](http://techcrunch.com/2012/02/13/samsung-not-worried-about-apples-tv-tvs-are-ultimately-about-picture-quality/).
 
-<!--more-->
-
 Now I'm actually with TechCrunch on this one that when it comes to TV content is king. Dave thinks the #1 most important thing is communication.
 
 Because nowadays while I'm watching TV, I want to look stuff up on the web, communicate about the experience on the net with people I communicate with. And see what they're saying. And who knows what else in the years to come.

@@ -69,9 +69,9 @@ My PR is accepted, so it's squashed and merged into `master` as `H` (via GitHub)
 master  A-B-C-D-E-F-G-H
 ```
 
-Once something is merged into `master` it's locked. Other than specific edge cases, you shouldn't ever have to force push to `master`, only to feature branches.
+Once something is merged into `master` it's locked.  Other than specific edge cases, you shouldn't ever have to force push to `master`, only to feature branches.
 
-With our main SaaS applications I also use Git to deploy to staging and production. I wouldn't use this for library development or any applications that have multiple deployments.
+With our main SaaS applications I also use Git to deploy to staging and production.  I wouldn't use this for library development or any applications that have multiple deployments.
 
 I have special branches `staging` and `production` which our continuous integration platform watch. When I push changes into those branches they are tested (as with all pushes) and if tests pass, they are deployed to that environment.
 
@@ -93,6 +93,6 @@ git merge staging
 git push origin production
 ```
 
-That's it! Developers I've worked with tend to get hung up on rebasing. I know some workflows never rebase and always merge, but I strongly prefer keeping things clean with rebasing.
+That's it!  Developers I've worked with tend to get hung up on rebasing.  I know some workflows never rebase and always merge, but I strongly prefer keeping things clean with rebasing.
 
-I know that there are a million ways to use Git and different teams have different workflows. What do you think of my process? Anything you'd change?
+I know that there are a million ways to use Git and different teams have different workflows.  What do you think of my process?  Anything you'd change?

@@ -1,14 +1,17 @@
+import { decideBody, uploadsUrl, wordpressBody, wordpressText } from './d2.mjs';
 import { parseDocument, serializeDocument, serializeJson } from './document.mjs';
 import {
   carryOver,
   d1Rows,
   eleventyBody,
   eleventyCopy,
+  eleventyShortcodes,
   followLegacyLink,
   isoDate,
   localDay,
 } from './eleventy.mjs';
-import { relativizeSiteLinks, rewriteLinks } from './rewrite.mjs';
+import { relativizeSiteLinks, rewriteLinks, textOutsideCode } from './rewrite.mjs';
+import { markdownText } from './text.mjs';
 import { uploadPath, uploadReferences } from './validate.mjs';
 
 /**
@@ -16,19 +19,24 @@ import { uploadPath, uploadReferences } from './validate.mjs';
  * @typedef {import('./sources.mjs').Sources} Sources
  * @typedef {import('./sources.mjs').EleventyDoc} EleventyDoc
  * @typedef {ReturnType<import('./assets.mjs').createAssets>} Assets
- * @typedef {{ source: 'importer' }
- *   | { source: '11ty', match: 'draft' }} BodyDecision
+ * @typedef {import('./d2.mjs').BodyDecision} BodyDecision
+ * @typedef {import('./d2.mjs').WordPressBody} WordPressBody
+ * @typedef {import('./text.mjs').Text} Text
+ * @typedef {{ wordpress: WordPressBody, wordpressText: Text, eleventyText: Text | undefined }} Comparison
  * @typedef {{
  *   path: string,
  *   wpId: number | undefined,
  *   origin: 'import' | 'd1',
  *   doc: Doc,
  *   eleventy: EleventyDoc | undefined,
+ *   comparison: Comparison | undefined,
  *   decision: BodyDecision,
  *   notes: string[],
  * }} Item
  * @typedef {{ path: string, text: string, swapped: boolean }} Write
- * @typedef {{ writes: Write[], rows: string[][], failures: string[], unmatched: string[] }} Plan
+ * @typedef {{ wpId: number, title: string, path: string, permalink: string,
+ *   wordpress: Text, eleventy: Text, codeAlsoDiffers: boolean }} ProseDiff
+ * @typedef {{ writes: Write[], rows: string[][], diffs: ProseDiff[], failures: string[], unmatched: string[] }} Plan
  */
 
 const CONTACT_PAGE = 'pages/contact.md';
@@ -107,16 +115,14 @@ export function buildPlan(sources, content, assets) {
     },
   };
 
-  const items = [...importedItems(sources, content), ...d1Items(sources, content)];
+  const items = [...importedItems(sources, content, failures), ...d1Items(sources)];
   for (const item of items) {
-    if (item.decision.source === '11ty') {
-      item.doc.body = eleventyBody(sources, /** @type {EleventyDoc} */ (item.eleventy), {
-        placeImage: (doc, url) => placeImage(assets, doc, url),
-        note: (text) => item.notes.push(text),
-        fail: (text) => failures.push(text),
-      });
-    }
+    item.doc.body = chosenBody(item, context, failures);
     for (const transform of TRANSFORMS) transform(item, context);
+    if (swapsBody(item)) {
+      const tags = leftoverTags(item.doc.body);
+      if (tags.length > 0) item.notes.push(`HTML tags left in body: ${tags.join(', ')}`);
+    }
   }
 
   for (const item of items) for (const ref of uploadReferences(item.doc)) assets.ensure(ref);
@@ -124,7 +130,7 @@ export function buildPlan(sources, content, assets) {
   const writes = items.map((item) => ({
     path: item.path,
     text: serializeDocument(item.doc),
-    swapped: item.decision.source !== 'importer',
+    swapped: swapsBody(item),
   }));
   writes.push({ path: MEDIA_PATH, text: serializeJson(media), swapped: false });
   const rows = items
@@ -141,25 +147,99 @@ export function buildPlan(sources, content, assets) {
   const unmatched = [...sources.eleventy.values()]
     .filter((doc) => !matched.has(doc))
     .map((doc) => `${doc.kind}/${doc.file}`);
-  return { writes, rows, failures: [...failures, ...assets.failures], unmatched };
+  const diffs = items.flatMap((item) =>
+    item.decision.source === 'wordpress' && item.decision.match === 'prose-diff'
+      ? [{
+          wpId: /** @type {number} */ (item.wpId),
+          title: String(item.doc.front.title ?? ''),
+          path: item.path,
+          permalink: String(item.doc.front.permalink),
+          wordpress: item.comparison.wordpressText,
+          eleventy: item.comparison.eleventyText,
+          codeAlsoDiffers: item.decision.codeAlsoDiffers,
+        }]
+      : [],
+  ).sort((a, b) => a.wpId - b.wpId);
+  return { writes, rows, diffs, failures: [...failures, ...assets.failures], unmatched };
+}
+
+/** Whether the written body is something other than what the importer wrote. @param {Item} item */
+function swapsBody(item) {
+  if (item.decision.source === 'wordpress') return item.comparison?.wordpress.kind === 'markdown';
+  return item.decision.source !== 'importer';
+}
+
+/**
+ * The body a decision picks. A body the importer wrote stays in the file as
+ * it is, so it must still be the importer's: a file an earlier run swapped
+ * can't be turned back without the import.
+ * @param {Item} item
+ */
+function chosenBody(item, context, failures) {
+  const { decision, comparison } = item;
+  const note = (text) => item.notes.push(text);
+  if (decision.source === '11ty') {
+    return eleventyBody(context.sources, /** @type {EleventyDoc} */ (item.eleventy), {
+      placeImage: (doc, url) => placeImage(context.assets, doc, url),
+      note,
+      fail: (text) => failures.push(text),
+    });
+  }
+  if (comparison?.wordpress.kind === 'markdown' && decision.source !== 'importer') {
+    return rewriteLinks(comparison.wordpress.markdown, uploadsUrl);
+  }
+  if (comparison !== undefined && markdownText(item.doc.body).prose !== comparison.wordpressText.prose) {
+    failures.push(
+      `${item.path} no longer holds the importer's body (an earlier overlay run swapped it). ` +
+        'Delete the file, rerun the import, then rerun the overlay.',
+    );
+  }
+  return item.doc.body;
+}
+
+/** HTML element names outside code, for the report. */
+function leftoverTags(body) {
+  const names = [...textOutsideCode(body).matchAll(/<\/?([a-z][a-z0-9-]*)\b[^>]*>/gi)].map((match) => match[1].toLowerCase());
+  return [...new Set(names)].sort();
+}
+
+function decisionNotes(item) {
+  const { decision, comparison } = item;
+  if (decision.source === '11ty' && decision.match === 'code-only') return ['code blocks differ from WordPress; 11ty code kept'];
+  if (decision.source !== 'wordpress') return [];
+  const body = comparison?.wordpress.kind === 'markdown' ? 'Jetpack Markdown body' : "importer's body";
+  if (decision.match === 'override') return [`override to WordPress: ${body}`];
+  return [
+    `prose differs from 11ty: ${body}, see overlay-diffs.md`,
+    ...(decision.codeAlsoDiffers ? ['code also differs: probably WordPress prose with 11ty code, a hand merge'] : []),
+  ];
 }
 
 /** @returns {Item[]} */
-function importedItems(sources, content) {
+function importedItems(sources, content, failures) {
   const idByPath = new Map([...sources.pathById].map(([id, path]) => [path, id]));
   return [...content.files].flatMap(([path, text]) => {
     const wpId = idByPath.get(path);
     if (wpId === undefined) return [];
     const doc = parseDocument(text, path);
-    return [{
-      path,
-      wpId,
-      origin: 'import',
-      doc,
-      eleventy: eleventyCopy(sources, wpId, doc.front),
-      decision: { source: 'importer' },
-      notes: [],
-    }];
+    const eleventy = eleventyCopy(sources, wpId, doc.front);
+    const override = sources.overrides[String(wpId)];
+    if (override !== undefined && (eleventy === undefined || !['11ty', 'wordpress'].includes(override))) {
+      failures.push(`override ${JSON.stringify(override)} for ${wpId}: it needs "11ty" or "wordpress" and an 11ty copy`);
+    }
+    /** @type {Item} */
+    const item = { path, wpId, origin: 'import', doc, eleventy, comparison: undefined, decision: { source: 'importer' }, notes: [] };
+    if (eleventy === undefined && !sources.filtered.has(wpId)) return [item];
+    const wordpress = wordpressBody(sources, wpId);
+    const comparison = {
+      wordpress,
+      wordpressText: wordpressText(wordpress),
+      eleventyText: eleventy === undefined ? undefined : markdownText(eleventyShortcodes(eleventy, () => {})),
+    };
+    item.comparison = comparison;
+    item.decision = decideBody({ wordpress, wordpressText: comparison.wordpressText, eleventy: comparison.eleventyText, override });
+    item.notes.push(...decisionNotes(item));
+    return [item];
   });
 }
 
@@ -187,6 +267,7 @@ function d1Items(sources) {
         body: '',
       },
       eleventy,
+      comparison: undefined,
       decision: { source: '11ty', match: 'draft' },
       notes: [],
     };

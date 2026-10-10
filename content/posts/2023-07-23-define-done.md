@@ -11,8 +11,6 @@ migrated: true
 
 I define a project as something I do with an outcome I want. The problem is when I keep starting projects, then one day, I realize I have created dozens of projects. Every week the list grows longer.
 
-<!--more-->
-
 Why do I create projects and not finish them? Because I don't know what done looks like. Each project becomes a giant neverending slog because I think of all the possible things I can and want to do as part of that project.
 
 What's the solution? Before starting any project, define the scope of the project. What is and is not included in this particular project? If the scope starts growing, tell yourself these extra things can be the next project and keep this project small.

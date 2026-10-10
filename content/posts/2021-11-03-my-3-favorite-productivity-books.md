@@ -11,8 +11,6 @@ migrated: true
 
 Here are three of my favorite books about productivity and goal setting.
 
-<!--more-->
-
 ## Eat That Frog by Brian Tracy
 
 The book's tagline is "21 great ways to stop procrastination and get more done in less time". For example, if it's your job to eat a frog every day, you'd best do it first thing in the morning because everything will be easier after that. Of course, he's not suggesting you eat literal frogs but rather tackle your most important task, the one you'd rather put off first thing in the morning. It's a quick read with great actionable advice and no fluff.

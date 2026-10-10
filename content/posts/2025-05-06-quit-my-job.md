@@ -16,8 +16,6 @@ enclosure:
 
 I just quit a job I held for over five years—and I'm walking into something I don’t feel fully ready for.
 
-<!--more-->
-
 I'm changing jobs. After 5.5 years at Johnson Health Tech, my last day will be May 13th. I accepted an offer at PetPlace, a new team building software for pet shelters.
 
 ## Starting Over (or) A New Chapter
@@ -34,9 +32,9 @@ The smart kid in me wants people to see me as someone who achieves things effort
 
 After accepting the job and putting in my notice I felt panic. I felt the urge to plan, to figure out what I have to do in the next two weeks to prepare for the first day on the job. Fortunately I spotted the fixed mindset rearing it's ugly head.
 
-I know that I'll be using React, React Router, and most likely Express on the backend. However, there are many unknowns. There is no actual way for me to be fully prepared for my first day. I will have to show up as I am, do my best, and identify my gaps, every day, on the job.
+I know that I'll be using React, React Router, and most likely Express on the backend. However, there are many unknowns. There is no actual way for me to be fully prepared for my first day. I will have to show up as I am, do my best, and identify my gaps, every day, on the job. 
 
-_~ Breathe. ~_
+*~ Breathe. ~*
 
 Fortunately, I can say that I interviewed with complete integrity. I was fully transparent about my skills, my strengths, and weaknesses.
 
@@ -48,7 +46,7 @@ I am enough.
 
 I have something that they want.
 
-_~ Breathe. ~_
+*~ Breathe. ~*
 
 ## Integration in Real Life
 

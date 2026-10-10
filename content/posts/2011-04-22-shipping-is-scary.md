@@ -9,13 +9,11 @@ guid: https://blog.andrewshell.org/essays/shipping-is-scary/
 migrated: true
 ---
 
-Today I shipped a little app of mine called TwitOPML. I'm now freaked out. What if a ton of people start using it? What if nobody uses it? I shot an e-mail about it to the [EC2 for Poets mailing list](https://groups.google.com/group/ec2-for-poets), so most likely somebody will try it out. In fact, I pretty much developed the app for the members of that list.
+Today I shipped a little app of mine called TwitOPML.  I'm now freaked out.  What if a ton of people start using it?  What if nobody uses it?  I shot an e-mail about it to the [EC2 for Poets mailing list](https://groups.google.com/group/ec2-for-poets), so most likely somebody will try it out.  In fact, I pretty much developed the app for the members of that list.
 
-<!--more-->
+The list is for people trying out Dave Winer's new "[Blork](http://scripting.com/stories/2011/04/05/gettingStartedWithBlork.html)" software.  It's an app that does microblogging and RSS aggregation.  It's sort of a Twitter replacement.  You subscribe to peoples RSS feeds, you post status updates to your own RSS feed, it's cool.  One thing you can do is subscribe to an [OPML subscription list](https://opml.org/spec2.opml) which is just a list of RSS feeds.  This way feeds can be added and removed from the list without you having to manage it on your end.
 
-The list is for people trying out Dave Winer's new "[Blork](http://scripting.com/stories/2011/04/05/gettingStartedWithBlork.html)" software. It's an app that does microblogging and RSS aggregation. It's sort of a Twitter replacement. You subscribe to peoples RSS feeds, you post status updates to your own RSS feed, it's cool. One thing you can do is subscribe to an [OPML subscription list](https://opml.org/spec2.opml) which is just a list of RSS feeds. This way feeds can be added and removed from the list without you having to manage it on your end.
-
-What my app does is you sign in with Twitter and from there you can generate OPML subscription lists for your friends, followers and any Twitter lists you've created or subscribed to. It's a neat little app. Now I wait for praise or criticism.
+What my app does is you sign in with Twitter and from there you can generate OPML subscription lists for your friends, followers and any Twitter lists you've created or subscribed to.  It's a neat little app.  Now I wait for praise or criticism.
 
 ## UPDATE:
 

@@ -11,8 +11,6 @@ migrated: true
 
 My site has been a blog since at least 2006. It literally uses the blog subdomain. I don't know how much I like that anymore.
 
-<!--more-->
-
 End of last year, I changed the homepage from a list of posts to a more curated experience inspired by [Derek Sivers](https://sive.rs/), including a [Now](/now/) page.
 
 Joel Hooks describes his website as a [Digital Garden](https://joelhooks.com/digital-garden):
@@ -21,7 +19,7 @@ Seriously, who cares when anything on my site got posted. For the vast majority 
 
 Using this newest-first approach makes the site impenetrable and less useful for me and especially for anybody that might be visiting to learn or research.
 
-In 2008, I moved out to San Mateo, CA, to work for PBWiki (now PBWorks). Wiki's are a popular example of a non-blog website. There are a lot of interesting things about wikis. One, they are freeform. You can structure the content how you see fit. There are dates involved, and you can use feeds to follow changes to the site.
+In 2008, I moved out to San Mateo, CA, to work for PBWiki (now PBWorks). Wiki's are a popular example of a non-blog website. There are a lot of interesting things about wikis.  One, they are freeform. You can structure the content how you see fit. There are dates involved, and you can use feeds to follow changes to the site.
 
 The big difference I see is when you publish a blog post, the idea is it's now published and final. When you update it, it's common to mark it up in a way where you call out what has changed. For instance, if someone was misquoted.
 

@@ -11,8 +11,6 @@ migrated: true
 
 Once you have your goals in mind and know what you want to do, the next trick is to get yourself to do it.
 
-<!--more-->
-
 I have two complementary strategies for getting things done.
 
 ## Time Blocking
@@ -31,6 +29,6 @@ The second strategy is the Pomodoro technique. First, you decide on a fixed time
 
 Pomodoros work well with time blocking. Since each work-break block is 30 minutes and 4 of those blocks are two hours, you can easily schedule blocks in Pomodoro increments on your calendar.
 
-If there is something that you're avoiding, Pomodoro's work wonders. You can tell yourself, "I'm only working on this for 25 minutes. In the end, I don't have to work more if I don't want to."
+If there is something that you're avoiding, Pomodoro's work wonders. You can tell yourself, "I'm only working on this for 25 minutes. In the end, I don't have to work more if I don't want to." 
 
 That can usually get you to start, and that's the hardest part.

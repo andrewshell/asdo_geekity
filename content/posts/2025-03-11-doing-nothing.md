@@ -16,8 +16,6 @@ enclosure:
 
 The trail was covered in ice. Where people had walked, the snow was compacted and slick, and I was heading downhill over a lot of rocks. It’s easier to be present when you’re just trying not to slip and crack your head open.
 
-<!--more-->
-
 This weekend, I conducted an experiment. I headed to Blue Mound State Park, grabbed a notebook, and left my phone in the car. I wanted to step away from the constant stimulation and see if anything interesting surfaced.
 
 I spent four hours in nature, alternating between tromping through the elements and sitting and writing in my journal. The physicality of it was challenging as I’m an overweight, out-of-shape computer nerd. There were a lot of hills, which by themselves would have been challenging, but slipping and sliding in ice and mud made it even more of an ordeal.

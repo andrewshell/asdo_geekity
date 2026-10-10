@@ -11,8 +11,6 @@ migrated: true
 
 When you focus on the past (positive or negative), you're creating inertia. That's what habits are. They require effort to get started but then require minimal effort to keep them going.
 
-<!--more-->
-
 If you want to change your future, you're potentially fighting inertia, just like when you're driving your car. If you're going forward fast, it will take effort to get the vehicle to turn. If you try to turn too quickly, you're not accounting for inertia, and you will crash. Instead, you need to take the turn gradually. The faster you're going, the more gradual you'll need to turn.
 
 As someone who doesn't have a lot of patience for change, I need to remind myself of this reality. If I try to change something in my life drastically, there is a good chance I won't be able to sustain the change. I'm turning too quickly and driving too fast. It's a recipe for disaster.

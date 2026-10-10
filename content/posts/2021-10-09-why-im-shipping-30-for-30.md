@@ -11,8 +11,6 @@ migrated: true
 
 Today marks the first day of the October cohort of Ship 30 for 30. It's a writing challenge to publish an atomic essay (like this) every day for 30 days.
 
-<!--more-->
-
 ## Why did I join Ship 30 for 30?
 
 I've been writing online at least since 2004 and for the most part, it's been pretty inconsistent. There have been short bursts of writing here and there about a wide variety of topics. Most of my writing was simply for myself and I didn't care one way or another if anybody read it.

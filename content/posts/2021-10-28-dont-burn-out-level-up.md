@@ -11,8 +11,6 @@ migrated: true
 
 When you're driving, you shift into a higher gear so you can continue accelerating. If you continue accelerating at the current gear, you'll wear out your engine and burn up a lot of gas.
 
-<!--more-->
-
 The same thing applies to people. You're pushing yourself, you're trying to do more and get everything done, and you can physically feel yourself reaching the limit of what you can do.
 
 This is a sign that you need to shift to a higher gear, or you'll burn out.

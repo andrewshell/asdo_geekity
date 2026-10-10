@@ -16,17 +16,17 @@ I've been a big of a laggard when it comes around to the latest and greatest in 
 
 ```php
 class Model {
-    public function __call($name, $args) {
-        if (is_callable($this->$name)) {
-            return call_user_func_array($this->$name, $args);
-        }
-    }
+	public function __call($name, $args) {
+		if (is_callable($this->$name)) {
+			return call_user_func_array($this->$name, $args);
+		}
+	}
 }
 
 $m = new Model();
 
 $m->hello = function ($name) {
-    echo "Hello, {$name}";
+	echo "Hello, {$name}";
 };
 
 $m->hello('Andrew');

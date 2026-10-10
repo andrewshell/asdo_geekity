@@ -9,9 +9,7 @@ guid: https://blog.andrewshell.org/essays/philosophy-in-re-rss-20/
 migrated: true
 ---
 
-This morning I read [Philosophy in re RSS 2.0](http://essaysfromexodus.scripting.com/stories/storyReader$1744)
-
-<!--more-->
+This morning I read <a href="http://essaysfromexodus.scripting.com/stories/storyReader$1744">Philosophy in re RSS 2.0</a>
 
 My favorite quote was from Sean Gallagher "I mean, here we are, a country on the edge of being dragged into a war by some whack-job Texan with the IQ of a Post-It Note (TM), and people are badgering each other over RDF?"
 

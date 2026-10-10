@@ -11,8 +11,6 @@ migrated: true
 
 In this video, Douglas Engelbart [answers a question](https://youtu.be/xQx-tuW9A4Q?t=2197) about issue-based structured argumentation.
 
-<!--more-->
-
 I'm very interested in the idea of structured text. I've referenced Dorian Taylor's [The Symbol Management Problem](https://doriantaylor.com/the-symbol-management-problem) before, which is where I first learned about an [IBIS](https://privatealpha.com/ontology/ibis/1) (issue-based information system).
 
 This type of linked data, in conjunction with an outliner-wiki (like [Roam](https://roamresearch.com/)), could be interesting.

@@ -11,8 +11,6 @@ migrated: true
 
 I was very fortunate to stumble into my number one career hack earlier on.
 
-<!--more-->
-
 My first professional job was as a PHP developer, building content management systems for an agency. I was the only PHP developer at the company, and when I was hired, I barely knew anything about PHP. I had played around with it for my website, which had previously been static HTML (this was in 2003.)
 
 I struggled by myself for about a year. I had a stack of out-of-date books, and I didn't know what I was doing. I looked on Meetup.com for a PHP user group. There had been one, but there hadn't been any meetings for months. At about the same time, I attended a PHP conference in Toronto where I ran into many people from Madison. Everyone asked the same question "Is there a PHP group in Madison?"

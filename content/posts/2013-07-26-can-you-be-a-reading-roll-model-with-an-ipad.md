@@ -12,8 +12,6 @@ migrated: true
 
 My wife Andrea and I have no immediate plans to have children, but the topic has come up a couple of times. One area that we disagree on is the topic of homeschooling.
 
-<!--more-->
-
 I personally feel that with the exception of a few awesome teachers I was mostly let down by the public school system. I turned out okay, but that's mostly because of my rabid desire to learn new things and that was instilled in me by my parents.
 
 One book that I've been reading lately is [A Thomas Jefferson Education](https://www.tjed.org/product/a-thomas-jefferson-education/) by Oliver DeMille which really opened my eyes. It turns out the most effective teachers I've had were doing the [things described in this book](http://www.tjed.org/about-tjed/7-keys/).
@@ -26,4 +24,4 @@ Probably the number one thing that inspired me to read as a kid was our Encyclop
 
 Obviously there are more ways to inspire a child to read then just seeing their parents reading. The main one that comes to mind is reading to your child. My Dad read quite a few books to me and that certainly had an impact. It also would help to discuss what you're reading to your kids, so no matter what medium I'm reading, I can inspire them to learn more on their own.
 
-I certainly have plenty of time to figure this out. I'm probably over thinking things because current research says that [children teach themselves to read](https://www.psychologytoday.com/us/blog/freedom-to-learn/201002/children-teach-themselves-to-read). Maybe I'll just worry about it when the time comes.
+I certainly have plenty of time to figure this out. I'm probably over thinking things because current research says that [children teach themselves to read](http://www.psychologytoday.com/blog/freedom-learn/201002/children-teach-themselves-read). Maybe I'll just worry about it when the time comes.

@@ -13,8 +13,6 @@ migrated: true
 
 When I took Building a Second Brain, one of the concepts was "knowledge byproducts." The idea that as you're doing your work, you're creating things that could be useful later on in a different project.
 
-<!--more-->
-
 I decided that what I'd like to do is find a way to use my website to work (and think) in public and use technology under the hood to help surface connections and themes that I might not have identified otherwise.
 
 ## Roam
@@ -47,7 +45,7 @@ https://www.youtube.com/watch?v=TfIZY0s1JG0
 
 ## My Vision
 
-Perhaps, as I'm writing in my outline for my daily posts, I can link to subjects in a way that specifies the relationship between what I'm writing and the topic.
+Perhaps, as I'm writing in my outline for my daily posts, I can link to subjects in a way that specifies the relationship between what I'm writing and the topic. 
 
 For instance, in the IBIS demo, an object "responds to," is "supported by", or is "questioned by" a subject. This metadata can be used by the CMS when assembling backlinks on a wiki page. This way, instead of just seeing random backlinks, there is context, and the CMS can group the various contexts appropriately.
 

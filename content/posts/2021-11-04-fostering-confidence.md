@@ -11,8 +11,6 @@ migrated: true
 
 Today I interviewed for a leadership position at work. During the interview, the interviewer asked what my philosophy was for leading and mentoring people.
 
-<!--more-->
-
 I create an environment where it's safe to fail, I assign projects that are a stretch for them to accomplish, and I do everything I can to foster their confidence.
 
 Junior employees frequently have great ideas about how to solve problems. But, in many cases, they have better solutions because they are less engrained in "the way we do things here" and come up with unique solutions.

@@ -12,8 +12,6 @@ canonical_href: https://open.substack.com/pub/albexl/p/why-youre-great-at-settin
 
 Everyone’s talking about goal setting.
 
-<!--more-->
-
 You see it in books, podcasts, and blog posts. Everyone has a method. Most of them sound good on paper but fall apart in real life.
 
 I’ve tried all of them.
@@ -46,7 +44,7 @@ Every goal-setting method you’ve heard of tries to do the same thing: turn the
 
 That’s the whole point.
 
-## 1\. You Start at Top of the Funnel
+## 1. You Start at Top of the Funnel
 
 Let’s start at the top with “anything you might do.”
 
@@ -62,7 +60,7 @@ Some examples of life areas would be career, finances, health, or family.
 
 Let’s focus on your career.
 
-## 2\. You Define Your Long-Term Vision
+## 2. You Define Your Long-Term Vision
 
 Before we can start filtering down every possible career-focused task, we need to establish what kind of life you want to be living in 5-10 years.
 
@@ -78,7 +76,7 @@ It’s important to have both because your vision and values align now, but you 
 
 You don’t want to lock yourself into a particular vision and wake up in 10 years realizing you 100% achieved your vision and hate your life.
 
-## 3\. You Ask Yourself Who Do You Need To Become
+## 3. You Ask Yourself Who Do You Need To Become
 
 Next, you’ll identify who you must become to achieve this vision.
 
@@ -98,7 +96,7 @@ Your future self doesn’t need to be a 10 in everything.
 
 Now, you can see where you need to grow and where you lack.
 
-## 4\. You Set Your Mid-Funnel Goals
+## 4. You Set Your Mid-Funnel Goals
 
 Next, we can start to zero into the specific goals we need to set.
 

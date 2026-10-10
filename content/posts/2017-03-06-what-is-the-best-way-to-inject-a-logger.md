@@ -29,11 +29,11 @@ class MyClass {
 
 Pros
 
-- Cleanest implementation
+* Cleanest implementation
 
 Cons
 
-- Requires user to pass in a logger even if they don't want to log anything
+* Requires user to pass in a logger even if they don't want to log anything
 
 ## Optional in Constructor
 
@@ -52,12 +52,12 @@ class MyClass {
 
 Pros
 
-- No longer requires the user to pass in a logger
+* No longer requires the user to pass in a logger
 
 Cons
 
-- Clutters up the constructor
-- I consider using null a code smell
+* Clutters up the constructor
+* I consider using null a code smell
 
 ## Optional setLogger Method
 
@@ -75,12 +75,12 @@ class MyClass {
 
 Pros
 
-- Clean constructor
-- No nulls
+* Clean constructor
+* No nulls
 
 Cons
 
-- Instantiating with a logger requires two statements
+* Instantiating with a logger requires two statements
 
 ## Summary
 

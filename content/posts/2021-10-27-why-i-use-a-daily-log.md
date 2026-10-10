@@ -11,8 +11,6 @@ migrated: true
 
 How often do you find yourself on autopilot?
 
-<!--more-->
-
 In the early 2000s, I had a daily 50 minute (each way) commute through farmland. On my way home, I would have to make a left turn or else I'd end up in another town. I would regularly find that I had no idea where I was, unsure if I had missed my turn. I'd have to keep going and hope my turn was still ahead of me.
 
 ## You Need Milestones
@@ -29,7 +27,7 @@ You need a daily log. This isn't a long-form diary, just a record of what happen
 
 ## How I Log My Day
 
-At the beginning of the day, write out three sections:
+At the beginning of the day, write out three sections: 
 
 1. What's happening today? List upcoming appointments.
 2. What do I want to do today? List your top 2-3 tasks.

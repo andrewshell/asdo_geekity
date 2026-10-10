@@ -16,8 +16,6 @@ enclosure:
 
 At my last job, I could literally go days without accomplishing anything significant.
 
-<!--more-->
-
 I'd wake up with the best intentions, but then I'd open my computer and immediately feel overwhelmed by everything I needed to do. So, instead of tackling any of it, I'd escape into a game like Hogwarts Legacy or binge the Lord of the Rings extended cuts. Days would disappear.
 
 Other times, I'd be "productive," but I would work on completely the wrong things. I'd spend three days redesigning my personal website while my actual work deadlines piled up. Or I'd dive deep into a side project and suddenly realize I hadn't touched my main responsibilities all week.

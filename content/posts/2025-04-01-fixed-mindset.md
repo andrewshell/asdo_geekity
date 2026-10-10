@@ -16,8 +16,6 @@ enclosure:
 
 I bought [a course to improve my study skills and time management](https://programs.icanstudy.com/). I block time on my calendar to work on the course, but I keep missing my study sessions.
 
-<!--more-->
-
 The irony? The first module of the course talks specifically about urgency trapping, which is exactly why I kept missing those sessions. Each time I set aside time to study, I ended up doing tasks that felt more urgent instead.
 
 The course suggests tracking distractions to help manage this problem. But tracking is something I've resisted my whole life. Only recently have I managed to start tracking my diet and finances. I'm already seeing benefits and I'm making improvements, but this resistance persists.

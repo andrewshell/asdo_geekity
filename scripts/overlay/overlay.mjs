@@ -8,6 +8,7 @@ import { parseArgs } from 'node:util';
 
 import { createAssets } from './assets.mjs';
 import { buildPlan } from './plan.mjs';
+import { diffsMarkdown, overlayTsv } from './report.mjs';
 import { loadContent, loadSources } from './sources.mjs';
 import { validate } from './validate.mjs';
 
@@ -53,7 +54,8 @@ for (const doc of plan.unmatched) console.log(`overlay: 11ty ${doc} matches no i
 const outputs = [
   ...plan.writes.map((write) => ({ path: join(args.content, write.path), bytes: write.text })),
   ...[...assets.copies].map(([path, source]) => ({ path: join(uploadsDir, path), source })),
-  { path: join(args.local, 'reports/overlay.tsv'), bytes: tsv(['path', 'wp_id', 'origin', 'body_source', 'match', 'notes'], plan.rows) },
+  { path: join(args.local, 'reports/overlay.tsv'), bytes: overlayTsv(plan.rows) },
+  { path: join(args.local, 'reports/overlay-diffs.md'), bytes: diffsMarkdown(plan.diffs) },
 ];
 let written = 0;
 for (const output of outputs) {
@@ -69,10 +71,6 @@ for (const output of outputs) {
 }
 console.log(`overlay: ${written} file(s) ${args.check ? 'to write' : 'written'}, ${outputs.length - written} unchanged`);
 if (args.check && written > 0) process.exit(2);
-
-function tsv(header, rows) {
-  return [header, ...rows].map((row) => row.map((cell) => cell.replace(/[\t\n]/g, ' ')).join('\t')).join('\n') + '\n';
-}
 
 function listUploads(root) {
   const files = new Set();

@@ -14,9 +14,7 @@ enclosure:
   length: 5903173
 ---
 
-I thought I was just tired from a busy Easter weekend.
-
-<!--more-->
+I thought I was just tired from a busy Easter weekend. 
 
 A few days of family events and broken routines. I figured a good night’s sleep would fix it. But by the middle of the week, I was still exhausted. It was not the kind of tired that rest could solve.
 

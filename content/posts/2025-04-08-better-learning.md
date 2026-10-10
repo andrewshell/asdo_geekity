@@ -17,8 +17,6 @@ enclosure:
 
 At 43, I’m not scared of dying. I’m scared of wasting time.
 
-<!--more-->
-
 Neil deGrasse Tyson [says mortality gives life meaning](https://www.youtube.com/watch?v=RxN5YdFCye4&t=84s). I think it robs us of ambition.
 
 As I get older, I have less time left, and because of that, I can’t take the wild swings I would have when I was younger. What I prioritize to work on becomes much more important, and the feeling that if I’m going to work on a project, I need to “get it right” so I’m not wasting my limited time.

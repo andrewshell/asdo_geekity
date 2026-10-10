@@ -12,13 +12,11 @@ canonical_href: https://andrewshell.substack.com/p/defending-speech-we-disagree-
 
 Just about a week ago, Charlie Kirk was shot and killed during one of his college debates. Since then, a war has erupted between people who celebrated his death (or said they thought he had it coming) and those who believe that political violence is never acceptable.
 
-<!--more-->
-
 I've had a lot of thoughts over the last week, and I'd like to get my ideas out of my head for my own sanity, but also, I hope my thoughts can help bring people together in this dark time.
 
 Just to be clear on where I stand before I get started, I've voted democratic in every election I've participated in. The closest I got to voting republican would have been if Ron Paul made the ballot in 2012. I vote in every election, even small school board elections. I consider myself a centrist and do not agree with a lot of progressive issues. I didn't agree with a lot of things Charlie Kirk believed, but I regularly watched his content and enjoyed hearing the debate. When I heard that Charlie was shot, I felt sick to my stomach and mourned his passing. **I 100% believe that his murder was wrong.**
 
-_If you disagree with someone, you have a responsibility to do the work to understand their side as much as possible._ You should be able to argue their side as accurately as possible, because only then can you effectively argue against it. I hate watching debates where someone goes on a rant against something someone said, only to find out that they misquoted them and took what they said out of context. I have been seeing A LOT of this lately with people criticizing Charlie Kirk.
+*If you disagree with someone, you have a responsibility to do the work to understand their side as much as possible.* You should be able to argue their side as accurately as possible, because only then can you effectively argue against it. I hate watching debates where someone goes on a rant against something someone said, only to find out that they misquoted them and took what they said out of context. I have been seeing A LOT of this lately with people criticizing Charlie Kirk.
 
 Here are a few things that I believe. They are are pretty centrist and reasonable, but I'm open to good-faith conversations one-on-one with anyone who disagrees with me.
 
@@ -36,8 +34,8 @@ I don't think people should be getting fired for celebrating Charlie's killing, 
 
 I also don't think people should be getting fired for disagreeing with progressive ideologies like gender affirming care or abortion rights. It's okay to disagree with people as long as you're not making genuine threats of violence. Words are not violence. Silence is not violence. Violence is violence. We need to be able to have conversations and debates about these topics, and not socially or legally punish people for having these conversations. I don't think intentionally misgendering someone should be considered hate speech. I think you should use preferred pronouns, under most situations, because it's a kind thing to do.
 
-If you disagree with someone, it's okay and usually preferable to keep your mouth shut. If you can't say something nice, don't say it at all. I probably shouldn't post this, but my views aren't something that I'm seeing represented in the media. I hope that what I see as common sense will help bring people together and stop the progression of division that's destroying the world.
+If you disagree with someone, it's okay and usually preferable to keep your mouth shut. If you can't say something nice, don't say it at all. I probably shouldn't post this, but my views aren't something that I'm seeing represented in the media. I hope that what I see as common sense will help bring people together and stop the progression of division that's destroying the world. 
 
-One sensible take I listened to today that inspired me to write this is _Even in a World of Chaos, You're Still the Captain of Your Fate:_
+One sensible take I listened to today that inspired me to write this is *Even in a World of Chaos, You're Still the Captain of Your Fate:*
 
 https://www.youtube.com/watch?v=OOfe-_6AlwE

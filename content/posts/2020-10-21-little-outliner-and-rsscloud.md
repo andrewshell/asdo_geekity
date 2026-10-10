@@ -14,8 +14,6 @@ migrated: true
 
 Idea: Could we include a cloud tag in an OPML headline and have Little Outliner ping an rssCloud server with the public OPML url when it's updated? That way if we wanted to use an OPML file as a data source (blogging for instance) the consumers could subscribe to the file.
 
-<!--more-->
-
 ## [Dave Winer](http://scripting.com/2020/10/22.html#a165831)
 
 It's a good idea, but.. (sorry) -- OPML already has a realtime notification service, it came after rssCloud and is based on web sockets.
@@ -38,4 +36,4 @@ I would have some mechanism so if an outline had not changed over the last 5 min
 
 I don't want to have a server continuously connected to little outliner via web socket.
 
-Dave did mention to not jump to automating everything. To start out doing things manually. There is nothing preventing me from building a site with Gatsby pulling from an OPML file and deployed with Netlify. When I'm done writing something new and I want it deployed I can log into Netlify and manually trigger a rebuild.
+Dave did mention to not jump to automating everything. To start out doing things manually. There is nothing preventing me from building a site with Gatsby pulling from an OPML file and deployed with Netlify.  When I'm done writing something new and I want it deployed I can log into Netlify and manually trigger a rebuild.

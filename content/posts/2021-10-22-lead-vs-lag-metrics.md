@@ -11,8 +11,6 @@ migrated: true
 
 Yesterday, I mentioned (see [You Need a Goal Funnel](/2021/10/you-need-a-goal-funnel/)) that the 5th stage of your Goal Funnel is Lead Metrics.
 
-<!--more-->
-
 Today, I figured I would explain what lead metrics are and their partner lag metrics because it's a crucial distinction that I think many people overlook.
 
 ## Lag Metrics
@@ -23,8 +21,8 @@ If you want to make a million dollars, how will you do that? Of course, you're h
 
 ## Lead Metrics
 
-Lead metrics, on the other hand, are the things that you do have control over.  
-In the million-dollar example, you can decide how many people you'll call to try to sell your product. You can choose how many pieces of content you'll publish every week that direct people to your sales page.  
+Lead metrics, on the other hand, are the things that you do have control over.
+In the million-dollar example, you can decide how many people you'll call to try to sell your product. You can choose how many pieces of content you'll publish every week that direct people to your sales page.
 If you want to lose weight, you can control how many calories you eat every day. You can decide how many times a week you work out and for how long.
 
 ## You Need Both

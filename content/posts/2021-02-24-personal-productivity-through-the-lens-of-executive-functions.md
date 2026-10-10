@@ -13,6 +13,6 @@ https://www.youtube.com/watch?v=qmtaARlUmMY
 
 ## Notes
 
-- [Bullet Journal](https://bulletjournal.com/)
-- [TomatoTimer](https://tomato-timer.com/)
-- [Pomodoro Technique](https://www.pomodorotechnique.com/)
+* [Bullet Journal](https://bulletjournal.com/)
+* [TomatoTimer](https://tomato-timer.com/)
+* [Pomodoro Technique](https://www.pomodorotechnique.com/)

@@ -40,4 +40,4 @@ $adr->route('test', function ($params) {
 exit($adr->run($context, $stdio));
 ```
 
-Expect revisions and documentation to come. In the meantime, please post any comments here or as an [issue on GitHub](https://github.com/cadrephp/Cadre.CliAdr/issues).
+Expect revisions and documentation to come.  In the meantime, please post any comments here or as an [issue on GitHub](https://github.com/cadrephp/Cadre.CliAdr/issues).

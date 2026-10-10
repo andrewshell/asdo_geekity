@@ -13,8 +13,6 @@ image: /uploads/2024/05/how-to-build-a-time-tracking-app-in-react.webp
 
 In 2018, I built a time-tracking demo in React for a job I was applying for.
 
-<!--more-->
-
 ![Screenshot of Time Tracking Demo](/uploads/2024/05/time-tracking.png)
 
 I had spent the years prior working with Angular (via Ionic), but many of the jobs I'd seen asked for React.

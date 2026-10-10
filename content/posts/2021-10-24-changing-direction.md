@@ -10,10 +10,8 @@ migrated: true
 ---
 
 > "You cannot change your destination overnight, but you can change your direction." — Jim Rohn
-> 
-> 
 
-Jim Rohn was one of the original personal development teachers. He mentored Tony Robbins when Tony was 17 and was a lifelong friend.
+Jim Rohn was one of the original personal development teachers. He mentored Tony Robbins when Tony was 17 and was a lifelong friend. 
 
 His style was accessible, and his conversational delivery made his common-sense advice incredibly quotable.
 

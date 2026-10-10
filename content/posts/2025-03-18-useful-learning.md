@@ -16,27 +16,25 @@ enclosure:
 
 I’ve spent hundreds of hours reading books and taking courses, hoping they would help me grow. But most of the time, I finish and can’t remember a single thing that matters. There are no big ideas, no change, just a hollow, frustrating feeling that I wasted my time. I knew something had to change, so I started experimenting. What I’m trying now feels completely different.
 
-<!--more-->
-
 ## Background
 
 I’m curious. I always want to learn new things, and I dream about all the ways my life will change by reading this book or taking this course.
 
-However, I’m a busy guy, and the piles of content keep growing.
+However, I’m a busy guy, and the piles of content keep growing. 
 
 I first noticed a problem back in 2020. I had all these audiobooks and podcasts I was excited to get through. I filled every moment of downtime with audio. Going for long walks, shopping at the grocery store, or in the car.
 
 Brian Tracy notes that listening to audio programs during car rides can provide the equivalent of a university education each year, as it offers practical and condensed wisdom.
 
-My audiobook and podcast queue kept growing, and I listened at 2x speed to crank through as much as possible. However, I noticed that my brain couldn’t always handle it.
+My audiobook and podcast queue kept growing, and I listened at 2x speed to crank through as much as possible. However, I noticed that my brain couldn’t always handle it. 
 
 There were some days I could listen to audiobooks with no problem. On days I found books hard to concentrate on, I’d downshift to podcasts and music if that was too hard. Only as a matter of last resort would I downshift to silence if my mind was too scattered to absorb anything.
 
-The problem was that even on audiobook days, I wasn’t absorbing anything. At the end of the month, I couldn’t even remember what books I listened to, let alone any important takeaways.
+The problem was that even on audiobook days, I wasn’t absorbing anything. At the end of the month, I couldn’t even remember what books I listened to, let alone any important takeaways. 
 
 This was a bit of an existential crisis for me.
 
-I’ve always attached myself to the identity of a lifelong learner. My undiagnosed but likely autism lends itself to my ability to rattle off all sorts of weird trivia about subjects I’ve focused on through the years.
+I’ve always attached myself to the identity of a lifelong learner. My undiagnosed but likely autism lends itself to my ability to rattle off all sorts of weird trivia about subjects I’ve focused on through the years. 
 
 I was so busy trying to get through all this content, and then, on the other side, I realized it was all a waste of time, and I was no better off than if I had just sat and watched TV the entire time.
 
@@ -56,7 +54,7 @@ But I’m still not satisfied with my results. What I get in terms of real-world
 
 When I signed up for Building a Second Brain, I did so through Timothy Kenny’s affiliate link. I figured if I was going to spend $2,500 on this course, I should maximize my value, and he offered bonuses if I signed up through him.
 
-I purchased many of Timothy’s courses (on Udemy) and even hired him as a coach for a while. Much of his material is beyond me, but his ideas stick and eventually work their way into my daily practices.
+I purchased many of Timothy’s courses (on Udemy) and even hired him as a coach for a while. Much of his material is beyond me, but his ideas stick and eventually work their way into my daily practices. 
 
 Most importantly, Timothy doesn’t teach the same stuff as everyone else. Even if it’s the same subject, his approach is always unique.
 
@@ -66,7 +64,7 @@ One idea he put out there was creating a “One Pagerr” plan for each project.
 
 In a project one pagerr plan, it’s recommended to list a primary goal in the summary, then list goals, questions, and deliverables later in the plan.
 
-I think this is a key part that I’m missing. I’m hoping to learn things by reading books and taking courses, but I never take the time to define a learning project.
+I think this is a key part that I’m missing. I’m hoping to learn things by reading books and taking courses, but I never take the time to define a learning project. 
 
 My experiment is to define what I expect the outcome to be as precisely as possible before I take a course or read a book.
 

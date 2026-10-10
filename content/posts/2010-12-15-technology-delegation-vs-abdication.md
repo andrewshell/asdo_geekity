@@ -11,8 +11,6 @@ migrated: true
 
 This is a reply to [Why Gen Y is Smarter, From a Gen X](http://happyemergency.tumblr.com/post/2326325674/why-gen-y-is-smarter-from-a-gen-x)
 
-<!--more-->
-
 We are becoming more dependent on technology. The use of a GPS like they mention in the [TechCrunch article](https://techcrunch.com/2010/12/14/the-dangers-of-externalizing-knowledge/) is a good example. GPS is great since it allows you to get to places very easily without having to carry a ton of maps around. If you miss your exit or hit a detour you can get back on track quickly. However, if the GPS has invalid information or stops working many people would be completely lost, unable even to backtrack the way they came.
 
 The risk is not that we're outsourcing the storage of knowledge and facts, rather we're outsourcing our thinking. Sometimes that's a good thing. If you have a GPS that is getting a real-time feed of traffic conditions it may direct you a quicker route then you would have gone on your own. Mathematica can solve problems for you in seconds that would have been impossible or time-consuming if done by hand. We still need to have the ability to interpret the results we're getting so we know if it's accurate or not. We have to trust that the GPS map data is accurate but at the same time compare it to what we see in front of us. We don't want to drive off a cliff because the GPS tells us there is a bridge there.

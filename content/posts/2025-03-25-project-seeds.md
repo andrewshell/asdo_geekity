@@ -16,8 +16,6 @@ enclosure:
 
 Curiosity is desirable and powerful, but when fragmented, it becomes a liability. Every time you mindlessly consume content without context or an objective, you’re building a mental bottleneck.
 
-<!--more-->
-
 However, you want to make room for serendipity and be able to follow rabbit holes even if there lacks evidence of a connection to your goals and work.
 
 How do you balance following curiosity without falling into cognitive overload?

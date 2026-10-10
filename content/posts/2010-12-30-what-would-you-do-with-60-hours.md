@@ -11,8 +11,6 @@ migrated: true
 
 I'm not a huge fan of new years resolutions. I think most people throw out some big vague goal like "lose weight" or "start my own business" then forget about it by the end of January.
 
-<!--more-->
-
 I was just thinking of a different approach to new years resolutions. What could you accomplish if you spent 60 hours working on your goal in 2011? Well, guess what? That breaks down to approximately 10 minutes a day.
 
 If you just decide to spend 10 minutes every day working toward your goal you will spend about 5 hours a month or 60 hours a year.

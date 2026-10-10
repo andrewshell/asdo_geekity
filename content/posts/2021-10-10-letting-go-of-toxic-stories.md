@@ -11,11 +11,9 @@ migrated: true
 
 ## What stories are you telling yourself?
 
-_"I can't lose weight! No matter what I try, I sabotage myself. I have no self-control."_
+*"I can't lose weight! No matter what I try, I sabotage myself. I have no self-control."*
 
-<!--more-->
-
-I'm good at telling this story. I've been practicing it for years. Probably, most of my adult life. I'm a big dude. I'm six feet tall, and for most of the last decade, I've been around 250 lbs. In 2020 I gained an extra 30 lbs.
+I'm good at telling this story. I've been practicing it for years. Probably, most of my adult life. I'm a big dude. I'm six feet tall, and for most of the last decade, I've been around 250 lbs. In 2020 I gained an extra 30 lbs. 
 
 I guess getting divorced and being locked down in my apartment with Ben & Jerry wasn't a recipe for success.
 
@@ -31,4 +29,4 @@ Even if you can objectively look at these stories and tell yourself that they ar
 
 If you want to change your life, you have to embrace these stories. You have to acknowledge them and be honest about how they are helping you. It helps to visualize these stories as external entities, friends that have been with you for a long time.
 
-_"You've been a great friend for all these years. You've helped me make sense of this chaotic world. However, it's time we go our separate ways. It's clear to me that we're on different paths. I need new friends to help me through the next chapter of my life. I am so grateful for everything you've done for me. I love you. Goodbye."_
+*"You've been a great friend for all these years. You've helped me make sense of this chaotic world. However, it's time we go our separate ways. It's clear to me that we're on different paths. I need new friends to help me through the next chapter of my life. I am so grateful for everything you've done for me. I love you. Goodbye."*

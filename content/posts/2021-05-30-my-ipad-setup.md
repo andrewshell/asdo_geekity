@@ -11,10 +11,8 @@ migrated: true
 
 This morning I read [Peter Akkies Newsletter](https://peterakkies.net/) and he asks:
 
-<!--more-->
-
 > I’ve been spending way too much considering whether to buy one of those shiny new iPad Pros. If you own one, which screen size do you prefer?
-> 
+>
 > <cite>Peter Akkies</cite>
 
 I was going to respond via Twitter, but realized I had more than 280 characters to say.

@@ -11,8 +11,6 @@ migrated: true
 
 As a developer, I'm always reevaluating what tools I use to do my work. This can be what language I'm using, but also what frameworks, libraries or editors I'm using.
 
-<!--more-->
-
 I've been doing pretty much nothing but PHP for close to a decade and I love it. I know it's cool to dis PHP and talk about how awful it is, but honestly I think it's a great tool for what it's designed for. Recently I've been learning Node.js. Partly because it's fun, but also because I see JavaScript as the biggest threat to PHP.
 
 Now don't get me wrong, I don't think JavaScript is going to kill PHP (nothing ever dies) and I don't think Node.js will eclipse PHP in popularity anywhere in the near future. But the trend I see is that new applications are being built primarily in client side JavaScript and the back end is little more then an API. That API can be built in PHP, Ruby, Python, whatever. It's only logical to determine that if this trend continues, we'll end up with a lot of skilled JavaScript developers who don't want to write their APIs in a different language. That's where Node.js comes in.

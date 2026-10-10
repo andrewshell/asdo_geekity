@@ -11,8 +11,6 @@ migrated: true
 
 My daughter started 4K back in September. This school year is her first year going to elementary school. When I'm visiting her classroom for conferences and such, I'm overwhelmed by feelings of nostalgia.
 
-<!--more-->
-
 The classrooms, although not 100% like what I remember, have things like the alphabet cards hanging on the wall. I suspect when she gets older, there will be desks and whiteboards. I suspect they no longer use overhead projectors, but who knows.
 
 I was typically a good student and had my share of issues with friends and bullies, but generally, I liked school. I remember back to school shopping and the smell of my new backpack with all my supplies.

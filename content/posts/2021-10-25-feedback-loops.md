@@ -11,8 +11,6 @@ migrated: true
 
 The best way to grow is to implement systems that incorporate feedback loops.
 
-<!--more-->
-
 On Saturday, I talked about validating your lead metrics. This is one example of a powerful concept in personal development, Feedback loops.
 
 If you want to grow consistently, you need to implement feedback loops. A feedback loop is evidence that what you are doing is working.

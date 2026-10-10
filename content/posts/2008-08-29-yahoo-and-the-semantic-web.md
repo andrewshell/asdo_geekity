@@ -11,8 +11,6 @@ migrated: true
 
 At Netconcepts I've implemented [microformats](http://microformats.org/) in order to optimize content for search engines. An example of this would be the [hCard microformat](http://microformats.org/wiki/hcard) which we're using in the Allen Edmonds store locator. We marked up the content with classes like street-address and region. We're hoping that this will be used for local search.
 
-<!--more-->
-
 Today I was reading a post about a talk Rasmus Lerdorf (the creator of PHP who currently works at Yahoo) gave yesterday at DrupalCon where he mostly was talking about the performance of PHP frameworks. In the midst of this post, I read something interesting.
 
 Rasmus made a special point of highlighting the importance of embedding structured metadata into the page. RDFa allows you to embed data into your web pages and also lets you create custom vocabularies, or even better, reuse existing vocabularies. Why would you want to do this? SearchMonkey will go out and index this content and open up a rich search API to allow you to do intelligent queries. Well beyond what is possible with traditional search.

@@ -18,7 +18,7 @@ ActivityPub doesn't define how to find an actor object for a specific user. Inst
 
 WebFinger is a pre-defined URL that allows you to look up information about a specific resource. Here is an example of how Mastodon uses it:
 
-If you have a user in Mastodon `@andrewshell@indieweb.social`, you can request \`GET https://indieweb.social/.well-known/webfinger?resource=acct:andrewshell@indieweb.social` and get back a WebFinger document in json:
+If you have a user in Mastodon `@andrewshell@indieweb.social`, you can request `GET https://indieweb.social/.well-known/webfinger?resource=acct:andrewshell@indieweb.social` and get back a WebFinger document in json:
 
 ```json
 {

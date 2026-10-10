@@ -11,8 +11,6 @@ migrated: true
 
 Today is the last day of my Ship 30 for 30 cohort.
 
-<!--more-->
-
 When I started on October 9th, I said that success would simply be posting 30 items I'm proud of, so it was certainly a success.
 
 It started pretty easy, and I had a lot of notes that I could draw from. Notes from books I've read, courses I've taken, as well as a lot of life experience. The last two weeks were a bit more difficult.

@@ -11,8 +11,6 @@ migrated: true
 
 Yesterday, I discussed how to leverage your subconscious mind (see [5 Ways to Leverage Your Subconscious Mind](/2021/10/5-ways-to-leverage-your-subconscious-mind/)). Today, I want to give special attention to one aspect of the subconscious.
 
-<!--more-->
-
 I had mentioned how your subconscious uses strong emotion to prioritize work. I also mentioned how your subconscious will alert you to things in your environment that it identifies as important.
 
 This is one of the things that powers "The Law of Attraction." The idea behind the law of attraction is that you attract in your life that which you focus on the most. Your brain doesn't differentiate between wanting and not wanting, so if you're focused on your lack of money, your mind will continue to reinforce not having money.

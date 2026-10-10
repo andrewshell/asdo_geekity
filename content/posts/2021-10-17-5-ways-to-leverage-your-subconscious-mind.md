@@ -11,8 +11,6 @@ migrated: true
 
 Do you ever have a problem that no matter how hard you work at, you just can't figure it out? My inclination has been to power through, trying one thing after another until I figure it out, but usually, that leads to resistance and frustration. I've found another way that more often than not helps me solve my problems quickly and with less resistance.
 
-<!--more-->
-
 ## I let my subconscious mind solve it
 
 Your subconscious mind is your research assistant that digs through the deep archives of your memory, processes and files your notes, highlights key information, and delivers reports with the most important information to your consciousness.

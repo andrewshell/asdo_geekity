@@ -11,8 +11,6 @@ migrated: true
 
 How do you define productivity? For example, if I asked you if you've had a productive week, what criteria would you use?
 
-<!--more-->
-
 Defining productivity is tricky. Productivity content has an idea that the goal is to get as much work done as possible.
 
 Jade Bowler described productivity as "spending time well."
@@ -21,9 +19,9 @@ This idea aligns very well with how I view productivity.
 
 ## It's not about getting more work done. Work is one part of the picture.
 
-- Was I present with my daughter when we were spending time together?
-- Did I choose to focus on the best things at work?
-- Did I give myself enough margin around activities this week, so I felt calm?
+* Was I present with my daughter when we were spending time together?
+* Did I choose to focus on the best things at work?
+* Did I give myself enough margin around activities this week, so I felt calm?
 
 ## What is the best use of my time right now?
 

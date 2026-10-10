@@ -28,6 +28,11 @@ function splitBy(source, patterns, rewrite) {
   return out + rewrite(source.slice(at));
 }
 
+/** Applies `rewrite` to each fenced code block, fences included. */
+export function mapFences(source, rewrite) {
+  return source.replace(FENCE, rewrite);
+}
+
 /** Text outside code, for checks that must not trip on quoted samples. */
 export function textOutsideCode(source) {
   let text = '';

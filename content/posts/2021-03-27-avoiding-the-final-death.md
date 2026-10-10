@@ -11,8 +11,6 @@ migrated: true
 
 I talked to a friend yesterday about all the artifacts I collect and want to collect.
 
-<!--more-->
-
 I have a growing collection of [software from Living Videotext](/2020/11/my-growing-thinktank-collection/), a complete set of [Mondo 2000](https://en.wikipedia.org/wiki/MONDO_2000) magazines, and I was debating whether or not I wanted to spend $500 on [Origins of Cyberspace](https://www.jnorman.com/pages/books/38301/diana-h-hook-jeremy-m-norman/origins-of-cyberspace).
 
 He asked, "Does having these things make you feel good?"

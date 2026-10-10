@@ -11,8 +11,6 @@ migrated: true
 
 Yesterday, I talked about the difference between [lead and lag metrics](/2021/10/lead-vs-lag-metrics/) and why they are essential parts of your goal-setting funnel.
 
-<!--more-->
-
 Today, I will discuss making sure your lead metrics lead to your lag metrics using validated learning.
 
 ## Applying Validated Learning to Your Goal Funnel

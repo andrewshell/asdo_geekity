@@ -16,8 +16,6 @@ enclosure:
 
 Two weeks ago, I started a new role at PetPlace, and it's been incredible. The responsibility, the challenge, the potential for growth. Everything I'd hoped for. But there's been an unexpected side effect. I can feel myself getting close to burnout.
 
-<!--more-->
-
 This isn't your typical "I'm working too many hours" burnout. It's more subtle than that. As an individual contributor with emerging product owner responsibilities and potential management duties, my brain is being pushed to new limits every day. By the time I close my laptop, I'm mentally exhausted in a way I haven't experienced in years.
 
 The ripple effects have been immediate. I've been out of ketosis for three weeks despite sticking to my keto diet. Stress has a way of messing with even our best plans. My daily practices are still intact, but barely. And Midlife Momentum has shifted into what I can only call "maintenance mode."
