@@ -3,8 +3,6 @@ title: PHP Functions on the Fly
 date: '2012-06-14T06:00:00Z'
 updated: '2026-03-22T15:20:03Z'
 permalink: /2012/06/php-functions-on-the-fly/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=38

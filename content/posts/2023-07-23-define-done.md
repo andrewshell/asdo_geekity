@@ -2,8 +2,6 @@
 title: What does "done" look like?
 date: '2023-07-23T16:02:34Z'
 permalink: /2023/07/define-done/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=117

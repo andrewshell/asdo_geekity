@@ -2,8 +2,6 @@
 title: Don't Burn Out, Level Up
 date: '2021-10-28T20:57:37Z'
 permalink: /2021/10/dont-burn-out-level-up/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=105

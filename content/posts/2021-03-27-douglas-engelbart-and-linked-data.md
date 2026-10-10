@@ -2,8 +2,6 @@
 title: Douglas Engelbart and Linked Data
 date: '2021-03-27T11:06:13Z'
 permalink: /2021/03/douglas-engelbart-and-linked-data/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=82

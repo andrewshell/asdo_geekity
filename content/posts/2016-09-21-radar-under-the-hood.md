@@ -3,8 +3,6 @@ title: Radar Under the Hood
 date: '2016-09-21T20:23:10Z'
 updated: '2026-03-22T15:29:42Z'
 permalink: /2016/09/radar-under-the-hood/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=55
@@ -87,4 +85,4 @@ The whole thing is delivered as [Relay](https://github.com/relayphp/Relay.Relay)
 
 ## What Next?
 
-If you're interested in watching me demo Radar, you can watch my video [FutureProof Your Code](https://andrewshell.org/2016/09/futureproof-your-code/) where I talk about Clean Architecture and how to use Radar.
+If you're interested in watching me demo Radar, you can watch my video [FutureProof Your Code](/2016/09/futureproof-your-code/) where I talk about Clean Architecture and how to use Radar.

@@ -3,8 +3,6 @@ title: Small Pieces, Loosely Joined
 date: '2021-10-31T14:11:54Z'
 updated: '2026-03-22T15:49:58Z'
 permalink: /2021/10/small-pieces-loosely-joined/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=108

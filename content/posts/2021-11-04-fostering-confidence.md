@@ -2,8 +2,6 @@
 title: Fostering Confidence
 date: '2021-11-04T21:07:44Z'
 permalink: /2021/11/fostering-confidence/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=112

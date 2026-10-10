@@ -3,8 +3,6 @@ title: Adding a Blogroll to the Homepage
 date: '2024-10-05T02:52:48Z'
 updated: '2026-03-22T15:56:32Z'
 permalink: /2024/10/added-blogroll/
-categories:
-  - General
 draft: true
 author: andrew
 guid: https://blog.andrewshell.org/essays/added-blogroll/

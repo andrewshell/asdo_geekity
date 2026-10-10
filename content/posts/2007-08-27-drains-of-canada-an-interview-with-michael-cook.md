@@ -2,8 +2,6 @@
 title: 'Drains of Canada: An Interview with Michael Cook'
 date: '2007-08-27T06:00:00Z'
 permalink: /2007/08/drains-of-canada-an-interview-with-michael-cook/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=11

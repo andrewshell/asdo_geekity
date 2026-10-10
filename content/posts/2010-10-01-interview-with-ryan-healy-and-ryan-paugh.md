@@ -2,8 +2,6 @@
 title: Interview with Ryan Healy and Ryan Paugh
 date: '2010-10-01T06:00:00Z'
 permalink: /2010/10/interview-with-ryan-healy-and-ryan-paugh/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=20

@@ -2,8 +2,6 @@
 title: Expanding Your Passion
 date: '2010-08-23T06:00:00Z'
 permalink: /2010/08/expanding-your-passion/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=18

@@ -2,8 +2,6 @@
 title: Rock-It at Work - Start a Group
 date: '2011-06-29T06:00:00Z'
 permalink: /2011/06/rock-it-at-work-start-a-group/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=32

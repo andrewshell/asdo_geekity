@@ -3,8 +3,6 @@ title: Pausing Keto Diet
 date: '2025-10-16T10:58:43Z'
 updated: '2026-03-15T13:18:38Z'
 permalink: /2025/10/keto-update/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=151

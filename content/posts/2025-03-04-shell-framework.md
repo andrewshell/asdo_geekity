@@ -2,8 +2,6 @@
 title: How I’m Deciding Which Projects Are Worth Pursuing Right Now
 date: '2025-03-04T11:00:00Z'
 permalink: /2025/03/shell-framework/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=127

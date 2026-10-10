@@ -5,8 +5,6 @@ updated: '2026-03-22T15:00:38Z'
 permalink: /2016/10/lazyarray-officially-part-of-aura-di/
 redirect_from:
   - /2026/03/lazyarray-officially-part-of-aura-di/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=307

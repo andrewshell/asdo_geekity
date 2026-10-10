@@ -3,8 +3,6 @@ title: What is a social network?
 date: '2013-10-28T06:00:00Z'
 updated: '2026-03-22T16:14:25Z'
 permalink: /2013/10/what-is-a-social-network/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=48

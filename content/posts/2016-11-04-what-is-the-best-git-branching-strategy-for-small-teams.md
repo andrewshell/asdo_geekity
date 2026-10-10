@@ -3,8 +3,6 @@ title: What is the best git branching strategy for small teams?
 date: '2016-11-04T12:45:59Z'
 updated: '2026-03-22T15:38:00Z'
 permalink: /2016/11/what-is-the-best-git-branching-strategy-for-small-teams/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=62

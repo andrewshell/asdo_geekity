@@ -2,8 +2,6 @@
 title: How do you know what you stand for?
 date: '2009-12-11T06:00:00Z'
 permalink: /2009/12/how-do-you-know-what-you-stand-for/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=14

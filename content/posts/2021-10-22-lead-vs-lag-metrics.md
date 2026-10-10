@@ -2,8 +2,6 @@
 title: Lead vs Lag Metrics
 date: '2021-10-22T20:20:07Z'
 permalink: /2021/10/lead-vs-lag-metrics/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=99

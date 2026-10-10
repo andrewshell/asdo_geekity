@@ -2,8 +2,6 @@
 title: The Secret To Better Parenting Is Being Nearby, Not Being Perfect
 date: '2025-05-19T11:00:00Z'
 permalink: /2025/05/just-being-there/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=139

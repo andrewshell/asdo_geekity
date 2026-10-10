@@ -3,8 +3,6 @@ title: My Growing ThinkTank Collection
 date: '2020-11-09T02:17:18Z'
 updated: '2026-03-22T15:42:58Z'
 permalink: /2020/11/my-growing-thinktank-collection/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=75

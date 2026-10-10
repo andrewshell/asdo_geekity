@@ -2,8 +2,6 @@
 title: Changing Direction
 date: '2021-10-24T16:12:22Z'
 permalink: /2021/10/changing-direction/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=101

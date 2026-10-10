@@ -2,8 +2,6 @@
 title: Linked Data and the Semantic Web
 date: '2020-12-10T22:49:42Z'
 permalink: /2020/12/linked-data-and-the-semantic-web/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=77

@@ -12,11 +12,11 @@ activitypub:
 migrated: true
 ---
 
-I've been out of the WordPress plugin game for a while now. I closed my [Nofollow Links](https://andrewshell.org/2011/03/nofollow-links/) plugin back in 2021 and haven't kept up since then.
+I've been out of the WordPress plugin game for a while now. I closed my [Nofollow Links](/2011/03/nofollow-links/) plugin back in 2021 and haven't kept up since then.
 
 However, now I'm running WordPress again and looking to get back up to speed.
 
-Since I built and maintain the [RssCloud Server](https://andrewshell.org/notes/rsscloud-server/) and wanted to make sure my blog supports RssCloud, I installed the [RSS Cloud plugin](https://wordpress.org/plugins/rsscloud/), which seems to work, despite not having been updated since December, 2022.
+Since I built and maintain the [RssCloud Server](/notes/rsscloud-server/) and wanted to make sure my blog supports RssCloud, I installed the [RSS Cloud plugin](https://wordpress.org/plugins/rsscloud/), which seems to work, despite not having been updated since December, 2022.
 
 I decided to put a [copy of the plugin](https://github.com/rsscloud/rsscloud-wp-plugin) on GitHub so I can work on it and share it with the plugin maintainer. Boy, plugin development has changed a lot since 2021.
 

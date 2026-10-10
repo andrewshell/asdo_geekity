@@ -2,8 +2,6 @@
 title: The future of PHP (and JavaScript)
 date: '2013-08-16T06:00:00Z'
 permalink: /2013/08/the-future-of-php-and-javascript/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=46

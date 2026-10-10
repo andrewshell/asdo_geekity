@@ -2,8 +2,6 @@
 title: 'Transforming Fitness Goals: From Lag to Lead Metrics'
 date: '2024-05-08T13:07:32Z'
 permalink: /2024/05/fitness-goals/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=120

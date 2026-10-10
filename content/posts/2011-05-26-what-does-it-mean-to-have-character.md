@@ -2,8 +2,6 @@
 title: What does it mean to have character?
 date: '2011-05-26T06:00:00Z'
 permalink: /2011/05/what-does-it-mean-to-have-character/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=31

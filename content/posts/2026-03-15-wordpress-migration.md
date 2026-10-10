@@ -14,7 +14,7 @@ migrated: true
 
 I just completed a major update to my website. Two things at once. I've moved my site from blog.andrewshell.org to andrewshell.org (dropping the subdomain) and migrated it from [11ty](https://www.11ty.dev/) to [WordPress](https://wordpress.org/).
 
-I put a lot of effort into setting up redirects, so everything should keep working (I hate broken links). If you find I missed something, please [contact me](https://andrewshell.org/contact/).
+I put a lot of effort into setting up redirects, so everything should keep working (I hate broken links). If you find I missed something, please [contact me](/contact/).
 
 I have a few reasons for doing this:
 

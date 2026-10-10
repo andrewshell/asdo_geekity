@@ -3,8 +3,6 @@ title: 'Rebooting The News #86'
 date: '2011-03-14T06:00:00Z'
 updated: '2026-03-22T15:14:36Z'
 permalink: /2011/03/rebooting-the-news-86/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=26

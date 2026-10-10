@@ -2,8 +2,6 @@
 title: Apple and the future of TV
 date: '2012-02-18T06:00:00Z'
 permalink: /2012/02/apple-and-the-future-of-tv/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=34

@@ -12,7 +12,7 @@ guid: https://blog.andrewshell.org/essays/updating-rsscloud-server/
 migrated: true
 ---
 
-I've been slowly but surely working on version 2.0 of the [rssCloud server](https://andrewshell.org/2015/06/rebooting-rsscloud/) I built back in 2015.
+I've been slowly but surely working on version 2.0 of the [rssCloud server](/2015/06/rebooting-rsscloud/) I built back in 2015.
 
 <!--more-->
 

@@ -2,8 +2,6 @@
 title: Developers and the Growth Mindset
 date: '2011-05-09T06:00:00Z'
 permalink: /2011/05/developers-and-the-growth-mindset/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=30

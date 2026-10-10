@@ -2,8 +2,6 @@
 title: How Frontier got started
 date: '2020-10-31T01:31:08Z'
 permalink: /2020/10/how-frontier-got-started/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=72

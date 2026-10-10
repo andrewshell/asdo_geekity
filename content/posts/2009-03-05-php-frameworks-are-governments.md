@@ -2,8 +2,6 @@
 title: PHP Frameworks are Governments
 date: '2009-03-05T06:00:00Z'
 permalink: /2009/03/php-frameworks-are-governments/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=13

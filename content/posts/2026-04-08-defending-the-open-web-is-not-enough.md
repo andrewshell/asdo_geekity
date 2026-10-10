@@ -2,8 +2,6 @@
 title: Defending the Open Web Is Not Enough
 date: '2026-04-08T13:25:44Z'
 permalink: /2026/04/defending-the-open-web-is-not-enough/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=413

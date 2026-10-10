@@ -2,8 +2,6 @@
 title: Feeling School Nostalgia
 date: '2020-01-22T15:15:48Z'
 permalink: /2020/01/feeling-school-nostalgia/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=65

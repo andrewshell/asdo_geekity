@@ -2,8 +2,6 @@
 title: The Discipline of Doing Nothing Helped Me Get Clarity
 date: '2025-03-11T11:00:00Z'
 permalink: /2025/03/doing-nothing/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=128

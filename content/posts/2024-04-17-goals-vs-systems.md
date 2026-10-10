@@ -2,8 +2,6 @@
 title: 'First Define, Then Refine: How Goals Shape Successful Systems'
 date: '2024-04-17T11:07:01Z'
 permalink: /2024/04/goals-vs-systems/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=119

@@ -3,8 +3,6 @@ title: Getting started with Radar
 date: '2015-12-17T06:00:00Z'
 updated: '2026-03-22T16:30:28Z'
 permalink: /2015/12/getting-started-with-radar/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=53

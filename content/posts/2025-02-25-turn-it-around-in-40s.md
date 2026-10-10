@@ -2,8 +2,6 @@
 title: Think You Can’t Turn It Around in Your 40s? Read My Story
 date: '2025-02-25T11:00:00Z'
 permalink: /2025/02/turn-it-around-in-40s/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=126

@@ -2,8 +2,6 @@
 title: Letting Go of Toxic Stories
 date: '2021-10-10T16:57:03Z'
 permalink: /2021/10/letting-go-of-toxic-stories/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=87

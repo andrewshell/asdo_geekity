@@ -2,8 +2,6 @@
 title: Are You Productive?
 date: '2021-10-16T17:02:56Z'
 permalink: /2021/10/are-you-productive/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=93

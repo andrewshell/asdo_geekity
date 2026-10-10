@@ -2,8 +2,6 @@
 title: Joining Hyperboria
 date: '2013-03-13T20:44:21Z'
 permalink: /2013/03/joining-hyperboria/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=41

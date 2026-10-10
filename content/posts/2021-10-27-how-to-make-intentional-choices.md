@@ -2,8 +2,6 @@
 title: How to Make Intentional Choices
 date: '2021-10-27T18:50:51Z'
 permalink: /2021/10/how-to-make-intentional-choices/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=104

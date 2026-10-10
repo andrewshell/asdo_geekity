@@ -2,8 +2,6 @@
 title: A better social news experience?
 date: '2012-12-31T06:00:00Z'
 permalink: /2012/12/a-better-social-news-experience/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=40

@@ -2,8 +2,6 @@
 title: Structured data via RSS
 date: '2010-12-15T06:00:00Z'
 permalink: /2010/12/structured-data-via-rss/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=21

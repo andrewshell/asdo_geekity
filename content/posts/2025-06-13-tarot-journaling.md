@@ -16,4 +16,4 @@ I decided to share my [ThothGPT System Prompt](https://blog.andrewshell.org/note
 
 I've been using a variation of this prompt, first with ChatGPT and now with Claude, for several months. It has been an indispensable tool in my recent journey of self-development.
 
-I could see myself writing a mini-book and/or video tutorial about my journaling process. If this seems interesting, please [reach out](https://andrewshell.org/contact/).
+I could see myself writing a mini-book and/or video tutorial about my journaling process. If this seems interesting, please [reach out](/contact/).

@@ -3,8 +3,6 @@ title: Introducing Cadre.Module
 date: '2016-10-20T15:51:24Z'
 updated: '2026-03-22T15:35:22Z'
 permalink: /2016/10/introducing-cadremodule/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=60

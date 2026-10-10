@@ -2,8 +2,6 @@
 title: How To Get Things Done
 date: '2021-11-02T23:55:12Z'
 permalink: /2021/11/how-to-get-things-done/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=110

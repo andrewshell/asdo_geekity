@@ -2,8 +2,6 @@
 title: That's All Folks
 date: '2021-11-07T13:18:40Z'
 permalink: /2021/11/thats-all-folks/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=115

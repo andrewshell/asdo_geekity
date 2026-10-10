@@ -2,8 +2,6 @@
 title: RSS, FlipBoard and Me
 date: '2010-08-11T06:00:00Z'
 permalink: /2010/08/rss-flipboard-and-me/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=17

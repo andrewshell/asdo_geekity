@@ -3,8 +3,6 @@ title: Fediverse of Federated Things
 date: '2020-12-06T21:15:03Z'
 updated: '2026-03-22T15:43:26Z'
 permalink: /2020/12/fediverse-of-federated-things/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=76

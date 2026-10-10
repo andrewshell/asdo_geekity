@@ -2,8 +2,6 @@
 title: What would you do with 60 hours?
 date: '2010-12-30T06:00:00Z'
 permalink: /2010/12/what-would-you-do-with-60-hours/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=23

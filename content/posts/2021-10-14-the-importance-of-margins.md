@@ -2,8 +2,6 @@
 title: The Importance of Margins
 date: '2021-10-14T17:02:56Z'
 permalink: /2021/10/the-importance-of-margins/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=91

@@ -2,8 +2,6 @@
 title: Kickstart Madison Coworking
 date: '2010-05-18T06:00:00Z'
 permalink: /2010/05/kickstart-madison-coworking/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=15

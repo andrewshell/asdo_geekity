@@ -3,8 +3,6 @@ title: Alternate Linked Data Syntax
 date: '2020-12-23T21:07:54Z'
 updated: '2026-03-22T15:45:32Z'
 permalink: /2020/12/alternate-linked-data-syntax/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=78

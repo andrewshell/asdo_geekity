@@ -2,8 +2,6 @@
 title: Aligning with Success
 date: '2021-10-18T17:02:56Z'
 permalink: /2021/10/aligning-with-success/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=95

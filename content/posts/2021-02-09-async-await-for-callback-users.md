@@ -3,8 +3,6 @@ title: Async/Await for callback users
 date: '2021-02-09T17:25:18Z'
 updated: '2026-03-22T15:46:40Z'
 permalink: /2021/02/async-await-for-callback-users/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=80

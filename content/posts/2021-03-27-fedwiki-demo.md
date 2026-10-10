@@ -2,8 +2,6 @@
 title: FedWiki Demo
 date: '2021-03-27T15:51:01Z'
 permalink: /2021/03/fedwiki-demo/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=84

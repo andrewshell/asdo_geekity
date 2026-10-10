@@ -2,8 +2,6 @@
 title: Goal Brainstorming
 date: '2021-10-30T16:05:08Z'
 permalink: /2021/10/goal-brainstorming/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=107

@@ -3,8 +3,6 @@ title: My Weekly Checklist
 date: '2021-11-05T20:38:49Z'
 updated: '2026-03-22T15:49:29Z'
 permalink: /2021/11/my-weekly-checklist/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=113
@@ -12,7 +10,7 @@ guid: https://blog.andrewshell.org/essays/my-weekly-checklist/
 migrated: true
 ---
 
-Previously, I discussed reducing friction by using the simplest system that will get the job done (see [Small Pieces, Loosely Joined](https://andrewshell.org/2021/10/small-pieces-loosely-joined/)). I briefly described (at the end) that I used a weekly checklist to get through my week.
+Previously, I discussed reducing friction by using the simplest system that will get the job done (see [Small Pieces, Loosely Joined](/2021/10/small-pieces-loosely-joined/)). I briefly described (at the end) that I used a weekly checklist to get through my week.
 
 <!--more-->
 

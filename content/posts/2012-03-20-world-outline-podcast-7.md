@@ -3,8 +3,6 @@ title: 'World Outline Podcast #7'
 date: '2012-03-20T06:00:00Z'
 updated: '2026-03-22T15:11:16Z'
 permalink: /2012/03/world-outline-podcast-7/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=36

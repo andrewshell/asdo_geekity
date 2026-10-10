@@ -3,8 +3,6 @@ title: Can You Be a Reading Roll Model With an iPad?
 date: '2013-07-26T06:00:00Z'
 updated: '2026-03-22T16:36:22Z'
 permalink: /2013/07/can-you-be-a-reading-roll-model-with-an-ipad/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=44

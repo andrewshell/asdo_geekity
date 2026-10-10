@@ -2,8 +2,6 @@
 title: Finding Clarity in "Why?"
 date: '2021-11-02T01:25:11Z'
 permalink: /2021/11/finding-clarity-in-why/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=109

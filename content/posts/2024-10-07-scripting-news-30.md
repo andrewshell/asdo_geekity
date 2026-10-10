@@ -3,8 +3,6 @@ title: 30 Years of Scripting News and My Blogging Journey
 date: '2024-10-07T15:47:03Z'
 updated: '2026-03-22T16:23:52Z'
 permalink: /2024/10/scripting-news-30/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=124

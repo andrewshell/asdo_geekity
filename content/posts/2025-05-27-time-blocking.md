@@ -2,8 +2,6 @@
 title: When Everything Important Becomes Nothing Important
 date: '2025-05-27T11:00:00Z'
 permalink: /2025/05/time-blocking/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=140

@@ -2,8 +2,6 @@
 title: Giving Up On Web Ownership?
 date: '2011-02-18T06:00:00Z'
 permalink: /2011/02/giving-up-on-web-ownership/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=25

@@ -2,8 +2,6 @@
 title: Building a better Meetup
 date: '2013-10-04T06:00:00Z'
 permalink: /2013/10/building-a-better-meetup/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=47

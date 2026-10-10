@@ -2,8 +2,6 @@
 title: 8 Steps to Decide Project Priorities
 date: '2021-10-12T13:46:48Z'
 permalink: /2021/10/8-steps-to-decide-project-priorities/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=89

@@ -2,8 +2,6 @@
 title: Yahoo and the semantic web
 date: '2008-08-29T06:00:00Z'
 permalink: /2008/08/yahoo-and-the-semantic-web/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=12

@@ -2,8 +2,6 @@
 title: Dead Drops 'How to'
 date: '2012-09-12T06:00:00Z'
 permalink: /2012/09/dead-drops-how-to/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=39

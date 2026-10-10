@@ -2,8 +2,6 @@
 title: 'Personal Productivity: Through the Lens of Executive Functions'
 date: '2021-02-24T20:14:02Z'
 permalink: /2021/02/personal-productivity-through-the-lens-of-executive-functions/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=81

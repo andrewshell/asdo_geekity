@@ -2,8 +2,6 @@
 title: Digital Decentralism
 date: '2012-01-23T06:00:00Z'
 permalink: /2012/01/digital-decentralism/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=33

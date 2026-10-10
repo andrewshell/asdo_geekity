@@ -2,8 +2,6 @@
 title: Don't Fight Inertia
 date: '2021-10-30T02:48:06Z'
 permalink: /2021/10/dont-fight-inertia/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=106

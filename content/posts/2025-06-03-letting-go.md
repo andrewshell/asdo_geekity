@@ -2,8 +2,6 @@
 title: When Growing Means Letting Go
 date: '2025-06-03T11:00:00Z'
 permalink: /2025/06/letting-go/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=141

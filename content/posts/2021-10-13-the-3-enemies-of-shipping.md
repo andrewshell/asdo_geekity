@@ -2,8 +2,6 @@
 title: The 3 Enemies of Shipping
 date: '2021-10-13T17:02:56Z'
 permalink: /2021/10/the-3-enemies-of-shipping/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=90

@@ -3,8 +3,6 @@ title: WebFinger for ActivityPub Feed Discovery
 date: '2024-02-07T17:46:08Z'
 updated: '2026-03-22T15:53:34Z'
 permalink: /2024/02/webfinger-for-activitypub-feed-discovery/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=118

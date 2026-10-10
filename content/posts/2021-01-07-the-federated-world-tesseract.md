@@ -2,8 +2,6 @@
 title: The Federated World Tesseract
 date: '2021-01-07T17:00:00Z'
 permalink: /2021/01/the-federated-world-tesseract/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=79

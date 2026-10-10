@@ -5,7 +5,7 @@ author: andrew
 migrated: true
 ---
 
-> This note is my attempt at synthesizing and combining [Cal Newport's](https://calnewport.com/) Deep Life Stack 2.0 and Planning System. The goal will be to continue tweaking it as I learn more from Cal. Links to his sources will be at the bottom under "[References](https://andrewshell.org/notes/deep-life-stack/#references)."
+> This note is my attempt at synthesizing and combining [Cal Newport's](https://calnewport.com/) Deep Life Stack 2.0 and Planning System. The goal will be to continue tweaking it as I learn more from Cal. Links to his sources will be at the bottom under "[References](/notes/deep-life-stack/#references)."
 
 ## Why the Deep Life
 
@@ -41,7 +41,7 @@ Pick **three keystone habits**, one in each of the categories below, that you do
 - **Mind.** Sharpen the instrument. The default best bet is a **reading habit** built into the day.
 - **Heart.** Other people. For example, text or call a different friend or family member each day, or have a real check-in conversation with your partner or kids daily.
 
-Each iteration of the stack, **upcharge** these. The starter walk turns into a serious workout routine over a few cycles. In Cal's own [strategic plans](https://andrewshell.org/notes/deep-life-stack/#career-and-personal-strategic-plans), he maintains an evolving list of core disciplines, sometimes tracked with metrics.
+Each iteration of the stack, **upcharge** these. The starter walk turns into a serious workout routine over a few cycles. In Cal's own [strategic plans](/notes/deep-life-stack/#career-and-personal-strategic-plans), he maintains an evolving list of core disciplines, sometimes tracked with metrics.
 
 ### Control
 
@@ -53,7 +53,7 @@ The mechanics for running this layer are described in detail under [Cal Newport'
 
 #### Multi-Scale Planning at a Glance
 
-- Create [strategic plans](https://andrewshell.org/notes/deep-life-stack/#career-and-personal-strategic-plans) for your semester or quarter.
+- Create [strategic plans](/notes/deep-life-stack/#career-and-personal-strategic-plans) for your semester or quarter.
 - Quarterly plan informs your weekly plan.
   1. Choose a schedule of work hours that gives the right balance of effort and relaxation.
   2. Do whatever it takes to avoid violating this schedule.
@@ -184,7 +184,7 @@ Maintain in your strategic plans an **evolving list of core disciplines**, the h
 
 Track them with **metrics** when you can. Cal uses metric codes in the planning space of his time-block planner (_did I do this today, did I do that today_) so he can see the streaks. It's fine to take breaks from metric tracking during summer or recovery periods. The disciplines themselves are the point, not the tracking.
 
-These disciplines map directly onto the **keystone habits** described in the Discipline layer of [Stage One](https://andrewshell.org/notes/deep-life-stack/#stage-one-become-a-capable-human-being). The planning system is where they live, get tracked, and evolve across years of iteration. Cal notes that disciplines were the last category he added to his own system. Informal commitments didn't feel real to him until they were written down explicitly here.
+These disciplines map directly onto the **keystone habits** described in the Discipline layer of [Stage One](/notes/deep-life-stack/#stage-one-become-a-capable-human-being). The planning system is where they live, get tracked, and evolve across years of iteration. Cal notes that disciplines were the last category he added to his own system. Informal commitments didn't feel real to him until they were written down explicitly here.
 
 ## References
 

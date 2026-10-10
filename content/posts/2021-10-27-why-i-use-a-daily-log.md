@@ -2,8 +2,6 @@
 title: Why I Use a Daily Log
 date: '2021-10-27T02:04:00Z'
 permalink: /2021/10/why-i-use-a-daily-log/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=103

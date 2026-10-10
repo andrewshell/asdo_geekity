@@ -2,8 +2,6 @@
 title: Following Outside of Twitter
 date: '2011-05-01T06:00:00Z'
 permalink: /2011/05/following-outside-of-twitter/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=29

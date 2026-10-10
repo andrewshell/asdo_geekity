@@ -2,8 +2,6 @@
 title: Rethinking Blogs
 date: '2020-10-18T15:10:25Z'
 permalink: /2020/10/re-thinking-blogs/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=68

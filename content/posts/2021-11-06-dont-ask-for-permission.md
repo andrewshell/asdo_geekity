@@ -2,8 +2,6 @@
 title: Don't Ask for Permission
 date: '2021-11-06T14:40:57Z'
 permalink: /2021/11/dont-ask-for-permission/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=114

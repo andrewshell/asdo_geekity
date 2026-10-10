@@ -2,8 +2,6 @@
 title: Identifying my priorities
 date: '2014-01-21T06:00:00Z'
 permalink: /2014/01/identifying-my-priorities/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=49

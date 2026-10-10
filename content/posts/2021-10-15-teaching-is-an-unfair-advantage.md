@@ -2,8 +2,6 @@
 title: Teaching is an Unfair Advantage
 date: '2021-10-15T17:02:56Z'
 permalink: /2021/10/teaching-is-an-unfair-advantage/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=92

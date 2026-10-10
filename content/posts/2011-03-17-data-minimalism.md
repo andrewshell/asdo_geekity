@@ -2,8 +2,6 @@
 title: Data Minimalism
 date: '2011-03-17T06:00:00Z'
 permalink: /2011/03/data-minimalism/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=27

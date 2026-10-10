@@ -2,8 +2,6 @@
 title: Fourth of July in New House
 date: '2013-07-04T06:00:00Z'
 permalink: /2013/07/fourth-of-july-in-new-house/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=43

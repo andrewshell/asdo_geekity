@@ -2,8 +2,6 @@
 title: Interview with Greg Tracy
 date: '2010-06-29T06:00:00Z'
 permalink: /2010/06/interview-with-greg-tracy/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=16

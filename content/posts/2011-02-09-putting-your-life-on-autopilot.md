@@ -2,8 +2,6 @@
 title: Putting your life on autopilot
 date: '2011-02-09T06:00:00Z'
 permalink: /2011/02/putting-your-life-on-autopilot/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=24

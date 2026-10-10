@@ -3,8 +3,6 @@ title: Improving My Code
 date: '2013-08-02T06:00:00Z'
 updated: '2026-03-22T16:41:20Z'
 permalink: /2013/08/improving-my-code/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=45

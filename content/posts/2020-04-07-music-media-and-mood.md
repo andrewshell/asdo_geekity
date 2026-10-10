@@ -2,8 +2,6 @@
 title: Music, Media, and Mood
 date: '2020-04-07T13:50:19Z'
 permalink: /2020/04/music-media-and-mood/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=67

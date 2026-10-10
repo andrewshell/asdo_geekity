@@ -2,8 +2,6 @@
 title: You Need a Goal Funnel
 date: '2021-10-21T17:02:56Z'
 permalink: /2021/10/you-need-a-goal-funnel/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=98

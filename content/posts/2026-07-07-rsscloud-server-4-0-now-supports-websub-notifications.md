@@ -15,7 +15,7 @@ activitypub:
 migrated: true
 ---
 
-Over the weekend, [I released rssCloud Server 4.0](https://andrewshell.org/2026/07/announcing-the-rsscloud-server-4-0-release/) and wanted to discuss how I added WebSub support to the server.
+Over the weekend, [I released rssCloud Server 4.0](/2026/07/announcing-the-rsscloud-server-4-0-release/) and wanted to discuss how I added WebSub support to the server.
 
 [WebSub](https://www.w3.org/TR/websub/) is an alternative protocol that has the same purpose as rssCloud: to notify subscribers of real-time updates.
 

@@ -1,0 +1,75 @@
+#!/usr/bin/env node
+// Applies this site's deviations from the WordPress import (D1, D2, D5 and the
+// small page edits) on top of `geekity import wordpress`. Rerunnable: a second
+// run writes nothing.
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join, relative, resolve } from 'node:path';
+import { parseArgs } from 'node:util';
+
+import { buildPlan } from './plan.mjs';
+import { loadContent, loadSources } from './sources.mjs';
+import { validate } from './validate.mjs';
+
+const here = dirname(new URL(import.meta.url).pathname);
+const { values: args } = parseArgs({
+  options: {
+    local: { type: 'string', default: resolve(here, '../../_local') },
+    eleventy: { type: 'string', default: resolve(process.env.HOME ?? '', 'code/personal/blog-asdo-11ty') },
+    content: { type: 'string', default: resolve(here, '../../content') },
+    check: { type: 'boolean', default: false },
+  },
+});
+
+const sources = loadSources({
+  local: args.local,
+  eleventy: args.eleventy,
+  overrides: join(here, 'overrides.json'),
+});
+const content = loadContent(args.content);
+const plan = buildPlan(sources, content);
+
+const finalDocs = new Map([...content.files].map(([path, text]) => [path, { path, text, swapped: false }]));
+for (const write of plan.writes) {
+  const changed = content.files.get(write.path) !== write.text;
+  finalDocs.set(write.path, { path: write.path, text: write.text, swapped: changed || write.swapped === true });
+}
+const failures = validate([...finalDocs.values()], listUploads(join(args.content, 'uploads')));
+if (failures.length > 0) {
+  console.error(`overlay: ${failures.length} problem(s), nothing written`);
+  for (const failure of failures) console.error(`  ${failure}`);
+  process.exit(1);
+}
+
+const outputs = [
+  ...plan.writes.map((write) => ({ path: join(args.content, write.path), bytes: write.text })),
+  { path: join(args.local, 'reports/overlay.tsv'), bytes: tsv(['path', 'wp_id', 'origin', 'body_source', 'match', 'notes'], plan.rows) },
+];
+let written = 0;
+for (const output of outputs) {
+  if (existsSync(output.path) && readFileSync(output.path).equals(Buffer.from(output.bytes))) continue;
+  written += 1;
+  if (args.check) console.log(`would write ${relative(process.cwd(), output.path)}`);
+  else {
+    mkdirSync(dirname(output.path), { recursive: true });
+    writeFileSync(output.path, output.bytes);
+  }
+}
+console.log(`overlay: ${written} file(s) ${args.check ? 'to write' : 'written'}, ${outputs.length - written} unchanged`);
+if (args.check && written > 0) process.exit(2);
+
+function tsv(header, rows) {
+  return [header, ...rows].map((row) => row.map((cell) => cell.replace(/[\t\n]/g, ' ')).join('\t')).join('\n') + '\n';
+}
+
+function listUploads(root) {
+  const files = new Set();
+  const walk = (dir) => {
+    for (const entry of readdirSync(dir, { withFileTypes: true })) {
+      const path = join(dir, entry.name);
+      if (entry.isDirectory()) walk(path);
+      else files.add(relative(root, path));
+    }
+  };
+  if (existsSync(root)) walk(root);
+  return files;
+}

@@ -2,8 +2,6 @@
 title: Defending Speech We Disagree With
 date: '2025-09-16T13:40:12Z'
 permalink: /2025/09/defending-speech-we-disagree-with/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=142

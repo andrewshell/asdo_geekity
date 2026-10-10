@@ -3,8 +3,6 @@ title: Why I Treat My Questions Like a Learning Compass
 date: '2025-04-15T11:00:00Z'
 updated: '2026-03-22T16:26:38Z'
 permalink: /2025/04/learning-questions/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=134

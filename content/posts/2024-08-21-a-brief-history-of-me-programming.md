@@ -3,8 +3,6 @@ title: A Brief History of Me Programming
 date: '2024-08-21T19:34:10Z'
 updated: '2026-03-22T15:54:48Z'
 permalink: /2024/08/a-brief-history-of-me-programming/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=122

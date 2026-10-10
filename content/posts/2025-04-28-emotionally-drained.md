@@ -2,8 +2,6 @@
 title: I Didn’t Realize Growth Could Leave Me This Exhausted
 date: '2025-04-28T11:00:00Z'
 permalink: /2025/04/emotionally-drained/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=136

@@ -3,6 +3,7 @@ title: Contact Me
 permalink: /contact/
 author: andrew
 migrated: true
+contact: true
 ---
 
 I love hearing from people, so please e-mail me and introduce yourself.

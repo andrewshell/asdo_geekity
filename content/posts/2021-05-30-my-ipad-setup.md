@@ -2,8 +2,6 @@
 title: My iPad Setup
 date: '2021-05-30T14:01:33Z'
 permalink: /2021/05/my-ipad-setup/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=85

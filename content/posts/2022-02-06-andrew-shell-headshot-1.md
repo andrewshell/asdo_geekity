@@ -3,8 +3,6 @@ title: Andrew Shell Headshot 1
 date: '2022-02-06T01:03:49Z'
 updated: '2026-03-22T15:52:04Z'
 permalink: /2022/02/andrew-shell-headshot-1/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=116

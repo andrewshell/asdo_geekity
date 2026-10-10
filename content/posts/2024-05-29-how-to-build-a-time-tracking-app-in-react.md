@@ -3,8 +3,6 @@ title: How To Build A Time Tracking App In React
 date: '2024-05-29T16:58:44Z'
 updated: '2026-03-22T15:54:17Z'
 permalink: /2024/05/how-to-build-a-time-tracking-app-in-react/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=121

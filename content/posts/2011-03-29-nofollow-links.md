@@ -3,8 +3,6 @@ title: Nofollow Links
 date: '2011-03-29T16:52:31Z'
 updated: '2026-03-28T17:00:11Z'
 permalink: /2011/03/nofollow-links/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=379

@@ -2,8 +2,6 @@
 title: Facebook Comments
 date: '2015-05-23T06:00:00Z'
 permalink: /2015/05/facebook-comments/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=50

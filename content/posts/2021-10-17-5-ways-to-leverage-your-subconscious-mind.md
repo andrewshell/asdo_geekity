@@ -2,8 +2,6 @@
 title: 5 Ways to Leverage Your Subconscious Mind
 date: '2021-10-17T17:02:56Z'
 permalink: /2021/10/5-ways-to-leverage-your-subconscious-mind/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=94

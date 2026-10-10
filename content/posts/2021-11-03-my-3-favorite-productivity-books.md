@@ -2,8 +2,6 @@
 title: My 3 Favorite Productivity Books
 date: '2021-11-03T21:54:16Z'
 permalink: /2021/11/my-3-favorite-productivity-books/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=111

@@ -4,8 +4,6 @@ updated: '2026-10-07T23:08:46Z'
 permalink: /2026/10/the-web-of-markdown/
 tags:
   - indieweb
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=1130

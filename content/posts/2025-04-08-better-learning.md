@@ -3,8 +3,6 @@ title: How I’m Trying to Learn Before It’s Too Late
 date: '2025-04-08T11:00:00Z'
 updated: '2026-03-22T16:10:15Z'
 permalink: /2025/04/better-learning/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=132

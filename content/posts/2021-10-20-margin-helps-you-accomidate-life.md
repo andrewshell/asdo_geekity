@@ -2,8 +2,6 @@
 title: Margin Helps You Live Life
 date: '2021-10-20T17:02:56Z'
 permalink: /2021/10/margin-helps-you-accomidate-life/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=97

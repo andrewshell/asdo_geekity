@@ -2,8 +2,6 @@
 title: 20 Questions for Overcoming Procrastination
 date: '2021-10-11T17:02:56Z'
 permalink: /2021/10/20-questions-for-overcoming-procrastination/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=88

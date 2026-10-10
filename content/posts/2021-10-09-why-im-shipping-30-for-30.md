@@ -2,8 +2,6 @@
 title: Why I'm Shipping 30 for 30?
 date: '2021-10-09T16:47:34Z'
 permalink: /2021/10/why-im-shipping-30-for-30/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=86

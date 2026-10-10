@@ -2,8 +2,6 @@
 title: Why you’re great at setting bad goals — and how to fix it in 3 steps
 date: '2025-04-14T14:00:00Z'
 permalink: /2025/04/great-at-setting-bad-goals/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=133

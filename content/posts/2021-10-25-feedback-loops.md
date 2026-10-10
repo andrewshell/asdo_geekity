@@ -2,8 +2,6 @@
 title: Feedback Loops
 date: '2021-10-25T13:38:03Z'
 permalink: /2021/10/feedback-loops/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=102

@@ -2,8 +2,6 @@
 title: Avoiding the Final Death
 date: '2021-03-27T11:34:20Z'
 permalink: /2021/03/avoiding-the-final-death/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=83

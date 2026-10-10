@@ -2,8 +2,6 @@
 title: Heart Surgery
 date: '2013-05-02T06:00:00Z'
 permalink: /2013/05/heart-surgery/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=42

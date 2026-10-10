@@ -2,8 +2,6 @@
 title: I Just Quit My Job of 5 Years — And I'm Terrified
 date: '2025-05-06T11:00:00Z'
 permalink: /2025/05/quit-my-job/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=137

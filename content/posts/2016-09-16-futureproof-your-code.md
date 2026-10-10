@@ -2,8 +2,6 @@
 title: FutureProof Your Code
 date: '2016-09-16T19:46:52Z'
 permalink: /2016/09/futureproof-your-code/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=54

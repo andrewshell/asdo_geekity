@@ -3,8 +3,6 @@ title: Using Action-Domain-Responder on the command line
 date: '2016-10-22T14:39:24Z'
 updated: '2026-03-22T15:36:13Z'
 permalink: /2016/10/using-action-domain-responder-on-the-command-line/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=61

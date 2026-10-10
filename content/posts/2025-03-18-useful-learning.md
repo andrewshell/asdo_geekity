@@ -2,8 +2,6 @@
 title: How I’m Making My Learning Actually Useful
 date: '2025-03-18T11:00:00Z'
 permalink: /2025/03/useful-learning/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=129

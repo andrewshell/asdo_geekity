@@ -2,8 +2,6 @@
 title: Philosophy in re RSS 2.0
 date: '2020-11-02T16:02:25Z'
 permalink: /2020/11/philosophy-in-re-rss-20/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=73

@@ -3,8 +3,6 @@ title: Understanding Javascript Object References
 date: '2019-11-12T06:00:00Z'
 updated: '2026-03-22T16:25:11Z'
 permalink: /2019/11/understanding-javascript-object-references/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=64

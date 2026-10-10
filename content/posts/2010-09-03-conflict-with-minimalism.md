@@ -2,8 +2,6 @@
 title: Conflict with Minimalism
 date: '2010-09-03T06:00:00Z'
 permalink: /2010/09/conflict-with-minimalism/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=19

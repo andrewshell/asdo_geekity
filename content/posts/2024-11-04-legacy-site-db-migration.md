@@ -2,8 +2,6 @@
 title: Tackling Database Migration to Restore a Legacy Site
 date: '2024-11-04T14:42:00Z'
 permalink: /2024/11/legacy-site-db-migration/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=125

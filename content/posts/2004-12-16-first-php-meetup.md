@@ -2,8 +2,6 @@
 title: First PHP Meetup
 date: '2004-12-16T06:00:00Z'
 permalink: /2004/12/first-php-meetup/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=8

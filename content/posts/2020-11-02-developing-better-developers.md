@@ -2,8 +2,6 @@
 title: Developing Better Developers
 date: '2020-11-02T16:32:45Z'
 permalink: /2020/11/developing-better-developers/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=74

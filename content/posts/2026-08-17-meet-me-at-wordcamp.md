@@ -6,8 +6,6 @@ tags:
   - WordCamp
   - wordpress
   - WPUS
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=813

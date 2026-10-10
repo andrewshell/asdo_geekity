@@ -5,8 +5,6 @@ updated: '2026-03-22T14:56:53Z'
 permalink: /2016/09/symfony-forms-and-radar-part-2/
 redirect_from:
   - /2026/03/symfony-forms-and-radar-part-2/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=297

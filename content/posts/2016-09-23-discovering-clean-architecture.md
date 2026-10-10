@@ -3,8 +3,6 @@ title: Discovering Clean Architecture
 date: '2016-09-23T05:00:34Z'
 updated: '2026-03-22T15:30:59Z'
 permalink: /2016/09/discovering-clean-architecture/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=56

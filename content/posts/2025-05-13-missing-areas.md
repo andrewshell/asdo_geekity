@@ -2,8 +2,6 @@
 title: How the Most Important Parts of My Life Never Made It to My Journal
 date: '2025-05-13T11:00:00Z'
 permalink: /2025/05/missing-areas/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=138

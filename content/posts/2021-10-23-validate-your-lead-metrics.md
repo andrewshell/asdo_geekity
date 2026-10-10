@@ -2,8 +2,6 @@
 title: Validate Your Lead Metrics
 date: '2021-10-23T15:09:10Z'
 permalink: /2021/10/validate-your-lead-metrics/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=100

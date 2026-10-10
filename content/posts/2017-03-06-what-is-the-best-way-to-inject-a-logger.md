@@ -3,8 +3,6 @@ title: What is the best way to inject a logger?
 date: '2017-03-06T16:34:00Z'
 updated: '2026-03-22T15:04:06Z'
 permalink: /2017/03/what-is-the-best-way-to-inject-a-logger/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=63

@@ -2,8 +2,6 @@
 title: My Favorite Useful and Weird Book
 date: '2021-10-19T17:02:56Z'
 permalink: /2021/10/my-favorite-useful-and-weird-book/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=96

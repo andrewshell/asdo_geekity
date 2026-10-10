@@ -2,8 +2,6 @@
 title: Technology delegation vs abdication
 date: '2010-12-15T06:00:00Z'
 permalink: /2010/12/technology-delegation-vs-abdication/
-categories:
-  - General
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=22
