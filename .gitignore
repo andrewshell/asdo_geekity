@@ -1,0 +1,5 @@
+.env
+data/
+plugins/
+_local/
+.DS_Store
