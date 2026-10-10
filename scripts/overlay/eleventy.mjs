@@ -6,18 +6,28 @@
 import { mapOutsideCode, rewriteLinks, siteRelative } from './rewrite.mjs';
 
 const BLOG_ESSAY_GUID = 'https://blog.andrewshell.org/essays/';
-// Posts that came over from 11ty without a blog.andrewshell.org guid.
-const MATCHED_BY_PERMALINK = [290, 297, 379];
+// Posts that came over from 11ty without a blog.andrewshell.org guid, by
+// WordPress id. Post 307's WordPress slug spells Aura.Di differently.
+const ELEVENTY_SLUG_BY_ID = new Map([
+  [290, 'symfony-forms-and-radar-part-1'],
+  [297, 'symfony-forms-and-radar-part-2'],
+  [307, 'lazyarray-officially-part-of-auradi'],
+  [379, 'nofollow-links'],
+]);
 // D1 rows for documents WordPress already has.
 const D1_SKIPPED_SLUGS = [
   'symfony-forms-and-radar-part-1',
   'symfony-forms-and-radar-part-2',
   'nofollow-links',
   'unified-theory-of-goal-setting',
+  'lazyarray-officially-part-of-auradi',
 ];
-export const D1_DRAFT_COUNT = 59;
-// The goal-setting essay lives on as the /notes/ page.
-const LINK_OVERRIDES = new Map([['/essays/unified-theory-of-goal-setting/', '/notes/unified-theory-of-goal-setting/']]);
+export const D1_DRAFT_COUNT = 58;
+// Essays whose 11ty URL leads somewhere other than the Caddy map says.
+const LINK_OVERRIDES = new Map([
+  ['/essays/unified-theory-of-goal-setting/', '/notes/unified-theory-of-goal-setting/'],
+  ['/essays/lazyarray-officially-part-of-auradi/', '/2016/10/lazyarray-officially-part-of-aura-di/'],
+]);
 
 /**
  * @typedef {import('./sources.mjs').Sources} Sources
@@ -33,9 +43,8 @@ export function eleventyCopy(sources, wpId, front) {
   if (typeof front.guid === 'string' && front.guid.startsWith(BLOG_ESSAY_GUID)) {
     return sources.eleventy.get(`essays/${front.guid.slice(BLOG_ESSAY_GUID.length).replace(/\/$/, '')}`);
   }
-  if (MATCHED_BY_PERMALINK.includes(wpId)) {
-    return sources.eleventy.get(`essays/${String(front.permalink).split('/').at(-2)}`);
-  }
+  const slug = ELEVENTY_SLUG_BY_ID.get(wpId);
+  if (slug !== undefined) return sources.eleventy.get(`essays/${slug}`);
   const page = String(front.permalink).match(/^\/notes\/([^/]+)\/$/);
   if (page !== null) return sources.eleventy.get(`notes/${page[1]}`);
   return undefined;

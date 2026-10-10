@@ -31,6 +31,13 @@ const FIXED = [
   { from: '/news-sitemap.xml', to: '/sitemap.xml', why: 'Jetpack news sitemap' },
   { from: '/image-sitemap-1.xml', to: '/sitemap.xml', why: 'Jetpack image sitemap' },
   { from: '/feed/rdf/', to: '/feed/', why: 'WordPress RDF feed; Geekity has none' },
+  // Both old hosts sent /andrew/ to /about/; WordPress's answer was a slug guess.
+  { from: '/andrew/', to: '/about/', why: "11ty's alias for the about page" },
+  {
+    from: '/2016/10/lazyarray-officially-part-of-auradi/',
+    to: '/2016/10/lazyarray-officially-part-of-aura-di/',
+    why: 'the D1 row duplicated WordPress post 307, which spells the slug aura-di',
+  },
   {
     from: '/essays/unified-theory-of-goal-setting/',
     to: '/notes/unified-theory-of-goal-setting/',
@@ -165,10 +172,13 @@ for (const [from, list] of [...byFrom].sort(([a], [b]) => (a < b ? -1 : 1))) {
     continue;
   }
   const result = resolve(first.raw);
+  // An old URL keeps pointing at its draft, as it does today, so publishing the
+  // draft fixes the link with no redirect change (D1).
   if (result.draft !== undefined) {
     const why = allowedDrafts.get(result.draft);
     if (why === undefined) failures.push(`${from}: target ${result.draft} is a draft outside the D1 and planned exceptions`);
-    row('', `exception: target ${result.draft} is a ${why ?? 'draft'} (404 until published)`);
+    entries.set(from, result.draft);
+    row(result.draft, `draft target: ${why ?? 'draft'} (404 until published)`);
     continue;
   }
   if (result.error !== undefined) {
@@ -216,7 +226,7 @@ console.log(`  by every source that agrees: ${perSource(backed)}`);
 console.log(`candidates: ${candidates.length} (${PRECEDENCE.map((s) => `${s} ${candidates.filter(({ source }) => source === s).length}`).join(', ')}), ${byFrom.size} distinct paths`);
 console.log(`dropped as live: ${count(({ note }) => note.startsWith('dropped: live'))}`);
 console.log(`dropped as in wordpress.json: ${count(({ note }) => note.startsWith('dropped: already'))}`);
-console.log(`exceptions (draft target): ${count(({ note }) => note.startsWith('exception'))}`);
+console.log(`entries to a draft (404 until published): ${count(({ note }) => note.startsWith('draft target'))}`);
 console.log(`excluded (draft permalink): ${count(({ note }) => note.startsWith('excluded'))}`);
 console.log(`never: ${count(({ note }) => note.startsWith('never'))}`);
 console.log(`prod 200 not served by Geekity: ${count(({ note }) => note.startsWith('no entry'))}`);

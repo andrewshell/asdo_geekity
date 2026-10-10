@@ -45,8 +45,15 @@ const same = (path) => path.replace(/^\/wp-content\/uploads\//, '/uploads/');
 const CATEGORIES = [
   {
     id: 'draft-404',
-    why: 'D1 draft, WordPress draft 123 or the how-to-docker-caddy draft note, or an old URL that leads to one: 404 until published, as today',
-    match: ({ path, targets, local }) => local.status === 404 && [path, ...targets].some((p) => drafts.has(p)),
+    why: 'D1 draft, WordPress draft 123 or the how-to-docker-caddy draft note, or an old URL that leads to one (one 301 to the draft): 404 until published, as today',
+    match: ({ path, targets, local }) =>
+      (local.status === 404 && [path, ...targets].some((p) => drafts.has(p))) ||
+      (local.status === 301 && local.hop === 404 && drafts.has(local.final)),
+  },
+  {
+    id: 'andrew-alias',
+    why: '/andrew/ goes to /about/, as both old hosts sent it; prod\'s headshot post was WordPress guessing from the slug',
+    match: ({ path, local }) => path === '/andrew/' && local.status === 301 && local.final === '/about/' && local.hop === 200,
   },
   {
     id: 'rss-proxy',
@@ -86,19 +93,19 @@ const CATEGORIES = [
   {
     id: 'taxonomy-shadow',
     gap: true,
-    why: 'GEEKITY GAP: a path under /category/ or /tag/ whose term nothing carries gets the 404 page before declared redirects are consulted, so D5\'s /category/general/ entries never answer',
+    why: 'GEEKITY GAP: a path under /category/ or /tag/ whose term nothing carries gets the 404 page before declared redirects are consulted, so D5\'s /category/general/ entries never answer (TASK-339)',
     match: ({ path }) => legacy.has(path) && site.underTaxonomy(path),
   },
   {
     id: 'front-page-ids',
     gap: true,
-    why: 'PLUGIN GAP: wordpress.json sends the front page\'s ?p= and ?page_id= to its permalink /home-page/, which Geekity redirects again to /; legacy.json may not repeat those keys',
+    why: 'PLUGIN GAP: wordpress.json sends the front page\'s ?p= and ?page_id= to its permalink /home-page/, which Geekity redirects again to /; legacy.json may not repeat those keys (TASK-340)',
     match: ({ path, local }) => wordpress.get(path) === '/home-page/' && local.location === '/home-page/',
   },
   {
     id: 'category-case',
     gap: true,
-    why: 'GEEKITY GAP: a category archive is at its exact spelling (/category/rssCloud/), WordPress served its lowercase slug (/category/rsscloud/); reported, not worked around',
+    why: 'GEEKITY GAP: a category archive is at its exact spelling (/category/rssCloud/), WordPress served its lowercase slug (/category/rsscloud/); reported, not worked around (TASK-339)',
     match: ({ path, local }) => {
       const term = /^\/category\/([^/]+)\//.exec(path)?.[1];
       return local.status === 404 && [...site.categories].some((c) => c !== term && c.toLowerCase() === term);
