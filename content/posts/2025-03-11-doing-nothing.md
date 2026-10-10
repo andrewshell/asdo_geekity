@@ -7,6 +7,11 @@ activitypub:
   id: https://andrewshell.org/?p=128
 guid: https://blog.andrewshell.org/essays/doing-nothing/
 migrated: true
+canonical_href: https://andrewshell.substack.com/p/the-discipline-of-doing-nothing-helped
+enclosure:
+  url: /uploads/2025/03/doing-nothing.mp3
+  type: audio/mp3
+  length: 7700000
 ---
 
 The trail was covered in ice. Where people had walked, the snow was compacted and slick, and I was heading downhill over a lot of rocks. It’s easier to be present when you’re just trying not to slip and crack your head open.
@@ -33,7 +38,7 @@ I have a tendency to overcommit and then burnout, which leads me to feel guilty,
 
 I also have this conflict between feeling overwhelmed and wanting a simpler life and the idea that I need to grow and develop as a person. This will be something I need to spend time thinking about to really unpack.
 
-I think in the short term, I have several projects that I discussed in [How I’m Deciding Which Projects Are Worth Pursuing Right Now](https://blog.andrewshell.org/essays/shell-framework/), but I need to keep my list of open projects short. Additionally, I need to make one of my “projects” to take time to disconnect and spend time doing nothing.
+I think in the short term, I have several projects that I discussed in [How I’m Deciding Which Projects Are Worth Pursuing Right Now](/2025/03/shell-framework/), but I need to keep my list of open projects short. Additionally, I need to make one of my “projects” to take time to disconnect and spend time doing nothing.
 
 I want to be clear on what I mean by doing nothing. Technically, we’re always doing something. I can sit on my couch and watch the paint peel, but that’s still “something.” So, in this context, I mean specifically not reading, listening, or socializing. I should be alone with my mind and give my brain the space to think.
 
@@ -53,4 +58,4 @@ So, I will investigate options for all of these. I know spending time away from 
 
 ## Feedback
 
-Would you consider disconnecting and spending time in nature with nothing but your thoughts and a notebook? Do you have experience with reversing burnout? Please [contact me](https://blog.andrewshell.org/contact/).
+Would you consider disconnecting and spending time in nature with nothing but your thoughts and a notebook? Do you have experience with reversing burnout? Please [contact me](/contact/).

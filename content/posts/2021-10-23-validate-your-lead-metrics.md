@@ -9,7 +9,7 @@ guid: https://blog.andrewshell.org/essays/validate-your-lead-metrics/
 migrated: true
 ---
 
-Yesterday, I talked about the difference between [lead and lag metrics](https://blog.andrewshell.org/essays/lead-vs-lag-metrics/) and why they are essential parts of your goal-setting funnel.
+Yesterday, I talked about the difference between [lead and lag metrics](/2021/10/lead-vs-lag-metrics/) and why they are essential parts of your goal-setting funnel.
 
 <!--more-->
 

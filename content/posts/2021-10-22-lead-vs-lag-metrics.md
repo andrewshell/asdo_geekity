@@ -9,7 +9,7 @@ guid: https://blog.andrewshell.org/essays/lead-vs-lag-metrics/
 migrated: true
 ---
 
-Yesterday, I mentioned (see [You Need a Goal Funnel](https://blog.andrewshell.org/essays/you-need-a-goal-funnel/)) that the 5th stage of your Goal Funnel is Lead Metrics.
+Yesterday, I mentioned (see [You Need a Goal Funnel](/2021/10/you-need-a-goal-funnel/)) that the 5th stage of your Goal Funnel is Lead Metrics.
 
 <!--more-->
 

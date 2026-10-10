@@ -13,7 +13,7 @@ It's powered by [Federated Wiki Feeds](https://feeds.fedwikiriver.com/) which cr
 
 The wiki checking logic is that every wiki in the [all feeds list](https://feeds.fedwikiriver.com/river.opml) get checked once an hour and any wikis flagged as [active](https://feeds.fedwikiriver.com/activefeeds.opml) (updated in the last week) are checked once a minute.
 
-When a wiki sitemap is pulled, if I find that it's updated I update my cached copy and ping the [rssCloud server](https://blog.andrewshell.org/notes/rsscloud-server/) of an update.
+When a wiki sitemap is pulled, if I find that it's updated I update my cached copy and ping the [rssCloud server](/notes/rsscloud-server/) of an update.
 
 Once a day I fetch a list of known wikis from [search.fed.wiki.org](http://search.fed.wiki.org:3030/logs/online) and add any missing wikis to my master list.
 

@@ -8,9 +8,13 @@ activitypub:
   id: https://andrewshell.org/?p=36
 guid: https://blog.andrewshell.org/essays/world-outline-podcast-7/
 migrated: true
+enclosure:
+  url: /uploads/2012/03/worldoutline1.mp3
+  type: audio/mp3
+  length: 4350219
 ---
 
-Yesterday on the [World Outline Podcast](http://podcast.worldoutline.org/) with [Dave Winer](http://scripting.com/) and [Adam Curry](http://curry.com/) they mentioned me and my projects [RT Proxy](https://blog.andrewshell.org/essays/rt-proxy/) and [TwitOPML](https://blog.andrewshell.org/essays/shipping-is-scary/).
+Yesterday on the [World Outline Podcast](http://podcast.worldoutline.org/) with [Dave Winer](http://scripting.com/) and [Adam Curry](http://curry.com/) they mentioned me and my projects [RT Proxy](/2012/03/rt-proxy/) and [TwitOPML](/2011/04/shipping-is-scary/).
 
 <!--more-->
 

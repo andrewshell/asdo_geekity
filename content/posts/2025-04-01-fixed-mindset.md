@@ -7,6 +7,11 @@ activitypub:
   id: https://andrewshell.org/?p=131
 guid: https://blog.andrewshell.org/essays/fixed-mindset/
 migrated: true
+canonical_href: https://andrewshell.substack.com/p/why-i-avoid-tracking-and-why-i-need
+enclosure:
+  url: /uploads/2025/04/fixed-mindset.mp3
+  type: audio/mp3
+  length: 10848466
 ---
 
 I bought [a course to improve my study skills and time management](https://programs.icanstudy.com/). I block time on my calendar to work on the course, but I keep missing my study sessions.

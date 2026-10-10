@@ -12,7 +12,7 @@ guid: https://blog.andrewshell.org/updates/20250613-tarot-journaling/
 migrated: true
 ---
 
-I decided to share my [ThothGPT System Prompt](https://blog.andrewshell.org/notes/thothgpt-prompt/), which I'll keep updated as it changes and evolves.
+I decided to share my [ThothGPT System Prompt](/notes/thothgpt-prompt/), which I'll keep updated as it changes and evolves.
 
 I've been using a variation of this prompt, first with ChatGPT and now with Claude, for several months. It has been an indispensable tool in my recent journey of self-development.
 

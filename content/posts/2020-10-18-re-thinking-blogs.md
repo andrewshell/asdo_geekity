@@ -13,7 +13,7 @@ My site has been a blog since at least 2006. It literally uses the blog subdomai
 
 <!--more-->
 
-End of last year, I changed the homepage from a list of posts to a more curated experience inspired by [Derek Sivers](https://sive.rs/), including a [Now](https://blog.andrewshell.org/now/) page.
+End of last year, I changed the homepage from a list of posts to a more curated experience inspired by [Derek Sivers](https://sive.rs/), including a [Now](/now/) page.
 
 Joel Hooks describes his website as a [Digital Garden](https://joelhooks.com/digital-garden):
 
@@ -37,11 +37,11 @@ I know that one of the fundamental ideas of a wiki is that it's edited collabora
 
 A news site needs to be transparent in what they are reporting. You don't want to publish one thing, have many people link to it, and then change what you said. That would seem unethical and misleading.
 
-However, what about my website? There are specific posts on my site that are news articles. A good example is [First PHP Meetup](https://blog.andrewshell.org/essays/first-php-meetup/), where I announced the first meeting of the group I started that still exists today as Full-Stack Madison.
+However, what about my website? There are specific posts on my site that are news articles. A good example is [First PHP Meetup](/2004/12/first-php-meetup/), where I announced the first meeting of the group I started that still exists today as Full-Stack Madison.
 
 However, the vast majority of posts on my site are evergreen. Or at least until the technology I discuss becomes obsolete. These would benefit from being more like wiki pages.
 
-For instance, Dave links to my page [Updating rssCloud Server](https://blog.andrewshell.org/essays/updating-rsscloud-server/) which currently is a post. The information on this page is out of date because I mention as of February 2020:
+For instance, Dave links to my page [Updating rssCloud Server](/2020/02/updating-rsscloud-server/) which currently is a post. The information on this page is out of date because I mention as of February 2020:
 
 I'm hoping to have 2.0 released in the next couple of weeks.
 

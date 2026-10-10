@@ -8,6 +8,11 @@ activitypub:
   id: https://andrewshell.org/?p=132
 guid: https://blog.andrewshell.org/essays/better-learning/
 migrated: true
+canonical_href: https://andrewshell.substack.com/p/how-im-trying-to-learn-before-its
+enclosure:
+  url: /uploads/2025/04/better-learning.mp3
+  type: audio/mp3
+  length: 11609152
 ---
 
 At 43, I’m not scared of dying. I’m scared of wasting time.
@@ -22,7 +27,7 @@ There is also a growing list of things that I find interesting, but I’ll never
 
 I’m disillusioned with software development, and I have no experience with game design, either technically or creatively. It might be fun, but there are better ways to spend my time right now.
 
-I previously talked about my [SHELL Framework](https://blog.andrewshell.org/essays/shell-framework/), where I score perspective projects on the basis of Speed, Heart, Effort, Longevity, and Leverage, and building an adventure game would score very low.
+I previously talked about my [SHELL Framework](/2025/03/shell-framework/), where I score perspective projects on the basis of Speed, Heart, Effort, Longevity, and Leverage, and building an adventure game would score very low.
 
 - Speed: 1 - This is neither a quick project nor a long-term project with a minimal weekly commitment.
 - Heart: 2 - I’d have fun with the creative part, but the technical side would be tedious.
@@ -42,7 +47,7 @@ I’m not ready to give up. I’m only 43, and assuming nothing catastrophic hap
 
 I have two big goals/projects that I’m working on this year:
 
-iCanStudy is a course I’ve mentioned that I’m currently enrolled in. My [primary goal](https://blog.andrewshell.org/essays/useful-learning/) in taking this course is “to overcome my sieve-like brain and learn quickly and effectively.” I have a very difficult time retaining anything after reading a book or taking a course. This is not conducive to using my remaining years effectively.
+iCanStudy is a course I’ve mentioned that I’m currently enrolled in. My [primary goal](/2025/03/useful-learning/) in taking this course is “to overcome my sieve-like brain and learn quickly and effectively.” I have a very difficult time retaining anything after reading a book or taking a course. This is not conducive to using my remaining years effectively.
 
 Working through The Well Educated Mind by Susan Wise Bauer. My primary goal in working through this course (in book form) is to develop my ability to focus (especially when reading), tackle difficult texts, and actually digest and form new opinions from what I’m reading (as opposed to passively consuming). This focuses on reading classic literature in fiction, history, autobiographies, drama, poetry, and science. I’m starting out by reading Don Quixote. Additionally, my hope is that by reading classical literature (especially philosophy), I’ll develop not only knowledge but wisdom.
 

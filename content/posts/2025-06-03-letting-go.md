@@ -7,6 +7,11 @@ activitypub:
   id: https://andrewshell.org/?p=141
 guid: https://blog.andrewshell.org/essays/letting-go/
 migrated: true
+canonical_href: https://andrewshell.substack.com/p/when-growing-means-letting-go
+enclosure:
+  url: /uploads/2025/06/letting-go.mp3
+  type: audio/mp3
+  length: 9421553
 ---
 
 Two weeks ago, I started a new role at PetPlace, and it's been incredible. The responsibility, the challenge, the potential for growth. Everything I'd hoped for. But there's been an unexpected side effect. I can feel myself getting close to burnout.

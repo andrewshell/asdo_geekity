@@ -1,0 +1,165 @@
+/**
+ * The 11ty blog's side of the migration: which 11ty document an imported item
+ * is, the D1 drafts that never reached WordPress, and turning an 11ty body
+ * and its front matter into what Geekity reads.
+ */
+import { mapOutsideCode, rewriteLinks } from './rewrite.mjs';
+
+const BLOG_ESSAY_GUID = 'https://blog.andrewshell.org/essays/';
+// Posts that came over from 11ty without a blog.andrewshell.org guid.
+const MATCHED_BY_PERMALINK = [290, 297, 379];
+// D1 rows for documents WordPress already has.
+const D1_SKIPPED_SLUGS = [
+  'symfony-forms-and-radar-part-1',
+  'symfony-forms-and-radar-part-2',
+  'nofollow-links',
+  'unified-theory-of-goal-setting',
+];
+export const D1_DRAFT_COUNT = 59;
+// The goal-setting essay lives on as the /notes/ page.
+const LINK_OVERRIDES = new Map([['/essays/unified-theory-of-goal-setting/', '/notes/unified-theory-of-goal-setting/']]);
+
+/**
+ * @typedef {import('./sources.mjs').Sources} Sources
+ * @typedef {import('./sources.mjs').EleventyDoc} EleventyDoc
+ */
+
+/**
+ * The 11ty copy of an imported document, if it has one.
+ * @param {Sources} sources
+ * @returns {EleventyDoc | undefined}
+ */
+export function eleventyCopy(sources, wpId, front) {
+  if (typeof front.guid === 'string' && front.guid.startsWith(BLOG_ESSAY_GUID)) {
+    return sources.eleventy.get(`essays/${front.guid.slice(BLOG_ESSAY_GUID.length).replace(/\/$/, '')}`);
+  }
+  if (MATCHED_BY_PERMALINK.includes(wpId)) {
+    return sources.eleventy.get(`essays/${String(front.permalink).split('/').at(-2)}`);
+  }
+  const page = String(front.permalink).match(/^\/notes\/([^/]+)\/$/);
+  if (page !== null) return sources.eleventy.get(`notes/${page[1]}`);
+  return undefined;
+}
+
+/** @param {Sources} sources */
+export function d1Rows(sources) {
+  const rows = sources.d1.filter((row) => !D1_SKIPPED_SLUGS.includes(row.slug));
+  if (rows.length !== D1_DRAFT_COUNT) throw new Error(`expected ${D1_DRAFT_COUNT} D1 drafts, the list has ${rows.length}`);
+  return rows;
+}
+
+/** An 11ty date as the importer writes one: `2024-05-29T16:58:44Z`. */
+export function isoDate(value) {
+  return new Date(value).toISOString().replace(/\.\d{3}Z$/, 'Z');
+}
+
+const siteDay = new Intl.DateTimeFormat('en-CA', {
+  timeZone: 'America/Chicago',
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+});
+
+/** `YYYY-MM-DD` in the site's time zone, which is how the importer names post files. */
+export function localDay(value) {
+  return siteDay.format(new Date(value));
+}
+
+/**
+ * Where a link to the 11ty blog points now, as a root-relative URL: the
+ * blog.andrewshell.org redirect for its path. In an 11ty body a root-relative
+ * link is a blog path too; in a WordPress body only `/essays/<slug>/` is.
+ * Undefined when the link is not one of these.
+ * @param {Sources} sources
+ * @param {'eleventy' | 'wordpress'} body
+ * @returns {{ url: string, note?: string } | { unresolved: string } | undefined}
+ */
+export function legacyLink(sources, url, body) {
+  const match = url.match(/^(https?:\/\/blog\.andrewshell\.org)?(\/[^#?\s]*)([?#].*)?$/i);
+  if (match === null) return undefined;
+  const [, host, path, suffix = ''] = match;
+  const isEssay = /^\/essays\/[^/]+\/?$/.test(path);
+  if (host === undefined && body === 'wordpress' && !isEssay) return undefined;
+  if (path.startsWith('/uploads/')) return { url: path + suffix };
+  const key = path.endsWith('/') || /\.\w+$/.test(path) ? path : `${path}/`;
+  const target =
+    LINK_OVERRIDES.get(key) ??
+    sources.caddy.get(key) ??
+    sources.d1.find((row) => `/essays/${row.slug}/` === key)?.target;
+  if (target === undefined) return host !== undefined || isEssay ? { unresolved: url } : undefined;
+  return target === '/' && key !== '/'
+    ? { url: target + suffix, note: `${url} redirects to the home page` }
+    : { url: target + suffix };
+}
+
+/**
+ * An 11ty body with its video shortcodes as bare URLs, each in its own
+ * paragraph, the way Geekity embeds them.
+ * @param {EleventyDoc} doc
+ * @param {(text: string) => void} fail
+ */
+export function eleventyShortcodes(doc, fail) {
+  return mapOutsideCode(doc.body, (prose) =>
+    prose
+      .replace(/[ \t]*\{%-?\s*(\w+)\s+"([^"]*)"\s*-?%\}[ \t]*/g, (all, name, url) => {
+        if (name === 'youtube') return `\n\n${url}\n\n`;
+        if (name === 'vimeo') {
+          const id = url.match(/vimeo\.com\/(?:video\/)?(\d+)/)?.[1];
+          if (id !== undefined) return `\n\nhttps://vimeo.com/${id}\n\n`;
+        }
+        fail(`${doc.kind}/${doc.file}: unsupported shortcode ${all.trim()}`);
+        return all;
+      })
+      .replace(/\n{3,}/g, '\n\n'),
+  );
+}
+
+/**
+ * An 11ty body as Geekity markdown: shortcodes as above, 11ty-era links
+ * pointing at their final URLs, and `img/` images moved under /uploads/.
+ * @param {Sources} sources
+ * @param {EleventyDoc} doc
+ * @param {{ placeImage: (doc: EleventyDoc, url: string) => string | undefined, note: (text: string) => void, fail: (text: string) => void }} context
+ */
+export function eleventyBody(sources, doc, context) {
+  return rewriteLinks(eleventyShortcodes(doc, context.fail), (url) =>
+    context.placeImage(doc, url) ?? followLegacyLink(sources, url, 'eleventy', context),
+  );
+}
+
+/** Rewrites one link through {@link legacyLink}, noting what can't be resolved. */
+export function followLegacyLink(sources, url, body, context) {
+  const link = legacyLink(sources, url, body);
+  if (link === undefined) return undefined;
+  if ('unresolved' in link) {
+    context.note(`unresolved link ${link.unresolved}`);
+    return undefined;
+  }
+  if (link.note !== undefined) context.note(link.note);
+  return link.url;
+}
+
+/**
+ * The 11ty front matter keys Geekity reads, mapped to its names; the rest are
+ * reported so nothing is dropped silently.
+ * @param {EleventyDoc} doc
+ * @param {{ upload: (url: string) => string, alt: (path: string, alt: string) => void, note: (text: string) => void }} context
+ */
+export function carryOver(doc, context) {
+  const front = doc.front;
+  const carried = {};
+  if (typeof front.canonical_href === 'string') carried.canonical_href = front.canonical_href;
+  if (front.canonical_name !== undefined) context.note(`canonical_name dropped: ${front.canonical_name}`);
+  if (front.enclosure !== undefined) {
+    const { url, size, type } = /** @type {Record<string, string>} */ (front.enclosure);
+    carried.enclosure = { url: context.upload(url), type, length: Number(size) };
+    if (type === 'audio/mp3') context.note('enclosure type audio/mp3 is non-standard');
+  }
+  if (typeof front.image === 'string') {
+    carried.image = context.upload(front.image);
+    if (typeof front.imagealt === 'string') context.alt(carried.image, front.imagealt);
+  }
+  if (front.imagecap !== undefined) context.note(`imagecap not carried: ${front.imagecap}`);
+  if (front.updated !== undefined) context.note(`11ty updated not carried: ${isoDate(front.updated)}`);
+  return carried;
+}

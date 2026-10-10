@@ -7,6 +7,11 @@ activitypub:
   id: https://andrewshell.org/?p=139
 guid: https://blog.andrewshell.org/essays/just-being-there/
 migrated: true
+canonical_href: https://andrewshell.substack.com/p/the-secret-to-better-parenting-is
+enclosure:
+  url: /uploads/2025/05/just-being-there.mp3
+  type: audio/mp3
+  length: 3572632
 ---
 
 “Hey Dad, do you want to hear some popular music?”

@@ -7,6 +7,11 @@ activitypub:
   id: https://andrewshell.org/?p=129
 guid: https://blog.andrewshell.org/essays/useful-learning/
 migrated: true
+canonical_href: https://andrewshell.substack.com/p/how-im-making-my-learning-actually
+enclosure:
+  url: /uploads/2025/03/useful-learning.mp3
+  type: audio/mp3
+  length: 6100000
 ---
 
 I’ve spent hundreds of hours reading books and taking courses, hoping they would help me grow. But most of the time, I finish and can’t remember a single thing that matters. There are no big ideas, no change, just a hollow, frustrating feeling that I wasted my time. I knew something had to change, so I started experimenting. What I’m trying now feels completely different.

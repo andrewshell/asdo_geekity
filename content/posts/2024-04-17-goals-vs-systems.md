@@ -7,6 +7,7 @@ activitypub:
   id: https://andrewshell.org/?p=119
 guid: https://blog.andrewshell.org/essays/goals-vs-systems/
 migrated: true
+image: /uploads/2024/04/goals-vs-systems.webp
 ---
 
 Many have told us that to achieve our goals, we should focus more on building effective systems rather than setting specific objectives. But this advice skips a crucial first step: setting goals is essential because it guides how we create those systems. Let's look closer at why starting with clear goals can make all the difference in crafting systems that work for us.
@@ -17,7 +18,7 @@ One of the most intriguing concepts I've come across is from Scott Adams' book, 
 
 Adams acknowledges that you can reduce the difference between goals and systems to semantics, but it's valuable to think of them as different things. I agree, but it's also worthwhile to consider them the same thing. Hear me out.
 
-In my essay [Unified Theory of Goal-Setting](https://blog.andrewshell.org/notes/unified-theory-of-goal-setting/), I say:
+In my essay [Unified Theory of Goal-Setting](/notes/unified-theory-of-goal-setting/), I say:
 
 > Every single goal-setting and task management system is just a way to filter and prioritize the endless number of things you could be doing and decide on a single thing to do right now.
 > 

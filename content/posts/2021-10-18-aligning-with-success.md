@@ -9,7 +9,7 @@ guid: https://blog.andrewshell.org/essays/aligning-with-success/
 migrated: true
 ---
 
-Yesterday, I discussed how to leverage your subconscious mind (see [5 Ways to Leverage Your Subconscious Mind](https://blog.andrewshell.org/essays/5-ways-to-leverage-your-subconscious-mind/)). Today, I want to give special attention to one aspect of the subconscious.
+Yesterday, I discussed how to leverage your subconscious mind (see [5 Ways to Leverage Your Subconscious Mind](/2021/10/5-ways-to-leverage-your-subconscious-mind/)). Today, I want to give special attention to one aspect of the subconscious.
 
 <!--more-->
 

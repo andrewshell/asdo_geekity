@@ -17,7 +17,7 @@ migrated: true
 <span class="p-job-title">Senior Web Engineer</span> from
 <span class="adr"><span class="p-locality">Madison</span>, <abbr class="p-region" title="Wisconsin">WI</abbr></span>.
 <p></p>
-<p class="p-note">I'm a <a href="/essays/a-brief-history-of-me-programming/">software developer</a>, <a href="/2024/10/scripting-news-30/">writer</a>, and <a href="/essays/teaching-is-an-unfair-advantage/">community builder</a> passionate about <a href="https://geekity.com/">open-source technology</a> and <a href="https://feeds.fedwikiriver.com/">collaboration</a>.</p>
+<p class="p-note">I'm a <a href="/2024/08/a-brief-history-of-me-programming/">software developer</a>, <a href="/2024/10/scripting-news-30/">writer</a>, and <a href="/2021/10/teaching-is-an-unfair-advantage/">community builder</a> passionate about <a href="https://geekity.com/">open-source technology</a> and <a href="https://feeds.fedwikiriver.com/">collaboration</a>.</p>
 <p></p>
 </div>
 <p></p>

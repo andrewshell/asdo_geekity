@@ -8,6 +8,7 @@ activitypub:
   id: https://andrewshell.org/?p=121
 guid: https://blog.andrewshell.org/essays/how-to-build-a-time-tracking-app-in-react/
 migrated: true
+image: /uploads/2024/05/how-to-build-a-time-tracking-app-in-react.webp
 ---
 
 In 2018, I built a time-tracking demo in React for a job I was applying for.

@@ -7,6 +7,11 @@ activitypub:
   id: https://andrewshell.org/?p=130
 guid: https://blog.andrewshell.org/essays/project-seeds/
 migrated: true
+canonical_href: https://andrewshell.substack.com/p/how-i-channeled-unfocused-curiosity
+enclosure:
+  url: /uploads/2025/03/project-seeds.mp3
+  type: audio/mp3
+  length: 10035944
 ---
 
 Curiosity is desirable and powerful, but when fragmented, it becomes a liability. Every time you mindlessly consume content without context or an objective, you’re building a mental bottleneck.
@@ -17,7 +22,7 @@ However, you want to make room for serendipity and be able to follow rabbit hole
 
 How do you balance following curiosity without falling into cognitive overload?
 
-Last week, [I discussed the importance of having a clearly defined “Why?”](https://blog.andrewshell.org/essays/useful-learning/) before starting a project and the need to create a plan that details the scope and deliverables before starting. Otherwise, how will you know that a project is finished?
+Last week, [I discussed the importance of having a clearly defined “Why?”](/2025/03/useful-learning/) before starting a project and the need to create a plan that details the scope and deliverables before starting. Otherwise, how will you know that a project is finished?
 
 I fully intended to have an example plan to share with you this week so I could explain the components to include, but life had other plans.
 
@@ -25,7 +30,7 @@ This week, I’m bringing you a behind the scenes look at my actual process of c
 
 ## What Is the Project?
 
-When I created a spreadsheet of potential projects and ranked them according to [my SHELL Framework](https://blog.andrewshell.org/essays/shell-framework/), I gained enormous clarity. It showed me which projects would provide me with the highest return on investment.
+When I created a spreadsheet of potential projects and ranked them according to [my SHELL Framework](/2025/03/shell-framework/), I gained enormous clarity. It showed me which projects would provide me with the highest return on investment.
 
 But this week, when I reviewed this list, I realized that many of these “projects” should actually be components of other undefined learning projects.
 

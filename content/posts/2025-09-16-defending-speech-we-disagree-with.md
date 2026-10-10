@@ -7,6 +7,7 @@ activitypub:
   id: https://andrewshell.org/?p=142
 guid: https://blog.andrewshell.org/essays/defending-speech-we-disagree-with/
 migrated: true
+canonical_href: https://andrewshell.substack.com/p/defending-speech-we-disagree-with
 ---
 
 Just about a week ago, Charlie Kirk was shot and killed during one of his college debates. Since then, a war has erupted between people who celebrated his death (or said they thought he had it coming) and those who believe that political violence is never acceptable.

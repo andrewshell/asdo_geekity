@@ -15,7 +15,7 @@ The primary differences among these systems lie in their levels of abstraction a
 
 ### Goal Funnel
 
-The [Goal Funnel](https://blog.andrewshell.org/essays/you-need-a-goal-funnel/) uses a series of filters, starting broadly with life areas, then narrowing down to specific emotional objectives within each area.
+The [Goal Funnel](/2021/10/you-need-a-goal-funnel/) uses a series of filters, starting broadly with life areas, then narrowing down to specific emotional objectives within each area.
 
 ### Eisenhower Matrix
 
@@ -38,7 +38,7 @@ Each level filters down possible tasks, allowing for effective prioritization ac
 
 ## Addressing Common Failures in Goal-Setting
 
-Failures in goal-setting often stem from gaps in the refinement process, such as not breaking down broad goals into specific actions or failing to review and adjust ineffective actions. [Regularly reassess your tasks](https://blog.andrewshell.org/essays/validate-your-lead-metrics/) to ensure alignment with broader goals.
+Failures in goal-setting often stem from gaps in the refinement process, such as not breaking down broad goals into specific actions or failing to review and adjust ineffective actions. [Regularly reassess your tasks](/2021/10/validate-your-lead-metrics/) to ensure alignment with broader goals.
 
 ## Time Management
 

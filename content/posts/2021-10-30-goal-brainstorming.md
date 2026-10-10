@@ -9,7 +9,7 @@ guid: https://blog.andrewshell.org/essays/goal-brainstorming/
 migrated: true
 ---
 
-Goal Funnels (see [You Need a Goal Funnel](https://blog.andrewshell.org/essays/you-need-a-goal-funnel/)) can be overwhelming. So here is another strategy to use to help flesh out your Goal Funnel.
+Goal Funnels (see [You Need a Goal Funnel](/2021/10/you-need-a-goal-funnel/)) can be overwhelming. So here is another strategy to use to help flesh out your Goal Funnel.
 
 <!--more-->
 

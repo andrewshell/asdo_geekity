@@ -7,6 +7,7 @@ activitypub:
   id: https://andrewshell.org/?p=133
 guid: https://blog.andrewshell.org/essays/great-at-setting-bad-goals/
 migrated: true
+canonical_href: https://open.substack.com/pub/albexl/p/why-youre-great-at-setting-bad-goals
 ---
 
 Everyone’s talking about goal setting.

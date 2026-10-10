@@ -16,4 +16,4 @@ For the last few weeks, I've been playing around with Claude Code and have found
 
 It's very much AI-assisted and not "Vibe Coding" because I know specifically what I want to be improved, and I'm running everything through my extensive tests and doing code reviews. It's allowing me to take months of work and compress it into hours.
 
-The biggest variable is that I'm so stretched with my new job that I haven't had the mental bandwidth for side projects. Using Claude Code has allowed me to start checking things off my to-do list and giving myself more [margin](https://blog.andrewshell.org/essays/the-importance-of-margins/).
+The biggest variable is that I'm so stretched with my new job that I haven't had the mental bandwidth for side projects. Using Claude Code has allowed me to start checking things off my to-do list and giving myself more [margin](/2021/10/the-importance-of-margins/).

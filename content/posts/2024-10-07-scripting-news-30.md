@@ -20,9 +20,9 @@ Today, Dave wrote:
 
 > I'm hearing from people all over the world about what blogging means to them. I appreciate all of the messages, but would appreciate them **even more** if they were on your blog. We need to keep using the tech. Blogging is kind of lost, and I would like to see that change.
 
-I've been blogging since [at least 2004](https://blog.andrewshell.org/essays/first-php-meetup/), although looking at archive.org, I found that there was some "[Personal Log](https://web.archive.org/web/20030402054241/http://www.andrewshell.org/personallog.html)" writing on my site as early as 2002.
+I've been blogging since [at least 2004](/2004/12/first-php-meetup/), although looking at archive.org, I found that there was some "[Personal Log](https://web.archive.org/web/20030402054241/http://www.andrewshell.org/personallog.html)" writing on my site as early as 2002.
 
-I'm not, as Dave would say, a "[Natural Born Blogger](http://scripting.com/stories/2009/11/24/naturalbornBlogger.html)," but there is a desire in me to write more. I wrote daily back in 2021 as part of [Ship 30 for 30](https://blog.andrewshell.org/ship-30-for-30-october-2021-cohort/), but it was hard for me to come up with something to write every day.
+I'm not, as Dave would say, a "[Natural Born Blogger](http://scripting.com/stories/2009/11/24/naturalbornBlogger.html)," but there is a desire in me to write more. I wrote daily back in 2021 as part of [Ship 30 for 30](/ship-30-for-30-october-2021-cohort/), but it was hard for me to come up with something to write every day.
 
 I think I’ve set this imaginary bar in my head that something has to be "blogworthy" before I post it—but that’s just nonsense. As Dave says, blogging is "[the unedited voice of a person](http://scripting.com/2015/02/07/theUneditedVoiceOfAPerson.html)," and I constantly need to remind my inner editor of that.
 

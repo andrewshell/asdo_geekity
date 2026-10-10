@@ -24,6 +24,6 @@ One part that really resonated with me when when they mentioned that someone wit
 
 Thankfully I don't show all the negative traits of the fixed-minded people in the book. Many of them are very defensive and arrogant, where I'm typically self-deprecating. But even my self-deprecating attitude can be linked to the fixed mindset. If I'm self deprecating and people don't expect much from me then when I do something well they are impressed.
 
-So one of my goals moving forward will be to see what I can do to transition to a more growth oriented mindset. I should not shy away from things that are challenging and I shouldn't be afraid to put myself out there. It was a good thing for me when I [shipped my TwitOPML app](https://blog.andrewshell.org/essays/shipping-is-scary/), everybody seemed really happy with it. Now I should try to one-up myself and ship something more challenging.
+So one of my goals moving forward will be to see what I can do to transition to a more growth oriented mindset. I should not shy away from things that are challenging and I shouldn't be afraid to put myself out there. It was a good thing for me when I [shipped my TwitOPML app](/2011/04/shipping-is-scary/), everybody seemed really happy with it. Now I should try to one-up myself and ship something more challenging.
 
 The first step in solving a problem is to identify the problem. I've done that, now I have to do something about it.

@@ -9,7 +9,7 @@ guid: https://blog.andrewshell.org/essays/data-minimalism/
 migrated: true
 ---
 
-I previously railed against the trend of digital sharecropping in my post [Giving Up On Web Ownership](https://blog.andrewshell.org/essays/giving-up-on-web-ownership/). The task of taking ownership of your digital identity can be very difficult when you try to replicate the functionality of all the different sites you might use.
+I previously railed against the trend of digital sharecropping in my post [Giving Up On Web Ownership](/2011/02/giving-up-on-web-ownership/). The task of taking ownership of your digital identity can be very difficult when you try to replicate the functionality of all the different sites you might use.
 
 <!--more-->
 

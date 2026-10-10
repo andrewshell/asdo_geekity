@@ -7,6 +7,11 @@ activitypub:
   id: https://andrewshell.org/?p=137
 guid: https://blog.andrewshell.org/essays/quit-my-job/
 migrated: true
+canonical_href: https://andrewshell.substack.com/p/i-just-quit-my-job-of-5-years-and-a7f
+enclosure:
+  url: /uploads/2025/05/quit-my-job.mp3
+  type: audio/mp3
+  length: 7567486
 ---
 
 I just quit a job I held for over five years—and I'm walking into something I don’t feel fully ready for.

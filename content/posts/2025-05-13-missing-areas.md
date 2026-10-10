@@ -7,6 +7,11 @@ activitypub:
   id: https://andrewshell.org/?p=138
 guid: https://blog.andrewshell.org/essays/missing-areas/
 migrated: true
+canonical_href: https://andrewshell.substack.com/p/how-i-discovered-the-most-important
+enclosure:
+  url: /uploads/2025/05/missing-areas.mp3
+  type: audio/mp3
+  length: 5141651
 ---
 
 It’s 5:30 a.m. My house is still. My mind isn’t.
@@ -17,7 +22,7 @@ Every morning before my daughter wakes up, I pull a tarot card and ask ChatGPT t
 
 But what if the most important parts of your life never make it into your journal?
 
-A few weeks ago, ChatGPT analyzed a week of my journals and [uncovered seven big open loops](https://blog.andrewshell.org/essays/emotionally-drained/) I wrestled with daily. Topics like expressing vulnerability, my professional identity, and, of course, [my fixed mindset](https://blog.andrewshell.org/essays/fixed-mindset/).
+A few weeks ago, ChatGPT analyzed a week of my journals and [uncovered seven big open loops](/2025/04/emotionally-drained/) I wrestled with daily. Topics like expressing vulnerability, my professional identity, and, of course, [my fixed mindset](/2025/04/fixed-mindset/).
 
 So, this week I asked ChatGPT to identify what areas I wasn’t writing about.
 

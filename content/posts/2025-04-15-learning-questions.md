@@ -8,9 +8,14 @@ activitypub:
   id: https://andrewshell.org/?p=134
 guid: https://blog.andrewshell.org/essays/learning-questions/
 migrated: true
+canonical_href: https://andrewshell.substack.com/p/why-i-treat-my-questions-like-a-learning
+enclosure:
+  url: /uploads/2025/04/learning-questions.mp3
+  type: audio/mp3
+  length: 16935624
 ---
 
-This week, I’m going to circle back to a concept I mentioned in [How I’m Making My Learning Actually Useful](https://blog.andrewshell.org/essays/useful-learning/), and that’s the concept of 12 Favorite Questions.
+This week, I’m going to circle back to a concept I mentioned in [How I’m Making My Learning Actually Useful](/2025/03/useful-learning/), and that’s the concept of 12 Favorite Questions.
 
 <!--more-->
 
@@ -36,9 +41,9 @@ I’ll briefly discuss each of my current five questions (I haven’t gotten to 
 
 ## 1\. How do I focus on the work that matters most?
 
-You’ll find that many of my questions have several layers to them. This is no exception. The origin of this question comes from projects like my [SHELL Framework](https://blog.andrewshell.org/essays/shell-framework/), where I’m ranking projects by different criteria to identify which are the most likely to generate a return on my investment of time, money, and effort.
+You’ll find that many of my questions have several layers to them. This is no exception. The origin of this question comes from projects like my [SHELL Framework](/2025/03/shell-framework/), where I’m ranking projects by different criteria to identify which are the most likely to generate a return on my investment of time, money, and effort.
 
-As I get older, and my [perceived future time dwindles](https://blog.andrewshell.org/essays/better-learning/), I feel the urge to not waste my time on frivolous projects. I should have some idea of why I’m working on the project and what I hope to get out of it. That’s not to say that there isn’t value in chasing inspiration, but I need to be aware that when I do that, I need to time-box it and not let it take up tons of time without any objective.
+As I get older, and my [perceived future time dwindles](/2025/04/better-learning/), I feel the urge to not waste my time on frivolous projects. I should have some idea of why I’m working on the project and what I hope to get out of it. That’s not to say that there isn’t value in chasing inspiration, but I need to be aware that when I do that, I need to time-box it and not let it take up tons of time without any objective.
 
 The other part of this is the “How do I focus” part. I am a fairly distractible person, and I need to develop discipline around focus. Some of my current reading projects have the benefit of helping me practice extended focus blocks, which is a skill I need to develop.
 

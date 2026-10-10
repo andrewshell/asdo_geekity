@@ -7,7 +7,7 @@ import { parseDocument } from './document.mjs';
  * @typedef {{ id: number, type: string, status: string, slug: string, guid: string,
  *   link: string, html: string }} WxrItem
  * @typedef {{ type: string, status: string, markdown: string }} FilteredItem
- * @typedef {{ kind: 'essays' | 'notes', file: string, slug: string,
+ * @typedef {{ root: string, kind: 'essays' | 'notes', file: string, slug: string,
  *   front: Record<string, unknown>, body: string }} EleventyDoc
  * @typedef {{ file: string, slug: string, target: string }} D1Row
  * @typedef {{
@@ -90,7 +90,7 @@ function loadEleventy(root) {
     for (const file of readdirSync(dir).filter((name) => name.endsWith('.md')).sort()) {
       const { front, body } = parseDocument(readFileSync(join(dir, file), 'utf8'), join(dir, file));
       const slug = file.replace(/\.md$/, '').replace(/^\d{8}-/, '');
-      docs.set(`${kind}/${slug}`, { kind, file, slug, front, body });
+      docs.set(`${kind}/${slug}`, { root, kind, file, slug, front, body });
     }
   }
   return docs;

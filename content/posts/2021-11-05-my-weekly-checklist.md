@@ -34,7 +34,7 @@ I go through my backlog and add anything that is missing. I'll pick out 1-3 impo
 
 ### 2\. Eat That Frog
 
-As Brian Tracy recommends, start your day by working on your biggest, most important task. It should be the first item on your daily checklist. I use the Pomodoro Technique (see [How To Get Things Done](https://blog.andrewshell.org/essays/how-to-get-things-done/)) and every block I complete I fill in a bubble. If I complete the task, I check it off in both the daily checklist and the backlog.
+As Brian Tracy recommends, start your day by working on your biggest, most important task. It should be the first item on your daily checklist. I use the Pomodoro Technique (see [How To Get Things Done](/2021/11/how-to-get-things-done/)) and every block I complete I fill in a bubble. If I complete the task, I check it off in both the daily checklist and the backlog.
 
 ### 3\. Update as Needed
 
