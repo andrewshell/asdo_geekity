@@ -1,0 +1,62 @@
+{
+  "post": "/2026/03/learning-modern-wordpress-plugin-development/",
+  "comments": [
+    {
+      "id": "https://andrewshell.org/?p=378#comment-6",
+      "source": "activitypub",
+      "kind": "boost",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://indieweb.social/@andrewshell",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-03-29T00:38:08.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=378#comment-7",
+      "source": "activitypub",
+      "kind": "like",
+      "status": "approved",
+      "author": {
+        "name": "CodeByJeff",
+        "url": "https://hachyderm.io/@codebyjeff",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-03-29T01:04:27.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=378#comment-8",
+      "source": "activitypub",
+      "kind": "boost",
+      "status": "approved",
+      "author": {
+        "name": "CodeByJeff",
+        "url": "https://hachyderm.io/@codebyjeff",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-03-29T01:21:30.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    }
+  ]
+}

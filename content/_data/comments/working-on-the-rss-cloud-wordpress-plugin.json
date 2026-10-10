@@ -1,0 +1,24 @@
+{
+  "post": "/2026/04/working-on-the-rss-cloud-wordpress-plugin/",
+  "comments": [
+    {
+      "id": "https://andrewshell.org/?p=417#comment-11",
+      "source": "activitypub",
+      "kind": "like",
+      "status": "approved",
+      "author": {
+        "name": "James",
+        "url": "https://mastodon.social/@nonzerosumjames",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-04-08T22:50:24.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    }
+  ]
+}

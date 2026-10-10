@@ -1,0 +1,19 @@
+---
+title: 'World Outline Podcast #7'
+date: '2012-03-20T06:00:00Z'
+updated: '2026-03-22T15:11:16Z'
+permalink: /2012/03/world-outline-podcast-7/
+categories:
+  - General
+author: andrew
+activitypub:
+  id: https://andrewshell.org/?p=36
+guid: https://blog.andrewshell.org/essays/world-outline-podcast-7/
+migrated: true
+---
+
+Yesterday on the [World Outline Podcast](http://podcast.worldoutline.org/) with [Dave Winer](http://scripting.com/) and [Adam Curry](http://curry.com/) they mentioned me and my projects [RT Proxy](https://blog.andrewshell.org/essays/rt-proxy/) and [TwitOPML](https://blog.andrewshell.org/essays/shipping-is-scary/).
+
+<!--more-->
+
+If you're interested in listening you can hear the [clip](/uploads/2012/03/worldoutline1.mp3) or the [entire episode](/uploads/2012/03/wop720120319final.mp3).

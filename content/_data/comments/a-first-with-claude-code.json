@@ -1,0 +1,62 @@
+{
+  "post": "/2026/05/a-first-with-claude-code/",
+  "comments": [
+    {
+      "id": "https://andrewshell.org/?p=574#comment-32",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Dave Winer",
+        "url": "http://scripting.com/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "Glad to see you writing about Claude Code. I hope we can exchange ideas and tools how to build stuff in this new space.",
+        "html": "<p>Glad to see you writing about Claude Code. I hope we can exchange ideas and tools how to build stuff in this new space.</p>\n"
+      },
+      "submitted": "2026-05-19T17:32:19.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=574#comment-33",
+      "source": "activitypub",
+      "kind": "boost",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://indieweb.social/@andrewshell",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-05-19T19:19:29.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=574#comment-106",
+      "source": "activitypub",
+      "kind": "boost",
+      "status": "approved",
+      "author": {
+        "name": "#ollama",
+        "url": "https://tags.pub/profile/ollama",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-07-12T15:59:27.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    }
+  ]
+}

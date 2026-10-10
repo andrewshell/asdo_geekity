@@ -1,0 +1,62 @@
+{
+  "post": "/2026/06/im-going-to-wordcamp-us/",
+  "comments": [
+    {
+      "id": "https://andrewshell.org/2026/06/im-going-to-wordcamp-us/#comment-34",
+      "source": "activitypub",
+      "kind": "boost",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://indieweb.social/@andrewshell",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-06-07T02:11:33.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/2026/06/im-going-to-wordcamp-us/#comment-107",
+      "source": "activitypub",
+      "kind": "boost",
+      "status": "approved",
+      "author": {
+        "name": "#wordpress",
+        "url": "https://tags.pub/profile/wordpress",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-07-12T16:13:05.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/2026/06/im-going-to-wordcamp-us/#comment-108",
+      "source": "activitypub",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Elena Brescacin",
+        "url": "https://poliversity.it/@elettrona",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "[@andrew](https://andrewshell.org/author/andrew/) [@wordpress](https://tags.pub/profile/wordpress) WordCamp is a very good experience - I've been speaker in 3 of them. 2021, 2023, 2025.",
+        "html": "<p><a href=\"https://andrewshell.org/author/andrew/\" rel=\"nofollow ugc\">@andrew</a> <a href=\"https://tags.pub/profile/wordpress\" rel=\"nofollow ugc\">@wordpress</a> WordCamp is a very good experience - I've been speaker in 3 of them. 2021, 2023, 2025.</p>\n"
+      },
+      "submitted": "2026-07-12T16:24:19.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": "https://poliversity.it/@elettrona/116907931034572094"
+    }
+  ]
+}

@@ -14,25 +14,74 @@
   "contentSignalAiTrain": "yes",
   "menus": {
     "primary": [
-      { "label": "About", "url": "/about/" },
-      { "label": "Contact", "url": "/contact/" },
-      { "label": "Now", "url": "/now/" },
-      { "label": "Essays", "url": "/essays/" },
-      { "label": "Notes", "url": "/notes/" },
-      { "label": "Wishlist", "url": "https://amzn.to/2gdI0Ua" },
-      { "label": "Search", "url": "/search/" }
+      {
+        "label": "About",
+        "url": "/about/"
+      },
+      {
+        "label": "Contact",
+        "url": "/contact/"
+      },
+      {
+        "label": "Now",
+        "url": "/now/"
+      },
+      {
+        "label": "Essays",
+        "url": "/essays/"
+      },
+      {
+        "label": "Notes",
+        "url": "/notes/"
+      },
+      {
+        "label": "Wishlist",
+        "url": "https://amzn.to/2gdI0Ua"
+      },
+      {
+        "label": "Search",
+        "url": "/search/"
+      }
     ],
     "footer": [
-      { "label": "RSS", "url": "/feed/" },
-      { "label": "X", "url": "https://x.com/andrewshell", "rel": "me" },
-      { "label": "Mastodon", "url": "https://indieweb.social/@andrewshell", "rel": "me" },
-      { "label": "GitHub", "url": "https://github.com/andrewshell", "rel": "me" },
-      { "label": "Gravatar", "url": "https://gravatar.com/andrewshell", "rel": "me" },
-      { "label": "IndieWeb Webring", "url": "https://xn--sr8hvo.ws" },
-      { "label": "Fediring", "url": "https://fediring.net/" }
+      {
+        "label": "RSS",
+        "url": "/feed/"
+      },
+      {
+        "label": "X",
+        "url": "https://x.com/andrewshell",
+        "rel": "me"
+      },
+      {
+        "label": "Mastodon",
+        "url": "https://indieweb.social/@andrewshell",
+        "rel": "me"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/andrewshell",
+        "rel": "me"
+      },
+      {
+        "label": "Gravatar",
+        "url": "https://gravatar.com/andrewshell",
+        "rel": "me"
+      },
+      {
+        "label": "IndieWeb Webring",
+        "url": "https://xn--sr8hvo.ws"
+      },
+      {
+        "label": "Fediring",
+        "url": "https://fediring.net/"
+      }
     ]
   },
   "plugins": {
-    "@geekity/plugin-wordpress": { "enabled": true }
-  }
+    "@geekity/plugin-wordpress": {
+      "enabled": true
+    }
+  },
+  "homepage": "home-page"
 }

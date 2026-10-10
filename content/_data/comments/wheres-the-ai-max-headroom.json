@@ -1,0 +1,43 @@
+{
+  "post": "/2026/04/wheres-the-ai-max-headroom/",
+  "comments": [
+    {
+      "id": "https://andrewshell.org/?p=475#comment-15",
+      "source": "activitypub",
+      "kind": "boost",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://indieweb.social/@andrewshell",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-04-27T14:12:31.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=475#comment-16",
+      "source": "activitypub",
+      "kind": "boost",
+      "status": "approved",
+      "author": {
+        "name": "wsm",
+        "url": "https://mstdn.io/@weldon",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-04-27T16:48:20.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    }
+  ]
+}

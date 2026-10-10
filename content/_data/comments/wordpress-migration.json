@@ -1,0 +1,62 @@
+{
+  "post": "/2026/03/wordpress-migration/",
+  "comments": [
+    {
+      "id": "https://andrewshell.org/?p=223#comment-2",
+      "source": "activitypub",
+      "kind": "boost",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://indieweb.social/@andrewshell",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-03-15T18:06:41.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=223#comment-3",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "SemihCebraiL",
+        "url": "https://semihcebrail.dev",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "i came across this blog while searching for document for rsscloud. i hope wordpress will enable the growth of open social media, but this requires easy integration and understandable documentation (:",
+        "html": "<p>i came across this blog while searching for document for rsscloud. i hope wordpress will enable the growth of open social media, but this requires easy integration and understandable documentation (:</p>\n"
+      },
+      "submitted": "2026-03-27T00:23:24.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=223#comment-4",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://andrewshell.org/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "I manage the rssCloud Server project (https://rpc.rsscloud.io/docs) feel free to ping me if you have specific questions.",
+        "html": "<p>I manage the rssCloud Server project (<a href=\"https://rpc.rsscloud.io/docs\" rel=\"nofollow ugc\">https://rpc.rsscloud.io/docs</a>) feel free to ping me if you have specific questions.</p>\n"
+      },
+      "submitted": "2026-03-27T13:43:30.000Z",
+      "addressHash": null,
+      "inReplyTo": "https://andrewshell.org/?p=223#comment-3",
+      "url": null
+    }
+  ]
+}

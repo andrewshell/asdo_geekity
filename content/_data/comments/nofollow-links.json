@@ -1,0 +1,24 @@
+{
+  "post": "/2011/03/nofollow-links/",
+  "comments": [
+    {
+      "id": "https://andrewshell.org/?p=379#comment-5",
+      "source": "activitypub",
+      "kind": "like",
+      "status": "approved",
+      "author": {
+        "name": "James",
+        "url": "https://mastodon.social/@nonzerosumjames",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-03-28T22:51:06.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "post": "/2026/04/defending-the-open-web-is-not-enough/",
+  "comments": [
+    {
+      "id": "https://andrewshell.org/2026/04/defending-the-open-web-is-not-enough/#comment-9",
+      "source": "activitypub",
+      "kind": "boost",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://indieweb.social/@andrewshell",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-04-08T13:34:20.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/2026/04/defending-the-open-web-is-not-enough/#comment-10",
+      "source": "activitypub",
+      "kind": "boost",
+      "status": "approved",
+      "author": {
+        "name": "CodeByJeff",
+        "url": "https://hachyderm.io/@codebyjeff",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-04-08T20:52:32.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/2026/04/defending-the-open-web-is-not-enough/#comment-12",
+      "source": "activitypub",
+      "kind": "like",
+      "status": "approved",
+      "author": {
+        "name": "James",
+        "url": "https://mastodon.social/@nonzerosumjames",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-04-09T03:30:58.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    }
+  ]
+}

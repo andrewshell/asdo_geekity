@@ -1,0 +1,214 @@
+{
+  "post": "/2026/04/blurt-marketing-gone-wrong/",
+  "comments": [
+    {
+      "id": "https://andrewshell.org/?p=501#comment-17",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Dave Winer",
+        "url": "http://scripting.com/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "This is why they should have seeded developers. ;-)\n\nI'll check it out right now. This is good news.\n\nThe question is what does it do with any links or styles, titles? does the timeline reflect editing changes?",
+        "html": "<p>This is why they should have seeded developers. ;-)</p>\n<p>I'll check it out right now. This is good news.</p>\n<p>The question is what does it do with any links or styles, titles? does the timeline reflect editing changes?</p>\n"
+      },
+      "submitted": "2026-04-29T17:18:39.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=501#comment-18",
+      "source": "webmention",
+      "kind": "mention",
+      "status": "approved",
+      "author": {
+        "name": "My comments",
+        "url": "https://comments31.wordpress.com/2026/04/29/237/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "\\[…\\] to Andrew Shell, I can post to Automattic's new \"app\" that's really a plugin. I didn't \\[…\\]",
+        "html": "<p>[…] to Andrew Shell, I can post to Automattic's new &quot;app&quot; that's really a plugin. I didn't […]</p>\n"
+      },
+      "submitted": "2026-04-29T17:25:29.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": "https://comments31.wordpress.com/2026/04/29/237/"
+    },
+    {
+      "id": "https://andrewshell.org/?p=501#comment-20",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://andrewshell.org/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "The frontend text box for now seems very simple. Capped at 500 characters, auto-detects urls and auto sets the title to the start of the content (default WordPress behavior).\n\nIf you go under WordPress Settings > Writing and enable \"Use Markdown for posts and pages.\" you can use markdown in your posts from the frontend.",
+        "html": "<p>The frontend text box for now seems very simple. Capped at 500 characters, auto-detects urls and auto sets the title to the start of the content (default WordPress behavior).</p>\n<p>If you go under WordPress Settings &gt; Writing and enable &quot;Use Markdown for posts and pages.&quot; you can use markdown in your posts from the frontend.</p>\n"
+      },
+      "submitted": "2026-04-29T17:33:11.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=501#comment-21",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Dave Winer",
+        "url": "http://scripting.com/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "how do i see a timeline? can i follow you somehow? i haven't even had the time to go into it to that basic level.",
+        "html": "<p>how do i see a timeline? can i follow you somehow? i haven't even had the time to go into it to that basic level.</p>\n"
+      },
+      "submitted": "2026-04-29T17:37:33.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=501#comment-22",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://andrewshell.org/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "You can check out my test site at https://hooplasocial.wordpress.com/ and out of the box you just follow it with RSS. It's a free plan, so I don't think I can turn on ActivityPub. There is no aggregator built into the theme, but WordPress has its own \"reader\" app.",
+        "html": "<p>You can check out my test site at <a href=\"https://hooplasocial.wordpress.com/\" rel=\"nofollow ugc\">https://hooplasocial.wordpress.com/</a> and out of the box you just follow it with RSS. It's a free plan, so I don't think I can turn on ActivityPub. There is no aggregator built into the theme, but WordPress has its own &quot;reader&quot; app.</p>\n"
+      },
+      "submitted": "2026-04-29T17:40:55.000Z",
+      "addressHash": null,
+      "inReplyTo": "https://andrewshell.org/?p=501#comment-21",
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=501#comment-23",
+      "source": "webmention",
+      "kind": "mention",
+      "status": "approved",
+      "author": {
+        "name": "Wait, you can use WordLand &#8211; daveverse",
+        "url": "https://daveverse.org/2026/04/29/wait-you-can-use-wordland/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "\\[…\\] Andrew Shell wrote a post saying that I was wrong, I could use WordLand to post to Automattic’s new short form blogging “app” — Andrew says it’s not an app it’s a plugin, but I don’t really know what the limits are of each form. I can do pretty much anything from the JS code in a WordPress page. No matter, Andrew is right and I can write a post in WordLand and it does show up in their product (which needs a shorter name btw). \\[…\\]",
+        "html": "<p>[…] Andrew Shell wrote a post saying that I was wrong, I could use WordLand to post to Automattic’s new short form blogging “app” — Andrew says it’s not an app it’s a plugin, but I don’t really know what the limits are of each form. I can do pretty much anything from the JS code in a WordPress page. No matter, Andrew is right and I can write a post in WordLand and it does show up in their product (which needs a shorter name btw). […]</p>\n"
+      },
+      "submitted": "2026-04-29T17:50:24.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": "https://daveverse.org/2026/04/29/wait-you-can-use-wordland/"
+    },
+    {
+      "id": "https://andrewshell.org/?p=501#comment-24",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Jeremy",
+        "url": "https://herve.bzh",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "\\> It’s a free plan, so I don’t think I can turn on ActivityPub.\n\nGood news is, you can! The ActivityPub feature is available for all sites on WordPress.com, including those on a free plan. Head over to Settings > ActivityPub in wp-admin and you'll be able to enable the feature. :)",
+        "html": "<p>&gt; It’s a free plan, so I don’t think I can turn on ActivityPub.</p>\n<p>Good news is, you can! The ActivityPub feature is available for all sites on WordPress.com, including those on a free plan. Head over to Settings &gt; ActivityPub in wp-admin and you'll be able to enable the feature. :)</p>\n"
+      },
+      "submitted": "2026-04-29T19:03:19.000Z",
+      "addressHash": null,
+      "inReplyTo": "https://andrewshell.org/?p=501#comment-22",
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=501#comment-25",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Jeremy",
+        "url": "https://herve.bzh",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "That's a good piece of feedback. Since it's just a regular WordPress.com site you get all the usual WordPress.com features out of the box, but maybe features like Markdown (or ActivityPub) should be automatically created when you create the site so you don't have to go hunt for them.  \nI'll pass this along to the folks working on this!",
+        "html": "<p>That's a good piece of feedback. Since it's just a regular WordPress.com site you get all the usual WordPress.com features out of the box, but maybe features like Markdown (or ActivityPub) should be automatically created when you create the site so you don't have to go hunt for them.<br>\nI'll pass this along to the folks working on this!</p>\n"
+      },
+      "submitted": "2026-04-29T20:26:21.000Z",
+      "addressHash": null,
+      "inReplyTo": "https://andrewshell.org/?p=501#comment-20",
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=501#comment-26",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://andrewshell.org/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "Awesome! Thanks",
+        "html": "<p>Awesome! Thanks</p>\n"
+      },
+      "submitted": "2026-04-29T20:29:53.000Z",
+      "addressHash": null,
+      "inReplyTo": "https://andrewshell.org/?p=501#comment-25",
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=501#comment-27",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://andrewshell.org/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "The other thing they might do is make the default post type \"aside\" as I think that will pass through correctly to ActivityPub.",
+        "html": "<p>The other thing they might do is make the default post type &quot;aside&quot; as I think that will pass through correctly to ActivityPub.</p>\n"
+      },
+      "submitted": "2026-04-30T00:57:24.000Z",
+      "addressHash": null,
+      "inReplyTo": "https://andrewshell.org/?p=501#comment-25",
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=501#comment-28",
+      "source": "webmention",
+      "kind": "mention",
+      "status": "approved",
+      "author": {
+        "name": "Cry me a river &#8211; Andy Sylvester&#039;s Web",
+        "url": "https://andysylvester.com/2026/04/30/cry-me-a-river/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "\\[…\\] the Blurt topic, Andrew Shell says this was a theme put together by two WordPress developers in a week as part of an internal \\[…\\]",
+        "html": "<p>[…] the Blurt topic, Andrew Shell says this was a theme put together by two WordPress developers in a week as part of an internal […]</p>\n"
+      },
+      "submitted": "2026-04-30T17:08:38.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": "https://andysylvester.com/2026/04/30/cry-me-a-river/"
+    }
+  ]
+}

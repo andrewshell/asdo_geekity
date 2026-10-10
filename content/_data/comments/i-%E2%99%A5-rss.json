@@ -1,0 +1,214 @@
+{
+  "post": "/2026/07/i-♥-rss/",
+  "comments": [
+    {
+      "id": "https://andrewshell.org/?p=753#comment-432",
+      "source": "webmention",
+      "kind": "like",
+      "status": "approved",
+      "author": {
+        "name": "Dirstarter",
+        "url": "https://bsky.app/profile/dirstarter.com",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-07-30T17:30:56.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=753#comment-433",
+      "source": "activitypub",
+      "kind": "boost",
+      "status": "approved",
+      "author": {
+        "name": "CodeByJeff",
+        "url": "https://hachyderm.io/@codebyjeff",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-07-30T19:54:22.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=753#comment-440",
+      "source": "webmention",
+      "kind": "mention",
+      "status": "approved",
+      "author": {
+        "name": "I ♥ RSS – A directory of people who love RSS &#8211; Quak News",
+        "url": "https://news.qurk.cc/2026/08/01/i-%e2%99%a5-rss-a-directory-of-people-who-love-rss/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "\\[…\\] Hacker News — This article was automatically imported from the source. Read full article at original \\[…\\]",
+        "html": "<p>[…] Hacker News — This article was automatically imported from the source. Read full article at original […]</p>\n"
+      },
+      "submitted": "2026-08-01T17:09:17.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": "https://news.qurk.cc/2026/08/01/i-%e2%99%a5-rss-a-directory-of-people-who-love-rss/"
+    },
+    {
+      "id": "https://andrewshell.org/?p=753#comment-442",
+      "source": "activitypub",
+      "kind": "like",
+      "status": "approved",
+      "author": {
+        "name": "Caio",
+        "url": "https://mastodon.social/@caio_v1",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-08-01T17:29:08.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=753#comment-443",
+      "source": "webmention",
+      "kind": "mention",
+      "status": "approved",
+      "author": {
+        "name": "ki48.no",
+        "url": null,
+        "avatar": null
+      },
+      "content": {
+        "markdown": "I ♥ RSS – en katalog over folk som elsker RSS",
+        "html": "<p>I ♥ RSS – en katalog over folk som elsker RSS</p>\n"
+      },
+      "submitted": "2026-08-01T17:32:51.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": "https://ki48.no/i-rss-en-katalog-over-folk-som-elsker-rss-20260801/"
+    },
+    {
+      "id": "https://andrewshell.org/?p=753#comment-444",
+      "source": "webmention",
+      "kind": "repost",
+      "status": "approved",
+      "author": {
+        "name": "Geoff Oliver",
+        "url": "https://geoffoliver.me/",
+        "avatar": "https://geoffoliver.me/special/profile-photo"
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-08-01T17:51:26.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": "https://geoffoliver.me/2026/08/01/i-rss-a-directory-of-people-who-love-rss"
+    },
+    {
+      "id": "https://andrewshell.org/?p=753#comment-445",
+      "source": "activitypub",
+      "kind": "boost",
+      "status": "approved",
+      "author": {
+        "name": "Two Factor Slotherization",
+        "url": "https://mastodon.social/@geoffoliver",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-08-01T17:51:30.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null
+    },
+    {
+      "id": "https://andrewshell.org/?p=753#comment-446",
+      "source": "webmention",
+      "kind": "mention",
+      "status": "approved",
+      "author": {
+        "name": "Aneesh Sathe",
+        "url": "https://aneeshsathe.com/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "Bookmarked: [I ♥ RSS – Andrew Shell’s Weblog](https://andrewshell.org/2026/07/i-%e2%99%a5-rss/)\n\nEveryday something fun around RSS.",
+        "html": "<p>Bookmarked: <a href=\"https://andrewshell.org/2026/07/i-%e2%99%a5-rss/\" rel=\"nofollow ugc\">I ♥ RSS – Andrew Shell’s Weblog</a></p>\n<p>Everyday something fun around RSS.</p>\n"
+      },
+      "submitted": "2026-08-01T18:13:04.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": "https://aneeshsathe.com/i-rss-andrew-shells-weblog/"
+    },
+    {
+      "id": "https://andrewshell.org/?p=753#comment-448",
+      "source": "webmention",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Noxalis Lab - Damien SCHAERER",
+        "url": null,
+        "avatar": null
+      },
+      "content": {
+        "markdown": "Andrew Shell a annoncé aujourd’hui le lancement de I ♥ RSS , un annuaire en ligne destiné aux amateurs de flux RSS. L’initiative vise à rassembler les sites qui utilisent ou promeuvent le format RSS, offrant ainsi une visibilité mutuelle au sein d’une communauté grandissante. Lancement du…",
+        "html": "<p>Andrew Shell a annoncé aujourd’hui le lancement de I ♥ RSS , un annuaire en ligne destiné aux amateurs de flux RSS. L’initiative vise à rassembler les sites qui utilisent ou promeuvent le format RSS, offrant ainsi une visibilité mutuelle au sein d’une communauté grandissante. Lancement du…</p>\n"
+      },
+      "submitted": "2026-08-01T21:15:15.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": "https://noxalis-lab.io/i-rss-le-nouveau-repertoire-dedie-aux-passionnes-de-flux-rss/"
+    },
+    {
+      "id": "https://andrewshell.org/?p=753#comment-471",
+      "source": "webmention",
+      "kind": "mention",
+      "status": "approved",
+      "author": {
+        "name": "RSS love &#8211; ReFarmer.blog",
+        "url": "https://refarmer.blog/2026/08/02/rss-love/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "\\[…\\] my cue from Andrew Shell (of rssCloud Server fame, about which you will be hearing more soon ;-), i have added a little \\[…\\]",
+        "html": "<p>[…] my cue from Andrew Shell (of rssCloud Server fame, about which you will be hearing more soon ;-), i have added a little […]</p>\n"
+      },
+      "submitted": "2026-08-02T17:49:02.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": "https://refarmer.blog/2026/08/02/rss-love/"
+    },
+    {
+      "id": "https://andrewshell.org/?p=753#comment-511",
+      "source": "webmention",
+      "kind": "mention",
+      "status": "approved",
+      "author": {
+        "name": "I &#x1fa77; RSS | Irreal",
+        "url": "https://irreal.org/blog/?p=13989",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "\\[…\\] Fortunately, despite what the pundits will tell you, RSS has survived and is prospering among those who haven’t been lobotomized by social media. Among those people is Andrew Shell who has a site where people who feel similary can list their webpage and agreement. \\[…\\]",
+        "html": "<p>[…] Fortunately, despite what the pundits will tell you, RSS has survived and is prospering among those who haven’t been lobotomized by social media. Among those people is Andrew Shell who has a site where people who feel similary can list their webpage and agreement. […]</p>\n"
+      },
+      "submitted": "2026-08-04T14:08:21.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": "https://irreal.org/blog/?p=13989"
+    }
+  ]
+}
