@@ -2,7 +2,7 @@
   "post": "/2026/07/rsscloud-server-4-0-now-supports-websub-notifications/",
   "comments": [
     {
-      "id": "https://andrewshell.org/?p=675#comment-44",
+      "id": "6b82f0000bd94766",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
@@ -21,7 +21,7 @@
       "url": null
     },
     {
-      "id": "https://andrewshell.org/?p=675#comment-45",
+      "id": "99f7a9f880a6f13f",
       "source": "activitypub",
       "kind": "like",
       "status": "approved",
@@ -40,7 +40,7 @@
       "url": null
     },
     {
-      "id": "https://andrewshell.org/?p=675#comment-47",
+      "id": "09bc8f4674bb9478",
       "source": "activitypub",
       "kind": "like",
       "status": "approved",
@@ -59,7 +59,7 @@
       "url": null
     },
     {
-      "id": "https://andrewshell.org/?p=675#comment-55",
+      "id": "ac14ef0218d95676",
       "source": "webmention",
       "kind": "like",
       "status": "approved",
@@ -78,7 +78,7 @@
       "url": null
     },
     {
-      "id": "https://andrewshell.org/?p=675#comment-73",
+      "id": "2810ff9da0b0e521",
       "source": "webmention",
       "kind": "like",
       "status": "approved",
@@ -97,7 +97,7 @@
       "url": null
     },
     {
-      "id": "https://andrewshell.org/?p=675#comment-104",
+      "id": "13df17d50086c1b3",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
@@ -116,7 +116,7 @@
       "url": null
     },
     {
-      "id": "https://andrewshell.org/?p=675#comment-105",
+      "id": "76efe2901717a089",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
@@ -135,7 +135,7 @@
       "url": null
     },
     {
-      "id": "https://andrewshell.org/?p=675#comment-158",
+      "id": "4e0f1bb4737c84c3",
       "source": "webmention",
       "kind": "repost",
       "status": "approved",
@@ -154,7 +154,7 @@
       "url": null
     },
     {
-      "id": "https://andrewshell.org/?p=675#comment-159",
+      "id": "5bc9c2a037c46603",
       "source": "webmention",
       "kind": "like",
       "status": "approved",

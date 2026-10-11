@@ -2,7 +2,7 @@
   "post": "/2026/03/wordpress-migration/",
   "comments": [
     {
-      "id": "https://andrewshell.org/?p=223#comment-2",
+      "id": "5d0e1175b454af87",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
@@ -21,7 +21,7 @@
       "url": null
     },
     {
-      "id": "https://andrewshell.org/?p=223#comment-3",
+      "id": "a0a93c36e90cd1ce",
       "source": "comment",
       "kind": "reply",
       "status": "approved",
@@ -40,7 +40,7 @@
       "url": null
     },
     {
-      "id": "https://andrewshell.org/?p=223#comment-4",
+      "id": "92fa64800f06c190",
       "source": "comment",
       "kind": "reply",
       "status": "approved",
@@ -55,7 +55,7 @@
       },
       "submitted": "2026-03-27T13:43:30.000Z",
       "addressHash": null,
-      "inReplyTo": "https://andrewshell.org/?p=223#comment-3",
+      "inReplyTo": "a0a93c36e90cd1ce",
       "url": null
     }
   ]

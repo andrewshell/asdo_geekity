@@ -2,7 +2,7 @@
   "post": "/2026/07/announcing-the-rsscloud-server-4-0-release/",
   "comments": [
     {
-      "id": "https://andrewshell.org/?p=644#comment-39",
+      "id": "b520162bbcc4387c",
       "source": "activitypub",
       "kind": "like",
       "status": "approved",
@@ -21,7 +21,7 @@
       "url": null
     },
     {
-      "id": "https://andrewshell.org/?p=644#comment-40",
+      "id": "e3c56e50723c1084",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
@@ -40,7 +40,7 @@
       "url": null
     },
     {
-      "id": "https://andrewshell.org/?p=644#comment-41",
+      "id": "ebd26b588d0aaec2",
       "source": "webmention",
       "kind": "mention",
       "status": "approved",
