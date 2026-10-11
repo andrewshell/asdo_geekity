@@ -1,0 +1,45 @@
+{
+  "https://daveverse.org/2026/04/29/8611/": {
+    "url": "https://daveverse.org/2026/04/29/8611/",
+    "text": "More thoughts on Automattic’s new short-form blogging app. I wish I could use WordLand to post to it. That would make things so simple. But their limits are like Twitter’s limits. Tiny little textboxes. And the funny thing is the …",
+    "author": {
+      "name": "Dave Winer",
+      "url": "https://daveverse.org/author/scripting/",
+      "handle": "scripting@daveverse.org",
+      "photo": {
+        "src": "/uploads/cited/59fdc4e0682b43a7.png",
+        "width": 120,
+        "height": 120
+      }
+    },
+    "published": "2026-04-29T17:01:06.000Z",
+    "picture": {
+      "src": "/uploads/cited/62b0924a849009a1.jpg",
+      "width": 1200,
+      "height": 630,
+      "kind": "thumbnail"
+    }
+  },
+  "https://activitypub.blog/2026/05/05/radical-speed-month-the-reader-meets-the-fediverse/": {
+    "url": "https://activitypub.blog/2026/05/05/radical-speed-month-the-reader-meets-the-fediverse/",
+    "name": "Radical Speed Month — The Reader Meets the Fediverse",
+    "text": "Two weeks into Automattic's Radical Speed Month, the WordPress.com Reader has grown a Mastodon tab, a Bluesky tab, and a Google Reader-compatible API. Here's what shipped, what's still to come, and how it connects back to the ActivityPub plugin.",
+    "author": {
+      "name": "ActivityPub for WordPress",
+      "url": "https://activitypub.blog/",
+      "handle": "activitypub.blog@activitypub.blog",
+      "photo": {
+        "src": "/uploads/cited/3c46a0bd949fdb60.png",
+        "width": 512,
+        "height": 512
+      }
+    },
+    "published": "2026-05-05T06:44:35.000Z",
+    "picture": {
+      "src": "/uploads/cited/6764b5039dbe809e.webp",
+      "width": 440,
+      "height": 248,
+      "kind": "thumbnail"
+    }
+  }
+}
