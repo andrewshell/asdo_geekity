@@ -124,7 +124,6 @@ export function loadSite() {
   const tagBase = site.tagBase ?? 'tag';
   const categoryBase = site.categoryBase ?? 'category';
   const archives = new Set(['/author/andrew/']);
-  const categories = new Set();
 
   for (const { file, slug, front } of documents) {
     const permalink = key(front.permalink);
@@ -135,10 +134,7 @@ export function loadSite() {
     live.set(permalink, slug === site.homepage ? `homepage alias (${file})` : `document ${file}`);
     for (const from of front.redirect_from ?? []) moved.set(key(from), permalink);
     for (const tag of front.tags ?? []) archives.add(`/${tagBase}/${tag.toLowerCase()}/`);
-    for (const category of front.categories ?? []) {
-      categories.add(category);
-      archives.add(`/${categoryBase}/${category}/`);
-    }
+    for (const category of front.categories ?? []) archives.add(`/${categoryBase}/${category}/`);
   }
   for (const root of archives) {
     live.set(root, 'taxonomy archive');
@@ -157,10 +153,5 @@ export function loadSite() {
         ? 'plugin-wordpress route'
         : undefined);
 
-  // Geekity claims every path under a taxonomy base, and answers 404 for a
-  // term nothing carries before declared redirects are consulted.
-  const taxonomyPath = new RegExp(`^/(?:${tagBase}|${categoryBase})/[^/]+/(?:${FEED_SPELLINGS.join('|')})?$`);
-  const underTaxonomy = (path) => taxonomyPath.test(path);
-
-  return { liveReason, drafts, moved, categories, underTaxonomy };
+  return { liveReason, drafts, moved };
 }

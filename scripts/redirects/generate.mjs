@@ -186,8 +186,7 @@ for (const [from, list] of [...byFrom].sort(([a], [b]) => (a < b ? -1 : 1))) {
     continue;
   }
   entries.set(from, result.final);
-  const shadowed = site.underTaxonomy(from) && 'shadowed: Geekity 404s an unused term before declared redirects (gap)';
-  row(result.final, ['entry', first.note, shadowed].filter(Boolean).join('; '));
+  row(result.final, ['entry', first.note].filter(Boolean).join('; '));
 }
 
 for (const conflict of conflicts) {
@@ -230,7 +229,6 @@ console.log(`entries to a draft (404 until published): ${count(({ note }) => not
 console.log(`excluded (draft permalink): ${count(({ note }) => note.startsWith('excluded'))}`);
 console.log(`never: ${count(({ note }) => note.startsWith('never'))}`);
 console.log(`prod 200 not served by Geekity: ${count(({ note }) => note.startsWith('no entry'))}`);
-console.log(`entries a Geekity route shadows (gap): ${count(({ note }) => note.includes('shadowed:'))}`);
 console.log(`conflicts (prod wins): ${conflicts.length}`);
 for (const { from, source, old, prod, chosen: pick } of conflicts) {
   console.log(`  ${from}: ${source} -> ${old}, prod -> ${prod}, chose ${pick}`);

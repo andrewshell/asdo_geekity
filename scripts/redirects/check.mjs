@@ -56,6 +56,12 @@ const CATEGORIES = [
     match: ({ path, local }) => path === '/andrew/' && local.status === 301 && local.final === '/about/' && local.hop === 200,
   },
   {
+    id: 'term-case',
+    why: 'WordPress served a category at its lowercase slug; Geekity answers it with one 301 to the term\'s own spelling (/category/rsscloud/ -> /category/rssCloud/), which feed readers follow (TASK-339)',
+    match: ({ path, local }) =>
+      /^\/(category|tag)\//.test(path) && local.status === 301 && local.hop === 200 && local.final.toLowerCase() === key(path).toLowerCase() && local.final !== key(path),
+  },
+  {
     id: 'rss-proxy',
     why: 'Caddy proxies /rss.xml to rss-proxy before Geekity sees it (D7); not probed locally',
     match: ({ path }) => path === '/rss.xml',
@@ -89,27 +95,6 @@ const CATEGORIES = [
     id: 'sitemap-child',
     why: 'Geekity puts every URL in /sitemap.xml and owns the /sitemap-N.xml route, so no redirect can reach /sitemap-1.xml; crawlers re-read /sitemap.xml from robots.txt',
     match: ({ path, local }) => path === '/sitemap-1.xml' && local.status === 404,
-  },
-  {
-    id: 'taxonomy-shadow',
-    gap: true,
-    why: 'GEEKITY GAP: a path under /category/ or /tag/ whose term nothing carries gets the 404 page before declared redirects are consulted, so D5\'s /category/general/ entries never answer (TASK-339)',
-    match: ({ path }) => legacy.has(path) && site.underTaxonomy(path),
-  },
-  {
-    id: 'front-page-ids',
-    gap: true,
-    why: 'PLUGIN GAP: wordpress.json sends the front page\'s ?p= and ?page_id= to its permalink /home-page/, which Geekity redirects again to /; legacy.json may not repeat those keys (TASK-340)',
-    match: ({ path, local }) => wordpress.get(path) === '/home-page/' && local.location === '/home-page/',
-  },
-  {
-    id: 'category-case',
-    gap: true,
-    why: 'GEEKITY GAP: a category archive is at its exact spelling (/category/rssCloud/), WordPress served its lowercase slug (/category/rsscloud/); reported, not worked around (TASK-339)',
-    match: ({ path, local }) => {
-      const term = /^\/category\/([^/]+)\//.exec(path)?.[1];
-      return local.status === 404 && [...site.categories].some((c) => c !== term && c.toLowerCase() === term);
-    },
   },
 ];
 
