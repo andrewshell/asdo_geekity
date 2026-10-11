@@ -66,14 +66,6 @@
         "label": "Gravatar",
         "url": "https://gravatar.com/andrewshell",
         "rel": "me"
-      },
-      {
-        "label": "IndieWeb Webring",
-        "url": "https://xn--sr8hvo.ws"
-      },
-      {
-        "label": "Fediring",
-        "url": "https://fediring.net/"
       }
     ]
   },
