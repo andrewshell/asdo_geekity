@@ -2,14 +2,14 @@
   "post": "/2026/04/updates-to-rss-cloud-server/",
   "comments": [
     {
-      "id": "1b2b0102cb3a1d8c",
+      "id": "1681ec5d011d6e80",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "Andrew Shell",
         "url": "https://indieweb.social/@andrewshell",
-        "avatar": null
+        "avatar": "https://cdn.masto.host/indiewebsocial/accounts/avatars/109/795/026/221/763/182/original/d639e13f753e4656.png"
       },
       "content": {
         "markdown": "",
@@ -18,7 +18,10 @@
       "submitted": "2026-04-22T14:31:07.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://indieweb.social/users/andrewshell/statuses/116448838776344691/activity",
+      "actor": "https://indieweb.social/users/andrewshell"
     }
   ]
 }

@@ -2,14 +2,14 @@
   "post": "/2026/04/working-on-the-rss-cloud-wordpress-plugin/",
   "comments": [
     {
-      "id": "031c0633636b7412",
+      "id": "005b8532f9fc08b2",
       "source": "activitypub",
       "kind": "like",
       "status": "approved",
       "author": {
         "name": "James",
         "url": "https://mastodon.social/@nonzerosumjames",
-        "avatar": null
+        "avatar": "https://files.mastodon.social/accounts/avatars/110/635/833/467/728/192/original/6542e1173d7de345.png"
       },
       "content": {
         "markdown": "",
@@ -18,7 +18,10 @@
       "submitted": "2026-04-08T22:50:24.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://mastodon.social/users/nonzerosumjames#likes/286726998",
+      "actor": "https://mastodon.social/users/nonzerosumjames"
     }
   ]
 }

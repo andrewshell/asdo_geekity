@@ -2,14 +2,14 @@
   "post": "/2026/03/learning-modern-wordpress-plugin-development/",
   "comments": [
     {
-      "id": "6e0a07f5858712c5",
+      "id": "fd0929337364b7fc",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "Andrew Shell",
         "url": "https://indieweb.social/@andrewshell",
-        "avatar": null
+        "avatar": "https://cdn.masto.host/indiewebsocial/accounts/avatars/109/795/026/221/763/182/original/d639e13f753e4656.png"
       },
       "content": {
         "markdown": "",
@@ -18,17 +18,20 @@
       "submitted": "2026-03-29T00:38:08.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://indieweb.social/users/andrewshell/statuses/116309667885246286/activity",
+      "actor": "https://indieweb.social/users/andrewshell"
     },
     {
-      "id": "db214ddf54f9c6fe",
+      "id": "c7389b2aabf5ac22",
       "source": "activitypub",
       "kind": "like",
       "status": "approved",
       "author": {
         "name": "CodeByJeff",
         "url": "https://hachyderm.io/@codebyjeff",
-        "avatar": null
+        "avatar": "https://media.hachyderm.io/accounts/avatars/109/243/702/425/501/534/original/c2606a1583a00d2e.jpg"
       },
       "content": {
         "markdown": "",
@@ -37,17 +40,20 @@
       "submitted": "2026-03-29T01:04:27.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://hachyderm.io/users/codebyjeff#likes/19589734",
+      "actor": "https://hachyderm.io/users/codebyjeff"
     },
     {
-      "id": "e742e2dd0004daff",
+      "id": "481243bee20570a7",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "CodeByJeff",
         "url": "https://hachyderm.io/@codebyjeff",
-        "avatar": null
+        "avatar": "https://media.hachyderm.io/accounts/avatars/109/243/702/425/501/534/original/c2606a1583a00d2e.jpg"
       },
       "content": {
         "markdown": "",
@@ -56,7 +62,10 @@
       "submitted": "2026-03-29T01:21:30.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://hachyderm.io/users/codebyjeff/statuses/116309838444071294/activity",
+      "actor": "https://hachyderm.io/users/codebyjeff"
     }
   ]
 }

@@ -18,17 +18,18 @@
       "submitted": "2026-05-19T17:32:19.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true
     },
     {
-      "id": "1e0a5282376c4bbf",
+      "id": "a56e21d9be18493e",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "Andrew Shell",
         "url": "https://indieweb.social/@andrewshell",
-        "avatar": null
+        "avatar": "https://cdn.masto.host/indiewebsocial/accounts/avatars/109/795/026/221/763/182/original/d639e13f753e4656.png"
       },
       "content": {
         "markdown": "",
@@ -37,17 +38,20 @@
       "submitted": "2026-05-19T19:19:29.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://indieweb.social/users/andrewshell/statuses/116602855075148772/activity",
+      "actor": "https://indieweb.social/users/andrewshell"
     },
     {
-      "id": "16bcc7c7ba51d56e",
+      "id": "7e6edc54ade21160",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "#ollama",
         "url": "https://tags.pub/profile/ollama",
-        "avatar": null
+        "avatar": "https://tags.pub/user/ollama/icon"
       },
       "content": {
         "markdown": "",
@@ -56,7 +60,10 @@
       "submitted": "2026-07-12T15:59:27.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://tags.pub/user/ollama/announce/ny6AzBf4JG3SNULkIlAcd",
+      "actor": "https://tags.pub/user/ollama"
     }
   ]
 }

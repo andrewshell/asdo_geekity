@@ -18,10 +18,11 @@
       "submitted": "2026-04-29T17:18:39.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true
     },
     {
-      "id": "20db05b6e3722cf9",
+      "id": "97e8dcfc004dcfed",
       "source": "webmention",
       "kind": "mention",
       "status": "approved",
@@ -37,7 +38,9 @@
       "submitted": "2026-04-29T17:25:29.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": "https://comments31.wordpress.com/2026/04/29/237/"
+      "url": "https://comments31.wordpress.com/2026/04/29/237/",
+      "migrated": true,
+      "origin": "https://comments31.wordpress.com/2026/04/29/237/"
     },
     {
       "id": "a43a98d3631c5dca",
@@ -56,7 +59,9 @@
       "submitted": "2026-04-29T17:33:11.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "user": "andrew"
     },
     {
       "id": "153180c87f464676",
@@ -75,7 +80,8 @@
       "submitted": "2026-04-29T17:37:33.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true
     },
     {
       "id": "3cb15c5bb825fe20",
@@ -94,10 +100,12 @@
       "submitted": "2026-04-29T17:40:55.000Z",
       "addressHash": null,
       "inReplyTo": "153180c87f464676",
-      "url": null
+      "url": null,
+      "migrated": true,
+      "user": "andrew"
     },
     {
-      "id": "ab71e6ca629e4f9f",
+      "id": "5f454ab83dd0c603",
       "source": "webmention",
       "kind": "mention",
       "status": "approved",
@@ -113,7 +121,9 @@
       "submitted": "2026-04-29T17:50:24.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": "https://daveverse.org/2026/04/29/wait-you-can-use-wordland/"
+      "url": "https://daveverse.org/2026/04/29/wait-you-can-use-wordland/",
+      "migrated": true,
+      "origin": "https://daveverse.org/2026/04/29/wait-you-can-use-wordland/"
     },
     {
       "id": "dd1bb94cafc0ed02",
@@ -132,7 +142,8 @@
       "submitted": "2026-04-29T19:03:19.000Z",
       "addressHash": null,
       "inReplyTo": "3cb15c5bb825fe20",
-      "url": null
+      "url": null,
+      "migrated": true
     },
     {
       "id": "4c7b636ac0f06223",
@@ -151,7 +162,8 @@
       "submitted": "2026-04-29T20:26:21.000Z",
       "addressHash": null,
       "inReplyTo": "a43a98d3631c5dca",
-      "url": null
+      "url": null,
+      "migrated": true
     },
     {
       "id": "a8ed8b73f2b18e29",
@@ -170,7 +182,9 @@
       "submitted": "2026-04-29T20:29:53.000Z",
       "addressHash": null,
       "inReplyTo": "4c7b636ac0f06223",
-      "url": null
+      "url": null,
+      "migrated": true,
+      "user": "andrew"
     },
     {
       "id": "e4d63a8c27e34e5f",
@@ -189,10 +203,12 @@
       "submitted": "2026-04-30T00:57:24.000Z",
       "addressHash": null,
       "inReplyTo": "4c7b636ac0f06223",
-      "url": null
+      "url": null,
+      "migrated": true,
+      "user": "andrew"
     },
     {
-      "id": "1dd20e812651e64d",
+      "id": "8ec62504979754b0",
       "source": "webmention",
       "kind": "mention",
       "status": "approved",
@@ -208,7 +224,9 @@
       "submitted": "2026-04-30T17:08:38.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": "https://andysylvester.com/2026/04/30/cry-me-a-river/"
+      "url": "https://andysylvester.com/2026/04/30/cry-me-a-river/",
+      "migrated": true,
+      "origin": "https://andysylvester.com/2026/04/30/cry-me-a-river/"
     }
   ]
 }

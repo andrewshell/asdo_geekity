@@ -2,14 +2,14 @@
   "post": "/2026/03/wordpress-migration/",
   "comments": [
     {
-      "id": "5d0e1175b454af87",
+      "id": "b4b72082efd3353d",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "Andrew Shell",
         "url": "https://indieweb.social/@andrewshell",
-        "avatar": null
+        "avatar": "https://cdn.masto.host/indiewebsocial/accounts/avatars/109/795/026/221/763/182/original/d639e13f753e4656.png"
       },
       "content": {
         "markdown": "",
@@ -18,7 +18,10 @@
       "submitted": "2026-03-15T18:06:41.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://indieweb.social/users/andrewshell/statuses/116234518597078275/activity",
+      "actor": "https://indieweb.social/users/andrewshell"
     },
     {
       "id": "a0a93c36e90cd1ce",
@@ -37,7 +40,8 @@
       "submitted": "2026-03-27T00:23:24.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true
     },
     {
       "id": "92fa64800f06c190",
@@ -56,7 +60,9 @@
       "submitted": "2026-03-27T13:43:30.000Z",
       "addressHash": null,
       "inReplyTo": "a0a93c36e90cd1ce",
-      "url": null
+      "url": null,
+      "migrated": true,
+      "user": "andrew"
     }
   ]
 }

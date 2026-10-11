@@ -2,14 +2,14 @@
   "post": "/2026/06/im-going-to-wordcamp-us/",
   "comments": [
     {
-      "id": "5e489dba6af726ca",
+      "id": "ef0a4fed29c9c49d",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "Andrew Shell",
         "url": "https://indieweb.social/@andrewshell",
-        "avatar": null
+        "avatar": "https://cdn.masto.host/indiewebsocial/accounts/avatars/109/795/026/221/763/182/original/d639e13f753e4656.png"
       },
       "content": {
         "markdown": "",
@@ -18,17 +18,20 @@
       "submitted": "2026-06-07T02:11:33.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://indieweb.social/users/andrewshell/statuses/116706396964092396/activity",
+      "actor": "https://indieweb.social/users/andrewshell"
     },
     {
-      "id": "1e0d5a14254fa38a",
+      "id": "bb1966ac2523302c",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "#wordpress",
         "url": "https://tags.pub/profile/wordpress",
-        "avatar": null
+        "avatar": "https://tags.pub/user/wordpress/icon"
       },
       "content": {
         "markdown": "",
@@ -37,17 +40,20 @@
       "submitted": "2026-07-12T16:13:05.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://tags.pub/user/wordpress/announce/bO-lB3lJuO2wmwebmfh6a",
+      "actor": "https://tags.pub/user/wordpress"
     },
     {
-      "id": "cb17eb9da7b90f77",
+      "id": "1ff76a7b231fd7f3",
       "source": "activitypub",
       "kind": "reply",
       "status": "approved",
       "author": {
         "name": "Elena Brescacin",
         "url": "https://poliversity.it/@elettrona",
-        "avatar": null
+        "avatar": "https://s3.poliversity.it/accounts/avatars/115/472/967/471/192/627/original/db5caf534df6a555.jpg"
       },
       "content": {
         "markdown": "[@andrew](https://andrewshell.org/author/andrew/) [@wordpress](https://tags.pub/profile/wordpress) WordCamp is a very good experience - I've been speaker in 3 of them. 2021, 2023, 2025.",
@@ -56,7 +62,10 @@
       "submitted": "2026-07-12T16:24:19.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": "https://poliversity.it/@elettrona/116907931034572094"
+      "url": "https://poliversity.it/@elettrona/116907931034572094",
+      "migrated": true,
+      "origin": "https://poliversity.it/users/elettrona/statuses/116907931034572094",
+      "actor": "https://poliversity.it/users/elettrona"
     }
   ]
 }

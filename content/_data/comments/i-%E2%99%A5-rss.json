@@ -2,7 +2,7 @@
   "post": "/2026/07/i-♥-rss/",
   "comments": [
     {
-      "id": "9970909a136643f4",
+      "id": "fc5f5debc3cb9847",
       "source": "webmention",
       "kind": "like",
       "status": "approved",
@@ -18,17 +18,19 @@
       "submitted": "2026-07-30T17:30:56.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "at://did:plc:tjg6tjmrixisa27fwvbidpuf/app.bsky.feed.like/3mruxroyolh2q"
     },
     {
-      "id": "af25a41365422e2e",
+      "id": "9062df3ea31adcca",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "CodeByJeff",
         "url": "https://hachyderm.io/@codebyjeff",
-        "avatar": null
+        "avatar": "https://media.hachyderm.io/accounts/avatars/109/243/702/425/501/534/original/c2606a1583a00d2e.jpg"
       },
       "content": {
         "markdown": "",
@@ -37,10 +39,13 @@
       "submitted": "2026-07-30T19:54:22.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://hachyderm.io/users/codebyjeff/statuses/117010678609721648/activity",
+      "actor": "https://hachyderm.io/users/codebyjeff"
     },
     {
-      "id": "4c78139a3c32e3ad",
+      "id": "677df9ca417ee745",
       "source": "webmention",
       "kind": "mention",
       "status": "approved",
@@ -56,17 +61,19 @@
       "submitted": "2026-08-01T17:09:17.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": "https://news.qurk.cc/2026/08/01/i-%e2%99%a5-rss-a-directory-of-people-who-love-rss/"
+      "url": "https://news.qurk.cc/2026/08/01/i-%e2%99%a5-rss-a-directory-of-people-who-love-rss/",
+      "migrated": true,
+      "origin": "https://news.qurk.cc/2026/08/01/i-%e2%99%a5-rss-a-directory-of-people-who-love-rss/"
     },
     {
-      "id": "e76b39f231d11fe7",
+      "id": "43a57a3b521d2620",
       "source": "activitypub",
       "kind": "like",
       "status": "approved",
       "author": {
         "name": "Caio",
         "url": "https://mastodon.social/@caio_v1",
-        "avatar": null
+        "avatar": "https://files.mastodon.social/accounts/avatars/114/724/176/469/816/041/original/d03c13fe0dc1c0ad.jpg"
       },
       "content": {
         "markdown": "",
@@ -75,10 +82,13 @@
       "submitted": "2026-08-01T17:29:08.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://mastodon.social/users/caio_v1#likes/307153082",
+      "actor": "https://mastodon.social/users/caio_v1"
     },
     {
-      "id": "e5c2848731646ac5",
+      "id": "c9f2e8218e5d73e2",
       "source": "webmention",
       "kind": "mention",
       "status": "approved",
@@ -94,10 +104,12 @@
       "submitted": "2026-08-01T17:32:51.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": "https://ki48.no/i-rss-en-katalog-over-folk-som-elsker-rss-20260801/"
+      "url": "https://ki48.no/i-rss-en-katalog-over-folk-som-elsker-rss-20260801/",
+      "migrated": true,
+      "origin": "https://ki48.no/i-rss-en-katalog-over-folk-som-elsker-rss-20260801/"
     },
     {
-      "id": "6aaa700b193554a5",
+      "id": "92f6b4869c455c54",
       "source": "webmention",
       "kind": "repost",
       "status": "approved",
@@ -113,17 +125,19 @@
       "submitted": "2026-08-01T17:51:26.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": "https://geoffoliver.me/2026/08/01/i-rss-a-directory-of-people-who-love-rss"
+      "url": "https://geoffoliver.me/2026/08/01/i-rss-a-directory-of-people-who-love-rss",
+      "migrated": true,
+      "origin": "https://geoffoliver.me/2026/08/01/i-rss-a-directory-of-people-who-love-rss"
     },
     {
-      "id": "c47c882c95a6591c",
+      "id": "38473d7e6ba64e1a",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "Two Factor Slotherization",
         "url": "https://mastodon.social/@geoffoliver",
-        "avatar": null
+        "avatar": "https://files.mastodon.social/accounts/avatars/107/188/601/538/523/944/original/9cd228d9ab8f2015.jpg"
       },
       "content": {
         "markdown": "",
@@ -132,10 +146,13 @@
       "submitted": "2026-08-01T17:51:30.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://mastodon.social/users/geoffoliver/statuses/117021520092141250/activity",
+      "actor": "https://mastodon.social/users/geoffoliver"
     },
     {
-      "id": "f21fa9715a53a89c",
+      "id": "80a846ddd94a7ca7",
       "source": "webmention",
       "kind": "mention",
       "status": "approved",
@@ -151,10 +168,12 @@
       "submitted": "2026-08-01T18:13:04.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": "https://aneeshsathe.com/i-rss-andrew-shells-weblog/"
+      "url": "https://aneeshsathe.com/i-rss-andrew-shells-weblog/",
+      "migrated": true,
+      "origin": "https://aneeshsathe.com/i-rss-andrew-shells-weblog/"
     },
     {
-      "id": "cf093c5d68dc65d6",
+      "id": "4a13f0bf806c8499",
       "source": "webmention",
       "kind": "reply",
       "status": "approved",
@@ -170,10 +189,12 @@
       "submitted": "2026-08-01T21:15:15.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": "https://noxalis-lab.io/i-rss-le-nouveau-repertoire-dedie-aux-passionnes-de-flux-rss/"
+      "url": "https://noxalis-lab.io/i-rss-le-nouveau-repertoire-dedie-aux-passionnes-de-flux-rss/",
+      "migrated": true,
+      "origin": "https://noxalis-lab.io/i-rss-le-nouveau-repertoire-dedie-aux-passionnes-de-flux-rss/"
     },
     {
-      "id": "0e310c24d5f40610",
+      "id": "5f5dfd9760fa8783",
       "source": "webmention",
       "kind": "mention",
       "status": "approved",
@@ -189,10 +210,12 @@
       "submitted": "2026-08-02T17:49:02.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": "https://refarmer.blog/2026/08/02/rss-love/"
+      "url": "https://refarmer.blog/2026/08/02/rss-love/",
+      "migrated": true,
+      "origin": "https://refarmer.blog/2026/08/02/rss-love/"
     },
     {
-      "id": "890b08eabb2eb40e",
+      "id": "f1f0bf8f78012a7c",
       "source": "webmention",
       "kind": "mention",
       "status": "approved",
@@ -208,7 +231,9 @@
       "submitted": "2026-08-04T14:08:21.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": "https://irreal.org/blog/?p=13989"
+      "url": "https://irreal.org/blog/?p=13989",
+      "migrated": true,
+      "origin": "https://irreal.org/blog/?p=13989"
     }
   ]
 }

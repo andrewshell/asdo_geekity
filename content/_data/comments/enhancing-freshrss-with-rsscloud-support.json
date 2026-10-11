@@ -2,14 +2,14 @@
   "post": "/2026/08/enhancing-freshrss-with-rsscloud-support/",
   "comments": [
     {
-      "id": "5c1b2803d44bb9ec",
+      "id": "4b7d3f68d83fd986",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "#rss",
         "url": "https://tags.pub/profile/rss",
-        "avatar": null
+        "avatar": "https://tags.pub/user/rss/icon"
       },
       "content": {
         "markdown": "",
@@ -18,17 +18,20 @@
       "submitted": "2026-08-03T19:26:16.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://tags.pub/user/rss/announce/fCItJ0tOxyN0OIvjuDeb6",
+      "actor": "https://tags.pub/user/rss"
     },
     {
-      "id": "aae4577312a3dba9",
+      "id": "1d59b2269cde2453",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "#freshrss",
         "url": "https://tags.pub/profile/freshrss",
-        "avatar": null
+        "avatar": "https://tags.pub/user/freshrss/icon"
       },
       "content": {
         "markdown": "",
@@ -37,17 +40,20 @@
       "submitted": "2026-08-03T19:26:16.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://tags.pub/user/freshrss/announce/0_wT-YHOIIzoJXoZspHwY",
+      "actor": "https://tags.pub/user/freshrss"
     },
     {
-      "id": "d77d45ee1c5c3ae8",
+      "id": "92e8fed29fe82eef",
       "source": "activitypub",
       "kind": "like",
       "status": "approved",
       "author": {
         "name": "Andrew Shell",
         "url": "https://indieweb.social/@andrewshell",
-        "avatar": null
+        "avatar": "https://cdn.masto.host/indiewebsocial/accounts/avatars/109/795/026/221/763/182/original/d639e13f753e4656.png"
       },
       "content": {
         "markdown": "",
@@ -56,17 +62,20 @@
       "submitted": "2026-08-03T19:27:27.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://indieweb.social/users/andrewshell#likes/2993064",
+      "actor": "https://indieweb.social/users/andrewshell"
     },
     {
-      "id": "1049ff68c3cba551",
+      "id": "ad0c9aebd7853730",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "Andrew Shell",
         "url": "https://indieweb.social/@andrewshell",
-        "avatar": null
+        "avatar": "https://cdn.masto.host/indiewebsocial/accounts/avatars/109/795/026/221/763/182/original/d639e13f753e4656.png"
       },
       "content": {
         "markdown": "",
@@ -75,17 +84,20 @@
       "submitted": "2026-08-03T19:27:28.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://indieweb.social/users/andrewshell/statuses/117033222065004047/activity",
+      "actor": "https://indieweb.social/users/andrewshell"
     },
     {
-      "id": "0e9a9cac70ebcf24",
+      "id": "1d7ead2d7172592f",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "CodeByJeff",
         "url": "https://hachyderm.io/@codebyjeff",
-        "avatar": null
+        "avatar": "https://media.hachyderm.io/accounts/avatars/109/243/702/425/501/534/original/c2606a1583a00d2e.jpg"
       },
       "content": {
         "markdown": "",
@@ -94,7 +106,10 @@
       "submitted": "2026-08-03T20:19:05.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://hachyderm.io/users/codebyjeff/statuses/117033425036822821/activity",
+      "actor": "https://hachyderm.io/users/codebyjeff"
     }
   ]
 }

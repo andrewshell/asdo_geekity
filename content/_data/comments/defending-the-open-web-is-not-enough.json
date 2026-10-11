@@ -2,14 +2,14 @@
   "post": "/2026/04/defending-the-open-web-is-not-enough/",
   "comments": [
     {
-      "id": "1260d306c1463b7c",
+      "id": "a089d3ba17297ad7",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "Andrew Shell",
         "url": "https://indieweb.social/@andrewshell",
-        "avatar": null
+        "avatar": "https://cdn.masto.host/indiewebsocial/accounts/avatars/109/795/026/221/763/182/original/d639e13f753e4656.png"
       },
       "content": {
         "markdown": "",
@@ -18,17 +18,20 @@
       "submitted": "2026-04-08T13:34:20.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://indieweb.social/users/andrewshell/statuses/116369343141563904/activity",
+      "actor": "https://indieweb.social/users/andrewshell"
     },
     {
-      "id": "eee82c09798c0018",
+      "id": "7b3a83f1d0301604",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "CodeByJeff",
         "url": "https://hachyderm.io/@codebyjeff",
-        "avatar": null
+        "avatar": "https://media.hachyderm.io/accounts/avatars/109/243/702/425/501/534/original/c2606a1583a00d2e.jpg"
       },
       "content": {
         "markdown": "",
@@ -37,17 +40,20 @@
       "submitted": "2026-04-08T20:52:32.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://hachyderm.io/users/codebyjeff/statuses/116371066219362852/activity",
+      "actor": "https://hachyderm.io/users/codebyjeff"
     },
     {
-      "id": "d56a2f2deac2dac8",
+      "id": "6909642574d2c29a",
       "source": "activitypub",
       "kind": "like",
       "status": "approved",
       "author": {
         "name": "James",
         "url": "https://mastodon.social/@nonzerosumjames",
-        "avatar": null
+        "avatar": "https://files.mastodon.social/accounts/avatars/110/635/833/467/728/192/original/6542e1173d7de345.png"
       },
       "content": {
         "markdown": "",
@@ -56,7 +62,10 @@
       "submitted": "2026-04-09T03:30:58.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://mastodon.social/users/nonzerosumjames#likes/286751565",
+      "actor": "https://mastodon.social/users/nonzerosumjames"
     }
   ]
 }

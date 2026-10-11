@@ -2,14 +2,14 @@
   "post": "/2026/08/meet-me-at-wordcamp/",
   "comments": [
     {
-      "id": "a9ce670502a7c71b",
+      "id": "29d91f7353fb154d",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "#wordpress",
         "url": "https://tags.pub/profile/wordpress",
-        "avatar": null
+        "avatar": "https://tags.pub/user/wordpress/icon"
       },
       "content": {
         "markdown": "",
@@ -18,17 +18,20 @@
       "submitted": "2026-08-17T15:53:52.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://tags.pub/user/wordpress/announce/PKfRZQSmAh3vM9cbqZCca",
+      "actor": "https://tags.pub/user/wordpress"
     },
     {
-      "id": "efcc55c27605b863",
+      "id": "36b40954b26c3f2b",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "#wordcamp",
         "url": "https://tags.pub/profile/wordcamp",
-        "avatar": null
+        "avatar": "https://tags.pub/user/wordcamp/icon"
       },
       "content": {
         "markdown": "",
@@ -37,17 +40,20 @@
       "submitted": "2026-08-17T15:53:52.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://tags.pub/user/wordcamp/announce/fF2y5FeihFc09PPg5Nprp",
+      "actor": "https://tags.pub/user/wordcamp"
     },
     {
-      "id": "e139bb97ff2bf239",
+      "id": "df4686932a3a86c5",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "Andrew Shell",
         "url": "https://indieweb.social/@andrewshell",
-        "avatar": null
+        "avatar": "https://cdn.masto.host/indiewebsocial/accounts/avatars/109/795/026/221/763/182/original/d639e13f753e4656.png"
       },
       "content": {
         "markdown": "",
@@ -56,17 +62,20 @@
       "submitted": "2026-08-17T15:54:08.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://indieweb.social/users/andrewshell/statuses/117111655559100196/activity",
+      "actor": "https://indieweb.social/users/andrewshell"
     },
     {
-      "id": "5532f67a03af4ee4",
+      "id": "ad70f37f833fc9a7",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "#wpus",
         "url": "https://tags.pub/profile/wpus",
-        "avatar": null
+        "avatar": "https://tags.pub/user/wpus/icon"
       },
       "content": {
         "markdown": "",
@@ -75,7 +84,10 @@
       "submitted": "2026-08-17T16:45:15.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://tags.pub/user/wpus/announce/ATUHq_QOTTqufbIEy8iSn",
+      "actor": "https://tags.pub/user/wpus"
     }
   ]
 }

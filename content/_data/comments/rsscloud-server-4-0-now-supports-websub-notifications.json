@@ -2,14 +2,14 @@
   "post": "/2026/07/rsscloud-server-4-0-now-supports-websub-notifications/",
   "comments": [
     {
-      "id": "6b82f0000bd94766",
+      "id": "0e868280d63f3e32",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "Andrew Shell",
         "url": "https://indieweb.social/@andrewshell",
-        "avatar": null
+        "avatar": "https://cdn.masto.host/indiewebsocial/accounts/avatars/109/795/026/221/763/182/original/d639e13f753e4656.png"
       },
       "content": {
         "markdown": "",
@@ -18,17 +18,20 @@
       "submitted": "2026-07-07T11:07:16.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://indieweb.social/users/andrewshell/statuses/116878372820741608/activity",
+      "actor": "https://indieweb.social/users/andrewshell"
     },
     {
-      "id": "99f7a9f880a6f13f",
+      "id": "2dd8fcc8859d6a0d",
       "source": "activitypub",
       "kind": "like",
       "status": "approved",
       "author": {
         "name": "Dave",
         "url": "https://podcastindex.social/@dave",
-        "avatar": null
+        "avatar": "https://cdn.masto.host/podcastindexsocial/accounts/avatars/000/000/269/original/4870b11c3ae92a44.jpg"
       },
       "content": {
         "markdown": "",
@@ -37,17 +40,20 @@
       "submitted": "2026-07-07T12:20:34.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://podcastindex.social/users/dave#likes/274716",
+      "actor": "https://podcastindex.social/users/dave"
     },
     {
-      "id": "09bc8f4674bb9478",
+      "id": "a0a68b47d2b697b6",
       "source": "activitypub",
       "kind": "like",
       "status": "approved",
       "author": {
         "name": "David Marzal",
         "url": "https://masto.es/@DavidMarzalC",
-        "avatar": null
+        "avatar": "https://masto.es/system/accounts/avatars/113/464/626/186/125/006/original/ed14a72575571aa2.jpg"
       },
       "content": {
         "markdown": "",
@@ -56,10 +62,13 @@
       "submitted": "2026-07-07T15:38:22.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://masto.es/users/DavidMarzalC#likes/4501763",
+      "actor": "https://masto.es/users/DavidMarzalC"
     },
     {
-      "id": "ac14ef0218d95676",
+      "id": "6f0f06e167365965",
       "source": "webmention",
       "kind": "like",
       "status": "approved",
@@ -75,10 +84,12 @@
       "submitted": "2026-07-09T01:40:00.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "at://did:plc:agfmq3ftvzc6ohutuue6xadl/app.bsky.feed.like/3mq6itx2cts2u"
     },
     {
-      "id": "2810ff9da0b0e521",
+      "id": "fa1aa5b944d3865e",
       "source": "webmention",
       "kind": "like",
       "status": "approved",
@@ -94,17 +105,19 @@
       "submitted": "2026-07-09T17:40:00.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "at://did:plc:y3axep2npeykd5fk5dzuzi4z/app.bsky.feed.like/3mqa6ikxx6a2w"
     },
     {
-      "id": "13df17d50086c1b3",
+      "id": "ef6c12dbf879cdcf",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "#indienews",
         "url": "https://tags.pub/profile/indienews",
-        "avatar": null
+        "avatar": "https://tags.pub/user/indienews/icon"
       },
       "content": {
         "markdown": "",
@@ -113,17 +126,20 @@
       "submitted": "2026-07-12T14:11:32.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://tags.pub/user/indienews/announce/tn6Ms295kAJ9CECLb4Kee",
+      "actor": "https://tags.pub/user/indienews"
     },
     {
-      "id": "76efe2901717a089",
+      "id": "39b0898a0fd48142",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "#rss",
         "url": "https://tags.pub/profile/rss",
-        "avatar": null
+        "avatar": "https://tags.pub/user/rss/icon"
       },
       "content": {
         "markdown": "",
@@ -132,10 +148,13 @@
       "submitted": "2026-07-12T14:47:52.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://tags.pub/user/rss/announce/FOQADY2yZdMPPOtAkYHdi",
+      "actor": "https://tags.pub/user/rss"
     },
     {
-      "id": "4e0f1bb4737c84c3",
+      "id": "5ed8458aed87508f",
       "source": "webmention",
       "kind": "repost",
       "status": "approved",
@@ -151,10 +170,12 @@
       "submitted": "2026-07-14T05:12:57.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "at://did:plc:l4hl2ujfixsaoknbjv3dlj5p/app.bsky.feed.repost/3mqlh3cpbu72s"
     },
     {
-      "id": "5bc9c2a037c46603",
+      "id": "5d1887f39dfcaeb9",
       "source": "webmention",
       "kind": "like",
       "status": "approved",
@@ -170,7 +191,9 @@
       "submitted": "2026-07-14T05:12:58.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "at://did:plc:l4hl2ujfixsaoknbjv3dlj5p/app.bsky.feed.like/3mqlh3e7om62y"
     }
   ]
 }

@@ -2,14 +2,14 @@
   "post": "/2026/07/announcing-the-rsscloud-server-4-0-release/",
   "comments": [
     {
-      "id": "b520162bbcc4387c",
+      "id": "fd0ea7fc6e9e314f",
       "source": "activitypub",
       "kind": "like",
       "status": "approved",
       "author": {
         "name": "Andrew Shell",
         "url": "https://indieweb.social/@andrewshell",
-        "avatar": null
+        "avatar": "https://cdn.masto.host/indiewebsocial/accounts/avatars/109/795/026/221/763/182/original/d639e13f753e4656.png"
       },
       "content": {
         "markdown": "",
@@ -18,17 +18,20 @@
       "submitted": "2026-07-05T14:31:51.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://indieweb.social/users/andrewshell#likes/2951794",
+      "actor": "https://indieweb.social/users/andrewshell"
     },
     {
-      "id": "e3c56e50723c1084",
+      "id": "a9783a2de72ca156",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "Andrew Shell",
         "url": "https://indieweb.social/@andrewshell",
-        "avatar": null
+        "avatar": "https://cdn.masto.host/indiewebsocial/accounts/avatars/109/795/026/221/763/182/original/d639e13f753e4656.png"
       },
       "content": {
         "markdown": "",
@@ -37,10 +40,13 @@
       "submitted": "2026-07-05T14:31:52.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://indieweb.social/users/andrewshell/statuses/116867852711171179/activity",
+      "actor": "https://indieweb.social/users/andrewshell"
     },
     {
-      "id": "ebd26b588d0aaec2",
+      "id": "a3da4e932a9bbe33",
       "source": "webmention",
       "kind": "mention",
       "status": "approved",
@@ -56,7 +62,9 @@
       "submitted": "2026-07-06T15:56:00.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": "https://daveverse.org/2026/07/06/the-web-is-about-interop/"
+      "url": "https://daveverse.org/2026/07/06/the-web-is-about-interop/",
+      "migrated": true,
+      "origin": "https://daveverse.org/2026/07/06/the-web-is-about-interop/"
     }
   ]
 }

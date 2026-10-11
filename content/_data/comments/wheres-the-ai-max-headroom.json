@@ -2,14 +2,14 @@
   "post": "/2026/04/wheres-the-ai-max-headroom/",
   "comments": [
     {
-      "id": "713892ed5a51ab7c",
+      "id": "8dd8e6f00854713d",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "Andrew Shell",
         "url": "https://indieweb.social/@andrewshell",
-        "avatar": null
+        "avatar": "https://cdn.masto.host/indiewebsocial/accounts/avatars/109/795/026/221/763/182/original/d639e13f753e4656.png"
       },
       "content": {
         "markdown": "",
@@ -18,17 +18,20 @@
       "submitted": "2026-04-27T14:12:31.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://indieweb.social/users/andrewshell/statuses/116477077182268704/activity",
+      "actor": "https://indieweb.social/users/andrewshell"
     },
     {
-      "id": "fa445b808e63d85c",
+      "id": "6d5b2ced4b7e4c0b",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
       "author": {
         "name": "wsm",
         "url": "https://mstdn.io/@weldon",
-        "avatar": null
+        "avatar": "https://media.mstdn.io/mstdn-media/accounts/avatars/000/000/800/original/1936bfaa2fca0d66.jpeg"
       },
       "content": {
         "markdown": "",
@@ -37,7 +40,10 @@
       "submitted": "2026-04-27T16:48:20.000Z",
       "addressHash": null,
       "inReplyTo": null,
-      "url": null
+      "url": null,
+      "migrated": true,
+      "origin": "https://mstdn.io/users/weldon/statuses/116477689907640985/activity",
+      "actor": "https://mstdn.io/users/weldon"
     }
   ]
 }
