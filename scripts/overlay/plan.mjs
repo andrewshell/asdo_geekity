@@ -41,6 +41,14 @@ import { uploadPath, uploadReferences } from './validate.mjs';
 const CONTACT_PAGE = 'pages/contact.md';
 const SEARCH_PAGE_ID = 183;
 const ESSAYS_PAGE_ID = 180;
+const HOME_PAGE_ID = 238;
+// The home page's HTML leaned on asdo-theme's CSS: a --spacing-4 variable and a
+// .circle class that Paper doesn't have. Spelled out inline, the photo keeps its
+// gap and its circle.
+const HOME_PAGE_STYLE_FIXES = [
+  ['gap: var(--spacing-4); margin-bottom: var(--spacing-4);', 'gap: 1.5rem; margin-bottom: 1.5rem;'],
+  ['<img class="circle u-photo" style="width: 500px;"', '<img class="circle u-photo" style="width: 500px; border-radius: 50%;"'],
+];
 const MEDIA_PATH = '_data/media.json';
 /**
  * Posts that become photo posts (Andrew, 2026-10-10): the photo moves to front
@@ -75,6 +83,10 @@ const TRANSFORMS = [
     if (item.wpId === SEARCH_PAGE_ID) item.doc.front.draft = true;
   },
   // asdo-theme drew /essays/ as every post grouped by month, which is core's archive page.
+  function homePageStyles(item) {
+    if (item.wpId !== HOME_PAGE_ID) return;
+    for (const [from, to] of HOME_PAGE_STYLE_FIXES) item.doc.body = item.doc.body.replace(from, to);
+  },
   function essaysArchive(item) {
     if (item.wpId === ESSAYS_PAGE_ID) item.doc.front.archive = true;
   },

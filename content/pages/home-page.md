@@ -8,9 +8,9 @@ migrated: true
 <span class="p-name" style="display: none;">Andrew Shell's Weblog</span>
 
 <div class="e-content">
-<div class="h-card" style="display: flex; align-items: center; gap: var(--spacing-4); margin-bottom: var(--spacing-4);">
+<div class="h-card" style="display: flex; align-items: center; gap: 1.5rem; margin-bottom: 1.5rem;">
 <div>
-<img class="circle u-photo" style="width: 500px;" src="/uploads/2026/03/andrew-004.jpg" alt="Photo of Andrew Shell">
+<img class="circle u-photo" style="width: 500px; border-radius: 50%;" src="/uploads/2026/03/andrew-004.jpg" alt="Photo of Andrew Shell">
 </div>
 <div>Hi!, I'm
 <a class="p-name u-url u-uid" href="/" rel="me"><span class="p-given-name">Andrew</span> <span class="p-family-name">Shell</span></a> a
