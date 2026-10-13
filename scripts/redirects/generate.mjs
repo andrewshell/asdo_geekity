@@ -14,6 +14,7 @@ import {
   loadBaseline,
   loadCaddy,
   loadD1,
+  loadLegacyAssets,
   loadNetlify,
   loadSite,
   loadWordpressRedirects,
@@ -23,7 +24,7 @@ const REPORT_FILE = join(LOCAL, 'reports/redirects.tsv');
 
 // Earlier wins for the same `from`. Fixed entries are decisions; prod is what
 // andrewshell.org answers today; Caddy and Netlify are old-host knowledge.
-const PRECEDENCE = ['fixed', 'prod', 'caddy', 'netlify'];
+const PRECEDENCE = ['fixed', 'prod', 'caddy', 'netlify', 'asset'];
 
 const GENERAL_FEEDS = ['', 'feed/', 'feed/atom/', 'feed/rdf/', 'feed/rss/', 'feed/rss2/'];
 const FIXED = [
@@ -31,6 +32,7 @@ const FIXED = [
   { from: '/news-sitemap.xml', to: '/sitemap.xml', why: 'Jetpack news sitemap' },
   { from: '/image-sitemap-1.xml', to: '/sitemap.xml', why: 'Jetpack image sitemap' },
   { from: '/feed/rdf/', to: '/feed/', why: 'WordPress RDF feed; Geekity has none' },
+  { from: '/uploads/2019/02/resume.pdf', to: '/uploads/2026/03/resume.pdf', why: "11ty's resume; the current one (Andrew)" },
   // Both old hosts sent /andrew/ to /about/; WordPress's answer was a slug guess.
   { from: '/andrew/', to: '/about/', why: "11ty's alias for the about page" },
   {
@@ -66,6 +68,7 @@ const baseline = loadBaseline();
 const caddy = loadCaddy();
 const netlify = loadNetlify();
 const d1 = loadD1();
+const legacyAssets = loadLegacyAssets();
 
 const allowedDrafts = new Map(PLANNED_DRAFTS);
 for (const path of d1) if (site.drafts.has(path)) allowedDrafts.set(path, 'D1 draft');
@@ -89,6 +92,7 @@ const candidates = [
       status === 200 ? { from, source: 'prod', raw: from, self: true } : { from, source: 'prod', raw: location },
     ),
   ...caddy.map(({ from, to }) => ({ from, source: 'caddy', raw: to })),
+  ...legacyAssets.assets.map(({ from, to }) => ({ from, source: 'asset', raw: to, note: '11ty asset, same bytes' })),
   ...netlify.map(({ from, to }) =>
     blogRule.has(to)
       ? { from, source: 'netlify', raw: blogRule.get(to), note: `via blog ${to}` }
@@ -233,3 +237,6 @@ console.log(`conflicts (prod wins): ${conflicts.length}`);
 for (const { from, source, old, prod, chosen: pick } of conflicts) {
   console.log(`  ${from}: ${source} -> ${old}, prod -> ${prod}, chose ${pick}`);
 }
+const orphans = legacyAssets.orphans.filter((path) => !entries.has(path));
+console.log(`11ty assets with no copy here (404 on prod today, left as 404): ${orphans.length}`);
+for (const path of orphans) console.log(`  ${path}`);

@@ -1,6 +1,7 @@
 // The inputs phase 4 reads, and a model of which paths Geekity answers itself.
 // Shared by generate.mjs and check.mjs so both agree on what "live" means.
-import { readdirSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 
 import { parseDocument } from '../overlay/document.mjs';
@@ -102,7 +103,7 @@ const CORE_PATHS = [
   '/sitemap.xml', '/robots.txt', '/search/', '/search', '/manifest.webmanifest',
   '/favicon.ico', '/opensearch.xml', '/llms.txt', '/healthz', '/nodeinfo/2.1', '/inbox/',
 ];
-const CORE_PREFIXES = ['/theme/', '/uploads/', '/comment/', '/replies/', '/_geekity/', '/admin', '/.well-known/'];
+const CORE_PREFIXES = ['/theme/', '/comment/', '/replies/', '/_geekity/', '/admin', '/.well-known/'];
 const CORE_PATTERNS = [/^\/sitemap-\d+\.xml$/];
 // Served by the plugin-wordpress route while the plugin is enabled.
 const PLUGIN_PREFIXES = ['/wp-content/uploads/'];
@@ -146,6 +147,7 @@ export function loadSite() {
 
   const liveReason = (path) =>
     live.get(path) ??
+    (path.startsWith('/uploads/') ? (existsSync(join(CONTENT, decodeURIComponent(path))) ? 'upload' : undefined) : undefined) ??
     (CORE_PREFIXES.some((prefix) => path.startsWith(prefix)) ||
     CORE_PATTERNS.some((pattern) => pattern.test(path))
       ? 'core route'
@@ -154,4 +156,45 @@ export function loadSite() {
         : undefined);
 
   return { liveReason, drafts, moved };
+}
+
+/** Every file under `dir`, as paths relative to it. */
+function filesUnder(dir) {
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir, { recursive: true })
+    .map(String)
+    .filter((file) => !file.split('/').pop().startsWith('.') && statSync(join(dir, file)).isFile());
+}
+
+const sha256 = (file) => createHash('sha256').update(readFileSync(file)).digest('hex');
+
+/**
+ * The 11ty site's own images and uploads, at the URLs 11ty served them, with
+ * the upload holding the same bytes now. `orphans` are the ones with no copy
+ * here: nothing links to them, and they 404 on prod today.
+ */
+export function loadLegacyAssets() {
+  const uploads = join(CONTENT, 'uploads');
+  const byHash = new Map();
+  for (const file of filesUnder(uploads).sort()) {
+    const hash = sha256(join(uploads, file));
+    if (!byHash.has(hash)) byHash.set(hash, `/uploads/${file}`);
+  }
+  const served = [
+    ['/essays/img/', join(ELEVENTY, 'content/essays/img')],
+    ['/notes/img/', join(ELEVENTY, 'content/notes/img')],
+    ['/uploads/', join(ELEVENTY, 'public/uploads')],
+  ];
+  const assets = [];
+  const orphans = [];
+  for (const [prefix, dir] of served) {
+    for (const file of filesUnder(dir)) {
+      const from = `${prefix}${file}`;
+      if (prefix === '/uploads/' && existsSync(join(uploads, file))) continue;
+      const to = byHash.get(sha256(join(dir, file)));
+      if (to === undefined) orphans.push(from);
+      else assets.push({ from, to });
+    }
+  }
+  return { assets, orphans: orphans.sort() };
 }

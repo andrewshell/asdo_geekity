@@ -56,6 +56,12 @@ const CATEGORIES = [
     match: ({ path, local }) => path === '/andrew/' && local.status === 301 && local.final === '/about/' && local.hop === 200,
   },
   {
+    id: 'upload-fallthrough',
+    gap: true,
+    why: 'GEEKITY GAP: a missing /uploads/ file gets the 404 page before declared redirects are consulted, so legacy entries from old upload URLs never answer (TASK-377)',
+    match: ({ path, local }) => path.startsWith('/uploads/') && legacy.has(path) && local.status === 404,
+  },
+  {
     id: 'term-case',
     why: 'WordPress served a category at its lowercase slug; Geekity answers it with one 301 to the term\'s own spelling (/category/rsscloud/ -> /category/rssCloud/), which feed readers follow (TASK-339)',
     match: ({ path, local }) =>
