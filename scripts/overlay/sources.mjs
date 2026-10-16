@@ -56,7 +56,7 @@ function loadWxr(path) {
   return items;
 }
 
-function xmlText(raw) {
+export function xmlText(raw) {
   const cdata = raw.match(/^<!\[CDATA\[([\s\S]*)\]\]>$/);
   if (cdata !== null) return cdata[1].replaceAll(']]]]><![CDATA[>', ']]>');
   return raw.replace(/&(#x[0-9a-f]+|#\d+|amp|lt|gt|quot|apos);/gi, (_, entity) => {
