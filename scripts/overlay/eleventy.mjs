@@ -103,7 +103,8 @@ export function legacyLink(sources, url, body) {
 
 /**
  * An 11ty body with its video shortcodes as bare URLs, each in its own
- * paragraph, the way Geekity embeds them.
+ * paragraph, the way Geekity embeds them, and WordPress `[gallery]` lines
+ * dropped: 11ty printed them as text and their images are gone.
  * @param {EleventyDoc} doc
  * @param {(text: string) => void} fail
  */
@@ -119,6 +120,7 @@ export function eleventyShortcodes(doc, fail) {
         fail(`${doc.kind}/${doc.file}: unsupported shortcode ${all.trim()}`);
         return all;
       })
+      .replace(/^\[gallery [^\]]*\]$/gm, '')
       .replace(/\n{3,}/g, '\n\n'),
   );
 }
@@ -154,6 +156,8 @@ export function followLegacyLink(sources, url, body, context) {
   return link.url;
 }
 
+const OWN_SUBSTACK = 'https://andrewshell.substack.com/';
+
 /**
  * The 11ty front matter keys Geekity reads, mapped to its names; the rest are
  * reported so nothing is dropped silently.
@@ -164,9 +168,13 @@ export function followLegacyLink(sources, url, body, context) {
 export function carryOver(doc, context) {
   const front = doc.front;
   const carried = {};
-  if (typeof front.canonical_href === 'string') carried.canonical_href = front.canonical_href;
-  // Core doesn't read canonical_name yet (TASK-316) but keeps it, so it is in place when that lands.
-  if (typeof front.canonical_name === 'string') carried.canonical_name = front.canonical_name;
+  // Copies on Andrew's own Substack are being unpublished, so this site is
+  // their canonical home (2026-10-18). Guest posts elsewhere keep theirs.
+  if (typeof front.canonical_href === 'string' && !front.canonical_href.startsWith(OWN_SUBSTACK)) {
+    carried.canonical_href = front.canonical_href;
+    // Core doesn't read canonical_name yet (TASK-316) but keeps it, so it is in place when that lands.
+    if (typeof front.canonical_name === 'string') carried.canonical_name = front.canonical_name;
+  }
   if (front.enclosure !== undefined) {
     const { url, size, type } = /** @type {Record<string, string>} */ (front.enclosure);
     const upload = context.upload(url);
