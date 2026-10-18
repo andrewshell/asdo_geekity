@@ -7,7 +7,6 @@ activitypub:
   id: https://andrewshell.org/?p=136
 guid: https://blog.andrewshell.org/essays/emotionally-drained/
 migrated: true
-canonical_href: https://andrewshell.substack.com/p/i-didnt-realize-growth-could-leave
 enclosure:
   url: /uploads/2025/04/emotionally-drained.mp3
   type: audio/mp3

@@ -7,7 +7,6 @@ activitypub:
   id: https://andrewshell.org/?p=131
 guid: https://blog.andrewshell.org/essays/fixed-mindset/
 migrated: true
-canonical_href: https://andrewshell.substack.com/p/why-i-avoid-tracking-and-why-i-need
 enclosure:
   url: /uploads/2025/04/fixed-mindset.mp3
   type: audio/mp3

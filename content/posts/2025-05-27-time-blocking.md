@@ -7,7 +7,6 @@ activitypub:
   id: https://andrewshell.org/?p=140
 guid: https://blog.andrewshell.org/essays/time-blocking/
 migrated: true
-canonical_href: https://andrewshell.substack.com/p/when-everything-important-becomes
 enclosure:
   url: /uploads/2025/05/time-blocks.mp3
   type: audio/mp3

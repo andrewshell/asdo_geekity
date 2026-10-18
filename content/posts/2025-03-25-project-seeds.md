@@ -7,7 +7,6 @@ activitypub:
   id: https://andrewshell.org/?p=130
 guid: https://blog.andrewshell.org/essays/project-seeds/
 migrated: true
-canonical_href: https://andrewshell.substack.com/p/how-i-channeled-unfocused-curiosity
 enclosure:
   url: /uploads/2025/03/project-seeds.mp3
   type: audio/mp3

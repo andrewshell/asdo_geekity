@@ -7,7 +7,6 @@ activitypub:
   id: https://andrewshell.org/?p=127
 guid: https://blog.andrewshell.org/essays/shell-framework/
 migrated: true
-canonical_href: https://andrewshell.substack.com/p/how-im-deciding-which-projects-are
 enclosure:
   url: /uploads/2025/03/shell-framework.mp3
   type: audio/mp3

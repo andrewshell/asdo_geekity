@@ -8,7 +8,6 @@ activitypub:
   id: https://andrewshell.org/?p=134
 guid: https://blog.andrewshell.org/essays/learning-questions/
 migrated: true
-canonical_href: https://andrewshell.substack.com/p/why-i-treat-my-questions-like-a-learning
 enclosure:
   url: /uploads/2025/04/learning-questions.mp3
   type: audio/mp3

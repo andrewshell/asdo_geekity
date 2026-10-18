@@ -7,7 +7,6 @@ activitypub:
   id: https://andrewshell.org/?p=141
 guid: https://blog.andrewshell.org/essays/letting-go/
 migrated: true
-canonical_href: https://andrewshell.substack.com/p/when-growing-means-letting-go
 enclosure:
   url: /uploads/2025/06/letting-go.mp3
   type: audio/mp3

@@ -7,7 +7,6 @@ activitypub:
   id: https://andrewshell.org/?p=128
 guid: https://blog.andrewshell.org/essays/doing-nothing/
 migrated: true
-canonical_href: https://andrewshell.substack.com/p/the-discipline-of-doing-nothing-helped
 enclosure:
   url: /uploads/2025/03/doing-nothing.mp3
   type: audio/mp3

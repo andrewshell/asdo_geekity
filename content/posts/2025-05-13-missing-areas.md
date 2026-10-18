@@ -7,7 +7,6 @@ activitypub:
   id: https://andrewshell.org/?p=138
 guid: https://blog.andrewshell.org/essays/missing-areas/
 migrated: true
-canonical_href: https://andrewshell.substack.com/p/how-i-discovered-the-most-important
 enclosure:
   url: /uploads/2025/05/missing-areas.mp3
   type: audio/mp3

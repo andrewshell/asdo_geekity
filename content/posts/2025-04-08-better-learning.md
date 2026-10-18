@@ -8,7 +8,6 @@ activitypub:
   id: https://andrewshell.org/?p=132
 guid: https://blog.andrewshell.org/essays/better-learning/
 migrated: true
-canonical_href: https://andrewshell.substack.com/p/how-im-trying-to-learn-before-its
 enclosure:
   url: /uploads/2025/04/better-learning.mp3
   type: audio/mp3
