@@ -36,7 +36,7 @@ const HOSTS = /^https?:\/\/(?:blog\.)?andrewshell\.org(?=\/|$)/;
  *   entries?: string[], paginated?: boolean }} Side
  *   `status` 0 is a network error; `hop` is where the base's one 301 led.
  * @typedef {{ field: 'status' | 'title' | 'published' | 'canonical' | 'inReplyTo' | 'prose' | 'code' | 'entries',
- *   detail: string }} Diff
+ *   detail: string, changed?: string[] }} Diff
  * @typedef {'entry' | 'front' | 'archive' | 'listing' | 'search'} Kind
  * @typedef {{ path: string, raw: string, kind: Kind, prod: Side, base: Side, diffs: Diff[],
  *   doc?: Doc, wxr?: WxrItem }} CrawlRecord
@@ -279,6 +279,7 @@ function compare(record) {
     if (missing.length + extra.length > 0 || order) {
       diffs.push({
         field: 'entries',
+        changed: [...missing, ...extra],
         detail: `prod ${prod.entries.length}${prod.paginated ? ' (page 1)' : ''}, base ${base.entries.length}` +
           (missing.length ? `; only prod: ${missing.join(' ')}` : '') +
           (extra.length ? `; only base: ${extra.join(' ')}` : '') +
@@ -343,6 +344,14 @@ const CATEGORIES = [
     id: 'edited-after-export',
     why: 'Andrew edited the post on WordPress after the 2026-10-08 export (prod\'s dt-updated is later than the WXR\'s post_modified); the local body is the export\'s, and phase 8\'s fresh export brings the edit',
     match: (record, { field }) => ['prose', 'code', 'title'].includes(field) && editedAfterExport(record),
+  },
+  {
+    id: 'listing-edited-after-export',
+    why: 'a listing differs only by posts Andrew edited on WordPress after the 2026-10-08 export (813 moved from WPUS to WCUS on 2026-10-09); phase 8\'s fresh export brings the change',
+    match: (_record, { field, changed }) =>
+      field === 'entries' &&
+      changed.length > 0 &&
+      changed.every((path) => records.some((r) => r.path === path && editedAfterExport(r))),
   },
   {
     id: 'contact-form',
