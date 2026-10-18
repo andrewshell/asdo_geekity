@@ -391,6 +391,21 @@ const CATEGORIES = [
     match: ({ kind }) => kind === 'search',
   },
   {
+    id: 'wordpress-local-date-skew',
+    why: "WordPress stored the same value as post_date and post_date_gmt for these 11ty-era posts and printed it on the page as Chicago wall-clock; the base prints the UTC instant that prod's feeds, ActivityPub and the 11ty original carry (Andrew, 2026-10-18)",
+    match: (record, { field }) => field === 'published' && dateSkew(record),
+  },
+  {
+    id: 'title-repeats-opening',
+    why: "Geekity's post type discovery shows no title when the title only repeats the body's opening words, so the post is a note (/2012/03/rt-proxy/; Andrew accepted it as a note, 2026-10-18)",
+    match: ({ wxr: item, prod, base }, { field }) =>
+      field === 'title' &&
+      item?.format !== 'Status' &&
+      base.title === null &&
+      typeof prod.title === 'string' &&
+      base.body.prose.toLowerCase().startsWith(prod.title.toLowerCase()),
+  },
+  {
     id: 'general-dropped',
     why: 'D5: General is dropped and /category/general/ redirects to /',
     match: ({ path }) => path === '/category/general/',

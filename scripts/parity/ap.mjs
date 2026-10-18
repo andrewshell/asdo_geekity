@@ -37,6 +37,13 @@ const posts = readdirSync(POSTS)
   }));
 const federated = posts.filter((p) => p.federated);
 const unfederated = posts.filter((p) => !p.federated);
+// Posts Andrew set to "local" visibility in the WordPress ActivityPub plugin:
+// WordPress answers their ?p= as HTML, not as an object.
+const localVisibility = new Set(
+  [...readFileSync(join(LOCAL, 'andrewshell039sweblog.WordPress.2026-10-08.xml'), 'utf8').matchAll(/<item>([\s\S]*?)<\/item>/g)]
+    .filter(([, item]) => /<wp:meta_key><!\[CDATA\[activitypub_content_visibility\]\]><\/wp:meta_key>\s*<wp:meta_value><!\[CDATA\[local\]\]><\/wp:meta_value>/.test(item))
+    .map(([, item]) => item.match(/<wp:post_id>(\d+)<\/wp:post_id>/)[1]),
+);
 const sample = Array.from({ length: UNFEDERATED_SAMPLE }, (_, i) =>
   unfederated[Math.floor((i * unfederated.length) / UNFEDERATED_SAMPLE)],
 );
@@ -144,6 +151,21 @@ const CATEGORIES = [
     why: "the actor's avatar is the home page photo Andrew set on the andrew profile (2026-10-11) where WordPress served his Gravatar",
     match: ({ unit, field, base, prod }) =>
       unit === 'actor' && field === 'icon' && base.includes('/uploads/2026/03/andrew-004.jpg') && prod.includes('secure.gravatar.com/avatar/'),
+  },
+  {
+    id: 'wordpress-local-visibility',
+    why: "WordPress answered a post set to local visibility as HTML; Geekity serves its object on request but never sends it to followers (Andrew accepted, 2026-10-18)",
+    match: ({ unit, field, base, prod }) =>
+      field === 'content-type' && base === AP && prod === 'text/html' && localVisibility.has(unit.replace('unfederated ?p=', '')),
+  },
+  {
+    id: 'attachment-not-in-body',
+    why: "post 461: WordPress attached a third screenshot the post doesn't show; Geekity attaches the two it does (Andrew accepted, 2026-10-18)",
+    match: ({ unit, field, base, prod }) => {
+      if (unit !== 'post ?p=461' || field !== 'attachment') return false;
+      const theirs = attachments(JSON.parse(prod)).split(', ');
+      return attachments(JSON.parse(base)).split(', ').every((a) => theirs.includes(a));
+    },
   },
   {
     id: 'actor-endpoints-moved',
