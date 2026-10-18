@@ -38,7 +38,6 @@ import { uploadPath, uploadReferences } from './validate.mjs';
  * @typedef {{ writes: Write[], rows: string[][], diffs: BodyDiff[], failures: string[], unmatched: string[] }} Plan
  */
 
-const CONTACT_PAGE = 'pages/contact.md';
 const SEARCH_PAGE_ID = 183;
 const ESSAYS_PAGE_ID = 180;
 const HOME_PAGE_ID = 238;
@@ -75,9 +74,6 @@ const TRANSFORMS = [
   function dropGeneralCategory(item) {
     const categories = item.doc.front.categories;
     if (Array.isArray(categories)) item.doc.front.categories = categories.filter((name) => name !== 'General');
-  },
-  function contactForm(item) {
-    if (item.path === CONTACT_PAGE) item.doc.front.contact = true;
   },
   function retireSearchPage(item) {
     if (item.wpId === SEARCH_PAGE_ID) item.doc.front.draft = true;
