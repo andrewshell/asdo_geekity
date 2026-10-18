@@ -146,6 +146,11 @@ const CATEGORIES = [
       unit === 'actor' && field === 'icon' && base.includes('/uploads/2026/03/andrew-004.jpg') && prod.includes('secure.gravatar.com/avatar/'),
   },
   {
+    id: 'actor-endpoints-moved',
+    why: "Geekity's actor names its own inbox, outbox and followers URLs; WordPress's /wp-json/ ones, which followers cached, still answer on the base through plugin-wordpress (checked by request)",
+    match: ({ unit, field }) => !actorNotImported && unit === 'actor' && oldEndpointServed[field] === true,
+  },
+  {
     id: 'actor-not-imported-yet',
     why: "the base's actor is Geekity's default /author/andrew/ until `import wordpress-actor --actor-id https://andrewshell.org/?author=2` (cutover step 4); matches only while the base's actor id is that default",
     match: ({ unit, field }) =>
@@ -202,6 +207,29 @@ const [baseActor, prodActor] = await Promise.all([
   get(args.prod, PROD_ACTOR),
 ]);
 compareResponse('actor', baseActor, prodActor);
+
+// Followers' servers cached WordPress's endpoint URLs, so where the base's
+// actor names its own, the old ones must still answer on the base: the
+// collections by GET, the inbox by taking a POST (an unsigned one is refused,
+// but not as a missing route).
+const oldEndpointServed = {};
+for (const field of ['inbox', 'outbox', 'followers']) {
+  const old = pick(prodActor.json, field);
+  if (typeof old !== 'string' || old === pick(baseActor.json, field)) continue;
+  const path = key(old);
+  oldEndpointServed[field] = field === 'inbox'
+    ? await inLane(args.base, async () => {
+        const response = await fetch(new URL(path, args.base), {
+          method: 'POST',
+          headers: { 'Content-Type': AP, 'User-Agent': 'asdo-parity-check' },
+          body: '{}',
+        });
+        await response.arrayBuffer();
+        return response.status >= 400 && response.status < 500 && response.status !== 404;
+      })
+    : await get(args.base, path).then((r) => r.status === 200 && r.type === AP && r.json?.id === old);
+}
+
 for (const [field, normalise] of Object.entries(ACTOR_FIELDS)) compare('actor', field, pick(baseActor.json, field), pick(prodActor.json, field), normalise);
 
 const aliases = (v) => asList(v).sort();
