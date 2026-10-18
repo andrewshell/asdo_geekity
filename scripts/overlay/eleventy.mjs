@@ -27,6 +27,8 @@ export const D1_DRAFT_COUNT = 58;
 const LINK_OVERRIDES = new Map([
   ['/essays/unified-theory-of-goal-setting/', '/notes/unified-theory-of-goal-setting/'],
   ['/essays/lazyarray-officially-part-of-auradi/', '/2016/10/lazyarray-officially-part-of-aura-di/'],
+  // A typo in the 11ty source that WordPress's slug guessing rescued.
+  ['/2020-10/18/re-thinking-blogs/', '/2020/10/re-thinking-blogs/'],
 ]);
 
 /**
