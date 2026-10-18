@@ -12,7 +12,7 @@ My website is now running on a new engine. It's a custom engine heavily inspired
 
 The interesting thing about it isn't really the engine that builds the website. What's really cool is that all of the content I'm writing is done in an outliner.
 
-Back in October when I was [Re-Thinking Blogs](/2020-10/18/re-thinking-blogs/) it started me down a path where I started using outliners on a daily basis.
+Back in October when I was [Re-Thinking Blogs](/2020/10/re-thinking-blogs/) it started me down a path where I started using outliners on a daily basis.
 
 I had certainly tried working with outlines before, but something clicked this time and I found that on a status outline that I was using to communicate with Dave I was writing more than I ever did on my blog.
 
