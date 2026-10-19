@@ -40,7 +40,7 @@ const unfederated = posts.filter((p) => !p.federated);
 // Posts Andrew set to "local" visibility in the WordPress ActivityPub plugin:
 // WordPress answers their ?p= as HTML, not as an object.
 const localVisibility = new Set(
-  [...readFileSync(join(LOCAL, 'andrewshell039sweblog.WordPress.2026-10-08.xml'), 'utf8').matchAll(/<item>([\s\S]*?)<\/item>/g)]
+  [...readFileSync(join(LOCAL, 'wordpress.xml'), 'utf8').matchAll(/<item>([\s\S]*?)<\/item>/g)]
     .filter(([, item]) => /<wp:meta_key><!\[CDATA\[activitypub_content_visibility\]\]><\/wp:meta_key>\s*<wp:meta_value><!\[CDATA\[local\]\]><\/wp:meta_value>/.test(item))
     .map(([, item]) => item.match(/<wp:post_id>(\d+)<\/wp:post_id>/)[1]),
 );

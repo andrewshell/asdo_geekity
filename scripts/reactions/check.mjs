@@ -12,7 +12,7 @@ import { xmlText } from '../overlay/sources.mjs';
 
 const { values: args } = parseArgs({ options: { base: { type: 'string', default: 'http://127.0.0.1:3018' } } });
 const ROOT = resolve(dirname(new URL(import.meta.url).pathname), '../..');
-const WXR_FILE = join(ROOT, '_local/andrewshell039sweblog.WordPress.2026-10-08.xml');
+const WXR_FILE = join(ROOT, '_local/wordpress.xml');
 const COMMENTS_DIR = join(ROOT, 'content/_data/comments');
 const REPORT_FILE = join(ROOT, '_local/reports/reactions-check.tsv');
 

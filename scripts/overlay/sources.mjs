@@ -24,7 +24,7 @@ import { parseDocument } from './document.mjs';
 /** @returns {Sources} */
 export function loadSources({ local, eleventy, overrides }) {
   return {
-    wxr: loadWxr(join(local, 'andrewshell039sweblog.WordPress.2026-10-08.xml')),
+    wxr: loadWxr(join(local, 'wordpress.xml')),
     filtered: loadFiltered(join(local, 'snapshot/markdown.json')),
     pathById: loadImportReport(join(local, 'reports/import.tsv')),
     eleventy: loadEleventy(eleventy),

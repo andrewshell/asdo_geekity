@@ -25,7 +25,7 @@ const { values: args } = parseArgs({
 const ROOT = resolve(dirname(new URL(import.meta.url).pathname), '../..');
 const CONTENT = join(ROOT, 'content');
 const REPORT_FILE = join(LOCAL, 'reports/parity-crawl.tsv');
-const WXR_FILE = join(LOCAL, 'andrewshell039sweblog.WordPress.2026-10-08.xml');
+const WXR_FILE = join(LOCAL, 'wordpress.xml');
 const HOSTS = /^https?:\/\/(?:blog\.)?andrewshell\.org(?=\/|$)/;
 
 /**
