@@ -103,7 +103,9 @@
   "securityContacts": [],
   "securityPolicy": "",
   "securityLanguages": "",
-  "relays": [],
+  "relays": [
+    "https://tags.pub/user/_____relay_____/inbox"
+  ],
   "locationSharing": "none",
   "taxonomyRedirects": []
 }
