@@ -309,7 +309,8 @@ for (const file of commentFiles) {
 const baseFailed = new Set(results.filter((r) => r.check === 'base' && r.outcome === 'fail').map((r) => `${r.feed}\t${r.guid}`));
 const baseMatches = (feed, guid) => !baseFailed.has(`${feed}\t`) && !baseFailed.has(`${feed}\t${guid}`);
 
-for (const [name, expected] of baseline) {
+// After the switch prod is the base itself, so there is nothing to learn from it.
+for (const [name, expected] of new URL(args.prod).origin === new URL(args.base).origin ? [] : baseline) {
   const read = await capture(args.prod, name);
   record('live', name, undefined, responseDiffs(read), `${describeStatus(read.final)} at ${read.final.path}, ${read.rows.length} items`);
   if (read.final.status !== 200) continue;
