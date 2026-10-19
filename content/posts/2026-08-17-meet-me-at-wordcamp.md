@@ -1,11 +1,11 @@
 ---
 date: '2026-08-17T15:51:17Z'
-updated: '2026-08-17T16:44:20Z'
+updated: '2026-10-09T02:05:14Z'
 permalink: /2026/08/meet-me-at-wordcamp/
 tags:
+  - WCUS
   - WordCamp
   - wordpress
-  - WPUS
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=813

@@ -88,6 +88,28 @@
       "migrated": true,
       "origin": "https://tags.pub/user/wpus/announce/ATUHq_QOTTqufbIEy8iSn",
       "actor": "https://tags.pub/user/wpus"
+    },
+    {
+      "id": "2eea79b260addbb1",
+      "source": "activitypub",
+      "kind": "boost",
+      "status": "approved",
+      "author": {
+        "name": "#wcus",
+        "url": "https://tags.pub/profile/wcus",
+        "avatar": "https://tags.pub/user/wcus/icon"
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-10-09T02:06:24.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null,
+      "migrated": true,
+      "origin": "https://tags.pub/user/wcus/announce/fxnWfSHmkDbSZnaMYPe5N",
+      "actor": "https://tags.pub/user/wcus"
     }
   ]
 }

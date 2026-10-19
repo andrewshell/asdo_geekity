@@ -110,6 +110,211 @@
       "migrated": true,
       "origin": "https://federate.social/users/Roundtrip#likes/996903",
       "actor": "https://federate.social/users/Roundtrip"
+    },
+    {
+      "id": "d5c09641ed0f3875",
+      "source": "webmention",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Ricardo Mendes",
+        "url": "https://rmendes.net",
+        "avatar": "https://rmendes.net/img/pQcSK4pzgB-400.jpeg"
+      },
+      "content": {
+        "markdown": "Indeed it kind of already exists Implemented this for my indiekit blog but only for Articles post type rmendes.net/llms.txt\n\nAlso added an AI transparency JSON-LD custom property that declare if AI was used per post\n\nAlso integrated with my Plume Micropub Browser extension",
+        "html": "<p>Indeed it kind of already exists Implemented this for my indiekit blog but only for Articles post type rmendes.net/llms.txt</p>\n<p>Also added an AI transparency JSON-LD custom property that declare if AI was used per post</p>\n<p>Also integrated with my Plume Micropub Browser extension</p>\n"
+      },
+      "submitted": "2026-10-08T11:33:50.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": "https://rmendes.net/replies/2026/10/08/d8763",
+      "migrated": true,
+      "origin": "https://rmendes.net/replies/2026/10/08/d8763"
+    },
+    {
+      "id": "930bfa9961aed683",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Dave Winer",
+        "url": "http://scripting.com/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "Thanks for picking up the ball here Andrew. I love the look, but I want it to run without Chrome. And I want all the affordances -- Bookmarks, History, connection to a search engine (but only if they can produce Markdown pages). I want to start the migration away from Chrome. A lot of people love this idea, I've been hearing from them. And then we're going to need Markdown-only blogging software, and there's already a good start there with all the Tools for Thought products that work in Markdown.",
+        "html": "<p>Thanks for picking up the ball here Andrew. I love the look, but I want it to run without Chrome. And I want all the affordances -- Bookmarks, History, connection to a search engine (but only if they can produce Markdown pages). I want to start the migration away from Chrome. A lot of people love this idea, I've been hearing from them. And then we're going to need Markdown-only blogging software, and there's already a good start there with all the Tools for Thought products that work in Markdown.</p>\n"
+      },
+      "submitted": "2026-10-08T13:50:48.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null,
+      "migrated": true
+    },
+    {
+      "id": "f522849e873a088a",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://andrewshell.org/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "Thanks Dave! Right now this is just a web app so you can eliminate Chrome by using Firefox or Safari. :-)\n\nThis bootstrap can be used on any desktop or a phone right now. Creating a native app next would be a fun project but this gives people a way to browse the web of markdown and it's already shown me a bunch of places where my markdown wasn't up to par.",
+        "html": "<p>Thanks Dave! Right now this is just a web app so you can eliminate Chrome by using Firefox or Safari. :-)</p>\n<p>This bootstrap can be used on any desktop or a phone right now. Creating a native app next would be a fun project but this gives people a way to browse the web of markdown and it's already shown me a bunch of places where my markdown wasn't up to par.</p>\n"
+      },
+      "submitted": "2026-10-08T14:37:00.000Z",
+      "addressHash": null,
+      "inReplyTo": "930bfa9961aed683",
+      "url": null,
+      "migrated": true,
+      "user": "andrew"
+    },
+    {
+      "id": "65a25a059130ef56",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Walt-VdL",
+        "url": "http://waltzweb.wordpress.com",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "THIS is how i want to read the web -and publish to it. Q: is there a simple way to configure WordPress to output Markdown versions of any / all pages on request, i wonder?",
+        "html": "<p>THIS is how i want to read the web -and publish to it. Q: is there a simple way to configure WordPress to output Markdown versions of any / all pages on request, i wonder?</p>\n"
+      },
+      "submitted": "2026-10-08T15:01:56.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null,
+      "migrated": true
+    },
+    {
+      "id": "a9f16bd53eac7b2c",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Steven Watson Buehler",
+        "url": "https://gravatar.com/gloriouslyawkwd",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "I would \\*so\\* go for this.",
+        "html": "<p>I would *so* go for this.</p>\n"
+      },
+      "submitted": "2026-10-08T16:20:42.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null,
+      "migrated": true
+    },
+    {
+      "id": "47034e8d092fc324",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Steven Buehler",
+        "url": "https://gravatar.com/swb72",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "One can in theory do this on their own site with a rewrite rule that rewrites '/doc.md' to a php or python cgi script '/mdrender.php?src=doc.md' that renders the markdown as HTML.",
+        "html": "<p>One can in theory do this on their own site with a rewrite rule that rewrites '/doc.md' to a php or python cgi script '/mdrender.php?src=doc.md' that renders the markdown as HTML.</p>\n"
+      },
+      "submitted": "2026-10-08T16:24:17.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null,
+      "migrated": true
+    },
+    {
+      "id": "1ca9800a8ae39b4f",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://andrewshell.org/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "Yes, I'm using the [Mescio for Agents](https://wordpress.org/plugins/mescio-for-agents/) plugin. It leaves something to be desired, but overall not too bad.",
+        "html": "<p>Yes, I'm using the <a href=\"https://wordpress.org/plugins/mescio-for-agents/\" rel=\"nofollow ugc\">Mescio for Agents</a> plugin. It leaves something to be desired, but overall not too bad.</p>\n"
+      },
+      "submitted": "2026-10-08T16:27:30.000Z",
+      "addressHash": null,
+      "inReplyTo": "65a25a059130ef56",
+      "url": null,
+      "migrated": true,
+      "user": "andrew"
+    },
+    {
+      "id": "dac2eff8b70af747",
+      "source": "webmention",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "J.Y.",
+        "url": "https://jy.blogwarp.com/",
+        "avatar": "https://media.blogwarp.com/jy/avatar-01m28k19c0wfd8qwde7ex04442.jpg"
+      },
+      "content": {
+        "markdown": "Hi Andrew, I posted a native rendering of your Markdown blog on X at [https://x.com/jy/status/2110438661900714103](https://x.com/jy/status/2110438661900714103)",
+        "html": "<p>Hi Andrew, I posted a native rendering of your Markdown blog on X at <a href=\"https://x.com/jy/status/2110438661900714103\" rel=\"nofollow ugc\">https://x.com/jy/status/2110438661900714103</a></p>\n"
+      },
+      "submitted": "2026-10-14T19:08:42.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": "https://jy.blogwarp.com/comments/01m4xx27b00r4ftn4gmk0ms847",
+      "migrated": true,
+      "origin": "https://jy.blogwarp.com/comments/01m4xx27b00r4ftn4gmk0ms847"
+    },
+    {
+      "id": "490dc25e42bf22e9",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Dirk",
+        "url": "https://unprompted.dirkprimbs.de",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "Thanks for making me aware of this idea! As a first step I made all my web pages emit markdown and it works in your browser beautifully.",
+        "html": "<p>Thanks for making me aware of this idea! As a first step I made all my web pages emit markdown and it works in your browser beautifully.</p>\n"
+      },
+      "submitted": "2026-10-16T17:28:33.000Z",
+      "addressHash": null,
+      "inReplyTo": null,
+      "url": null,
+      "migrated": true
+    },
+    {
+      "id": "641afae47f0a8fd8",
+      "source": "comment",
+      "kind": "reply",
+      "status": "approved",
+      "author": {
+        "name": "Andrew Shell",
+        "url": "https://andrewshell.org/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "Awesome!",
+        "html": "<p>Awesome!</p>\n"
+      },
+      "submitted": "2026-10-16T17:36:41.000Z",
+      "addressHash": null,
+      "inReplyTo": "490dc25e42bf22e9",
+      "url": null,
+      "migrated": true,
+      "user": "andrew"
     }
   ]
 }
