@@ -51,6 +51,11 @@ const CATEGORIES = [
       (local.status === 301 && local.hop === 404 && drafts.has(local.final)),
   },
   {
+    id: 'emptied-term',
+    why: "WPUS lost its only post when Andrew retagged 813 as WCUS (2026-10-09). WordPress still answers its empty archive; Geekity has none, and Andrew chose a 404 over a redirect (2026-10-19)",
+    match: ({ path, local }) => ['/tag/wpus/', '/tag/wpus/feed/'].includes(path) && local.status === 404,
+  },
+  {
     id: 'andrew-alias',
     why: '/andrew/ goes to /about/, as both old hosts sent it; prod\'s headshot post was WordPress guessing from the slug',
     match: ({ path, local }) => path === '/andrew/' && local.status === 301 && local.final === '/about/' && local.hop === 200,

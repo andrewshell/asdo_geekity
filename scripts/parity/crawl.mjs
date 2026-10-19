@@ -406,6 +406,11 @@ const CATEGORIES = [
       base.body.prose.toLowerCase().startsWith(prod.title.toLowerCase()),
   },
   {
+    id: 'emptied-term',
+    why: "WPUS lost its only post when Andrew retagged 813 as WCUS (2026-10-09). WordPress shows an empty archive; Geekity answers 404, Andrew's choice (2026-10-19)",
+    match: ({ path, prod, base }, { field }) => path === '/tag/wpus/' && field === 'status' && base.status === 404 && prod.entries?.length === 0,
+  },
+  {
     id: 'general-dropped',
     why: 'D5: General is dropped and /category/general/ redirects to /',
     match: ({ path }) => path === '/category/general/',
