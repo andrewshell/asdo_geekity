@@ -48,5 +48,45 @@
     "iconUrl": "https://media.mstdn.io/mstdn-media/accounts/avatars/000/000/800/original/1936bfaa2fca0d66.jpeg",
     "url": "https://mstdn.io/@weldon",
     "followedAt": "2026-10-19T01:24:38.777Z"
+  },
+  {
+    "actorId": "https://mastodon.social/ap/users/117321191865248971",
+    "inboxId": "https://mastodon.social/ap/users/117321191865248971/inbox",
+    "sharedInboxId": "https://mastodon.social/inbox",
+    "handle": "@bullmancuso@mastodon.social",
+    "name": "bullmancuso",
+    "iconUrl": null,
+    "url": "https://mastodon.social/@bullmancuso",
+    "followedAt": "2026-10-19T12:10:43.392Z"
+  },
+  {
+    "actorId": "https://hachyderm.io/users/codebyjeff",
+    "inboxId": "https://hachyderm.io/users/codebyjeff/inbox",
+    "sharedInboxId": "https://hachyderm.io/inbox",
+    "handle": "@codebyjeff@hachyderm.io",
+    "name": "CodeByJeff",
+    "iconUrl": "https://media.hachyderm.io/accounts/avatars/109/243/702/425/501/534/original/c2606a1583a00d2e.jpg",
+    "url": "https://hachyderm.io/@codebyjeff",
+    "followedAt": "2026-10-19T12:10:46.718Z"
+  },
+  {
+    "actorId": "https://mastodon.social/users/davew",
+    "inboxId": "https://mastodon.social/users/davew/inbox",
+    "sharedInboxId": "https://mastodon.social/inbox",
+    "handle": "@davew@mastodon.social",
+    "name": "Dave Winer on Mastodon",
+    "iconUrl": "https://files.mastodon.social/accounts/avatars/000/040/242/original/af9decb72e87663d.gif",
+    "url": "https://mastodon.social/@davew",
+    "followedAt": "2026-10-19T12:10:47.009Z"
+  },
+  {
+    "actorId": "https://indieweb.social/users/andrewshell",
+    "inboxId": "https://indieweb.social/users/andrewshell/inbox",
+    "sharedInboxId": "https://indieweb.social/inbox",
+    "handle": "@andrewshell@indieweb.social",
+    "name": "Andrew Shell",
+    "iconUrl": "https://cdn.masto.host/indiewebsocial/accounts/avatars/109/795/026/221/763/182/original/d639e13f753e4656.png",
+    "url": "https://indieweb.social/@andrewshell",
+    "followedAt": "2026-10-19T12:10:47.525Z"
   }
 ]
