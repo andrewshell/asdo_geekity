@@ -68,28 +68,6 @@
       "actor": "https://indieweb.social/users/andrewshell"
     },
     {
-      "id": "ad70f37f833fc9a7",
-      "source": "activitypub",
-      "kind": "boost",
-      "status": "approved",
-      "author": {
-        "name": "#wpus",
-        "url": "https://tags.pub/profile/wpus",
-        "avatar": "https://tags.pub/user/wpus/icon"
-      },
-      "content": {
-        "markdown": "",
-        "html": ""
-      },
-      "submitted": "2026-08-17T16:45:15.000Z",
-      "addressHash": null,
-      "inReplyTo": null,
-      "url": null,
-      "migrated": true,
-      "origin": "https://tags.pub/user/wpus/announce/ATUHq_QOTTqufbIEy8iSn",
-      "actor": "https://tags.pub/user/wpus"
-    },
-    {
       "id": "2eea79b260addbb1",
       "source": "activitypub",
       "kind": "boost",
