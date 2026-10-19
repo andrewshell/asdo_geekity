@@ -94,18 +94,22 @@
   "aiCrawlers": "allow",
   "robotsRules": [],
   "llmsTxt": true,
-  "indexNow": false,
-  "mailProvider": "none",
-  "mailFromName": "",
-  "mailFromAddress": "",
+  "indexNow": true,
+  "mailProvider": "brevo",
+  "mailFromName": "Andrew Shell",
+  "mailFromAddress": "andrew@andrewshell.org",
   "mailReplyTo": "",
-  "contactEmail": "",
-  "securityContacts": [],
-  "securityPolicy": "",
-  "securityLanguages": "",
+  "contactEmail": "andrew@andrewshell.org",
+  "securityContacts": [
+    "mailto:security@andrewshell.org"
+  ],
+  "securityPolicy": "https://andrewshell.org/security/",
+  "securityLanguages": "en",
   "relays": [
     "https://tags.pub/user/_____relay_____/inbox"
   ],
   "locationSharing": "none",
-  "taxonomyRedirects": []
+  "taxonomyRedirects": [],
+  "license": "cc-by-sa",
+  "indexNowKey": "2705fdbc7adab1c85b86170ab585b839"
 }
