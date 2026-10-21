@@ -72,6 +72,9 @@
   "plugins": {
     "@geekity/plugin-wordpress": {
       "enabled": true
+    },
+    "@geekity/plugin-umami": {
+      "enabled": true
     }
   },
   "homepage": "home-page",
