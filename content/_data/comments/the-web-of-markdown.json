@@ -315,6 +315,25 @@
       "url": null,
       "migrated": true,
       "user": "andrew"
+    },
+    {
+      "id": "a6b2cabc0e777d91",
+      "source": "comment",
+      "kind": "reply",
+      "status": "pending",
+      "author": {
+        "name": "David Winer",
+        "url": "http://scripting.com/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "Andrew I was just re-reading this and the note about my blogroll really stood out to me. It gave me a feeling of a little community starting up there. I put up something with no idea how it will be used, and then a couple of years later Andrew was looking for other sites that supported Markdown and the blogroll helped, because of standard formats you could plug it into your software.",
+        "html": "<p>Andrew I was just re-reading this and the note about my blogroll really stood out to me. It gave me a feeling of a little community starting up there. I put up something with no idea how it will be used, and then a couple of years later Andrew was looking for other sites that supported Markdown and the blogroll helped, because of standard formats you could plug it into your software.</p>\n"
+      },
+      "submitted": "2026-10-20T22:43:02.152Z",
+      "addressHash": "31b18c275ee4e5c7d8d8726231bd4819",
+      "inReplyTo": null,
+      "url": null
     }
   ]
 }
