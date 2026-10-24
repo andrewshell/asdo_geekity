@@ -17,12 +17,14 @@ services:
         max-file: "3"
     ports:
       - 127.0.0.1:${GEEKITY_HOST_PORT:-3000}:3000
+      - 127.0.0.1:${GEEKITY_GEMINI_HOST_PORT:-1965}:1965
     env_file:
       - .env
     environment:
       GEEKITY_BASE_URL: ${GEEKITY_BASE_URL:?set GEEKITY_BASE_URL in .env to the public https URL}
       GEEKITY_TRUST_PROXY: "true"
       GEEKITY_PORT: "3000"
+      GEEKITY_GEMINI_PORT: "1965"
     volumes:
       - ./content:/site/content
       - ./data:/site/data
