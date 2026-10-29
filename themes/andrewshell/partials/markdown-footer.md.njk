@@ -1,8 +1,13 @@
 {#
   The default theme's Markdown footer, which the .gmi page converts too, with
-  the front page's Recent Posts first, as layouts/front-page.njk draws them
-  under the page's words. Everything after that section is copied from the
-  default theme, so diff it against the package after an upgrade.
+  the front page's card and Recent Posts first. layouts/front-page.njk draws
+  the card above the page's words; it comes after them here because the
+  default header skips the bio on a static front page and the words sit
+  between the header and this footer. Everything after that section is copied
+  from the default theme, so diff it against the package after an upgrade.
+
+  `bio` is the site author's name, archive URL, note and links; the photo, job
+  title and place are read from `soloAuthor`, which the HTML card uses.
 
   `newestPosts` is on the context only on a homepage that is a page. A
   Gemini page has `geminiUrl`; leaving the summary off there makes each line
@@ -10,6 +15,24 @@
 #}
 {% import "partials/markdown-reply.md.njk" as conversing with context %}
 {% if staticFrontPage %}
+{% if bio %}
+## {{ bio.name | escapeMarkdown }}
+
+{% if soloAuthor.avatar %}
+![{{ bio.name | escapeMarkdown }}]({{ soloAuthor.avatar | markdownUrl }})
+
+{% endif %}
+[{{ bio.name | escapeMarkdown }}]({{ bio.url | markdownUrl }}){{ (", " + (soloAuthor.jobTitle | escapeMarkdown)) if soloAuthor.jobTitle }}{{ (" from " + (soloAuthor.location | escapeMarkdown)) if soloAuthor.location }}.
+
+{% if bio.note %}
+{{ bio.note | escapeMarkdown }}
+
+{% endif %}
+{% for link in bio.links %}
+- [{{ link.label | escapeMarkdown }}]({{ link.url | markdownUrl }})
+{% endfor %}
+
+{% endif %}
 ## Recent Posts
 
 {% for post in newestPosts(5) %}

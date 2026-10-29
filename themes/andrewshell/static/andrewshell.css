@@ -1,0 +1,34 @@
+/*
+  andrewshell.org's additions to the default theme's stylesheet, linked after
+  it from partials/head-end.njk.
+*/
+
+/* The front page's card: the default bio with a large round photo beside it,
+   stacked above the words on a narrow screen. */
+.front-bio .bio {
+  align-items: center;
+  gap: 1.5rem;
+  margin: 0 0 1.5rem;
+}
+
+.front-bio .bio-avatar img {
+  width: 14rem;
+  height: 14rem;
+}
+
+.front-bio .bio p:first-child,
+.front-bio .bio-note {
+  font-size: 1.1rem;
+}
+
+@media (max-width: 40rem) {
+  .front-bio .bio {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .front-bio .bio-avatar img {
+    width: 10rem;
+    height: 10rem;
+  }
+}

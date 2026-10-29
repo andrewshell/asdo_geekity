@@ -1,13 +1,24 @@
 {#
-  andrewshell.org's front page, as WordPress drew it: the home page's words,
+  andrewshell.org's front page: the site author's card, the home page's words,
   then Recent Posts, then links to the essays, the notes and search.
 
-  The bio is left out because the home page's own words carry the h-card and
-  its rel="me" link.
+  The card is the default theme's bio drawn from the profile, with `bioHome`
+  set, so it is the site's representative h-card and carries the visible
+  rel="me" links. The home page's words stay plain Markdown, and the theme's
+  Markdown footer prints the same card for the .md and .gmi pages.
 #}
 {% extends "layouts/base.njk" %}
 
 {% block content %}
+{% if soloAuthor %}
+<div class="front-bio">
+  {% set bioAuthor = soloAuthor %}
+  {% set bioHome = "/" | absoluteUrl %}
+  {% set bioLead = "Hi! I'm" %}
+  {% include "partials/bio.njk" %}
+</div>
+{% endif %}
+
 <div class="page-body e-content">
   {{ content | safe }}
 </div>
