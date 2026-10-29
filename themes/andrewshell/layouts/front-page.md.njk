@@ -1,0 +1,38 @@
+{#
+  andrewshell.org's front page in Markdown, which the .gmi page converts too,
+  in the order layouts/front-page.njk draws it: the site author's card, the
+  home page's words, then Recent Posts and the links under them. The header
+  and the footer are the package's.
+
+  `bio` is the author's name, archive URL, note and links, which
+  partials/markdown-bio.md.njk prints; the photo, job title and place are
+  read from `soloAuthor`, as the HTML card reads them.
+-#}
+{{ header }}
+
+{% if bio %}
+{% if soloAuthor.avatar %}
+![{{ bio.name | escapeMarkdown }}]({{ soloAuthor.avatar | markdownUrl }})
+
+{% endif %}
+Hi! I'm [{{ bio.name | escapeMarkdown }}]({{ bio.url | markdownUrl }}){{ (", " + (soloAuthor.jobTitle | escapeMarkdown)) if soloAuthor.jobTitle }}{{ (" from " + (soloAuthor.location | escapeMarkdown)) if soloAuthor.location }}.
+
+{% include "partials/markdown-bio.md.njk" %}
+
+{% endif %}
+{{ content }}
+
+## Recent Posts
+
+{% set postList = newestPosts(5) %}
+{% include "partials/markdown-post-list.md.njk" %}
+- [See all essays]({{ "/essays/" | markdownUrl }})
+- [See all notes]({{ "/notes/" | markdownUrl }})
+- [Search]({{ "/search/" | markdownUrl }})
+
+## Webrings
+
+- [IndieWeb Webring](https://xn--sr8hvo.ws/)
+- [Fediring](https://fediring.net/)
+
+{{ footer }}
