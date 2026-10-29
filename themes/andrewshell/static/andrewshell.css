@@ -21,6 +21,34 @@
   font-size: 1.1rem;
 }
 
+/* The webrings under the front page's links: the same small sans type, one
+   step quieter, each ring's arrows and name kept together. */
+.webrings {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 1.5rem;
+  row-gap: 0.25rem;
+  margin-top: 0.75rem;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+.webring {
+  display: inline-flex;
+  align-items: center;
+}
+
+.webring a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: 24px;
+  min-inline-size: 24px;
+  color: var(--color-muted);
+}
+
 @media (max-width: 40rem) {
   .front-bio .bio {
     flex-direction: column;

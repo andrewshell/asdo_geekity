@@ -29,20 +29,23 @@
 {% include "partials/post-list.njk" %}
 
 <p class="front-links">
-  <a href="{{ "/essays/" | url }}">See all essays<span aria-hidden="true"> &rarr;</span></a> |
-  <a href="{{ "/notes/" | url }}">See all notes<span aria-hidden="true"> &rarr;</span></a> |
+  <a href="{{ "/essays/" | url }}">See all essays<span aria-hidden="true"> &rarr;</span></a>
+  <a href="{{ "/notes/" | url }}">See all notes<span aria-hidden="true"> &rarr;</span></a>
   <a href="{{ "/search/" | url }}">Search<span aria-hidden="true"> &rarr;</span></a>
 </p>
 
 {#- Fediring knows this site as blog.andrewshell.org, which redirects here. #}
 <p class="webrings">
-  <a href="https://xn--sr8hvo.ws/previous" aria-label="Previous site in the IndieWeb Webring">&larr;</a>
-  <a href="https://xn--sr8hvo.ws">IndieWeb Webring</a>
-  <a href="https://xn--sr8hvo.ws/next" aria-label="Next site in the IndieWeb Webring">&rarr;</a>
-  <span aria-hidden="true">·</span>
-  <a href="https://fediring.net/previous?host=blog.andrewshell.org" aria-label="Previous site in the Fediring">&larr;</a>
-  <a href="https://fediring.net/">Fediring</a>
-  <a href="https://fediring.net/next?host=blog.andrewshell.org" aria-label="Next site in the Fediring">&rarr;</a>
+  <span class="webring">
+    <a href="https://xn--sr8hvo.ws/previous" aria-label="Previous site in the IndieWeb Webring">&larr;</a>
+    <a href="https://xn--sr8hvo.ws">IndieWeb Webring</a>
+    <a href="https://xn--sr8hvo.ws/next" aria-label="Next site in the IndieWeb Webring">&rarr;</a>
+  </span>
+  <span class="webring">
+    <a href="https://fediring.net/previous?host=blog.andrewshell.org" aria-label="Previous site in the Fediring">&larr;</a>
+    <a href="https://fediring.net/">Fediring</a>
+    <a href="https://fediring.net/next?host=blog.andrewshell.org" aria-label="Next site in the Fediring">&rarr;</a>
+  </span>
 </p>
 
 {% if contactForm %}
