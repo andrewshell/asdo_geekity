@@ -41,5 +41,15 @@
       "height": 248,
       "kind": "thumbnail"
     }
+  },
+  "https://unprompted.dirkprimbs.de/posts/engine-update-markdown.html": {
+    "url": "https://unprompted.dirkprimbs.de/posts/engine-update-markdown.html",
+    "name": "Markdown Web - Yes, you read that right.",
+    "text": "Dave Winer asked for a web of Markdown, Andrew Shell built a browser for it, and my engine now publishes an llms.txt and a Markdown twin of every page.",
+    "author": {
+      "name": "Dirk Primbs",
+      "url": "https://unprompted.dirkprimbs.de/"
+    },
+    "published": "2026-10-16T00:00:00.000Z"
   }
 }

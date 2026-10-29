@@ -48,24 +48,12 @@
         "url": "/feed/"
       },
       {
-        "label": "X",
-        "url": "https://x.com/andrewshell",
-        "rel": "me"
+        "label": "I ♥ RSS",
+        "url": "https://iheartrss.com/"
       },
       {
-        "label": "Mastodon",
-        "url": "https://indieweb.social/@andrewshell",
-        "rel": "me"
-      },
-      {
-        "label": "GitHub",
-        "url": "https://github.com/andrewshell",
-        "rel": "me"
-      },
-      {
-        "label": "Gravatar",
-        "url": "https://gravatar.com/andrewshell",
-        "rel": "me"
+        "label": "Privacy",
+        "url": "/privacy/"
       }
     ]
   },
