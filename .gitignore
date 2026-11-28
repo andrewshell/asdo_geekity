@@ -3,6 +3,5 @@ data/
 plugins/
 _local/
 .DS_Store
-scripts/overlay/node_modules/
 backup.env
 *.bak-*
