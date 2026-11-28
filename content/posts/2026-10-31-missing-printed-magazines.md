@@ -4,7 +4,19 @@ date: '2026-10-31T14:32:55.470Z'
 updated: '2026-10-31T16:26:46.448Z'
 permalink: /2026/10/missing-printed-magazines/
 author: andrew
-in-reply-to: https://jetgirl.art/missing-printed-magazines/
+in-reply-to:
+  url: https://jetgirl.art/missing-printed-magazines/
+  name: Missing printed magazines.
+  site: JetGirlArt
+  text: My son is taking an art appreciation class in college and one of his latest assignments was to make a collage. We used to make collages all the time in schoo...
+  photo:
+    url: /uploads/cited/d46379ac55b0fe46.png
+    width: 1200
+    height: 1200
+    kind: thumbnail
+  feed:
+    url: https://jetgirl.art/feed/?type=rss
+    title: JetGirlArt
 activitypub:
   published: '2026-10-31T14:32:55.470Z'
 ---

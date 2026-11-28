@@ -7,7 +7,27 @@ redirect_from:
 categories:
   - WordPress
 author: andrew
-in-reply-to: https://activitypub.blog/2026/05/05/radical-speed-month-the-reader-meets-the-fediverse/
+in-reply-to:
+  url: https://activitypub.blog/2026/05/05/radical-speed-month-the-reader-meets-the-fediverse/
+  name: Radical Speed Month — The Reader Meets the Fediverse
+  author:
+    name: ActivityPub for WordPress
+    url: https://activitypub.blog/
+    handle: activitypub.blog@activitypub.blog
+    photo:
+      url: /uploads/cited/3c46a0bd949fdb60.png
+      width: 512
+      height: 512
+  published: '2026-05-05T06:44:35.000Z'
+  text: Two weeks into Automattic's Radical Speed Month, the WordPress.com Reader has grown a Mastodon tab, a Bluesky tab, and a Google Reader-compatible API. Here's what shipped, what's still to come, and how it connects back to the ActivityPub plugin.
+  photo:
+    url: /uploads/cited/f678e60fb346be29.webp
+    width: 439
+    height: 277
+    kind: thumbnail
+  feed:
+    url: https://activitypub.blog/feed/
+    title: ActivityPub for WordPress
 activitypub:
   id: https://andrewshell.org/?p=522
   published: '2026-05-05T13:15:42Z'

@@ -9,6 +9,8 @@ tags:
 author: andrew
 activitypub:
   published: '2026-11-27T16:14:53.901Z'
+syndication:
+  - https://news.indieweb.org/en/andrewshell.org/2026/11/markdown-feed-browser/
 ---
 
 I recently added a little feature to my [Markdown Browser](https://md.geekity.com/) to render RSS feeds that support the `<source:markdown>` elements.
