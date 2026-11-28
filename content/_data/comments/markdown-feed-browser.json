@@ -1,0 +1,24 @@
+{
+  "post": "/2026/11/markdown-feed-browser/",
+  "comments": [
+    {
+      "id": "58ad8a0531f06826",
+      "source": "webmention",
+      "kind": "like",
+      "status": "pending",
+      "author": {
+        "name": "felix schwenzel",
+        "url": "https://wirres.net/",
+        "avatar": "https://wirres.net/media/users/author3/47cfdfdcad-1742286038/profile.jpg"
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-11-28T09:18:54.000Z",
+      "addressHash": "329dca6e4fbcc05b439269ba74aabea0",
+      "inReplyTo": null,
+      "url": "https://wirres.net/favoriten/5826cb26dcddb7d5"
+    }
+  ]
+}

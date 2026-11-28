@@ -1,0 +1,24 @@
+{
+  "post": "/2026/11/rss-goat/",
+  "comments": [
+    {
+      "id": "a7b5e1e49d12d5d0",
+      "source": "webmention",
+      "kind": "mention",
+      "status": "approved",
+      "author": {
+        "name": "danielsantos.org",
+        "url": null,
+        "avatar": null
+      },
+      "content": {
+        "markdown": "Gente!!! Encontrei a cabra do RSS, precisava mostrar ela pra vocês 😂😂😂 (vi aqui) — Daniel Santos",
+        "html": "<p>Gente!!! Encontrei a cabra do RSS, precisava mostrar ela pra vocês 😂😂😂 (vi aqui) — Daniel Santos</p>"
+      },
+      "submitted": "2026-11-20T07:00:09.121Z",
+      "addressHash": "0db26ceb8de35423b2439a2cc8e8e1cf",
+      "inReplyTo": null,
+      "url": "https://danielsantos.org/nota/2026-11-19-1656"
+    }
+  ]
+}

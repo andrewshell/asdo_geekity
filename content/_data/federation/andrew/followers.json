@@ -88,5 +88,15 @@
     "iconUrl": "https://cdn.masto.host/indiewebsocial/accounts/avatars/109/795/026/221/763/182/original/d639e13f753e4656.png",
     "url": "https://indieweb.social/@andrewshell",
     "followedAt": "2026-10-19T12:10:47.525Z"
+  },
+  {
+    "actorId": "https://masto.es/users/crul",
+    "inboxId": "https://masto.es/users/crul/inbox",
+    "sharedInboxId": "https://masto.es/inbox",
+    "handle": "@crul@masto.es",
+    "name": "Crul",
+    "iconUrl": "https://masto.es/system/accounts/avatars/115/018/770/786/502/468/original/76168be119397fd5.jpeg",
+    "url": "https://masto.es/@crul",
+    "followedAt": "2026-11-15T15:56:35.576Z"
   }
 ]

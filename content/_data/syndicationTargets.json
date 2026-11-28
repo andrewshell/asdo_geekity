@@ -1,0 +1,11 @@
+[
+  {
+    "id": "indienews",
+    "name": "IndieNews",
+    "url": "https://news.indieweb.org/{lang}",
+    "tag": "indienews",
+    "languages": [
+      "en"
+    ]
+  }
+]

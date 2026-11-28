@@ -105,5 +105,7 @@
   "indexNowKey": "2705fdbc7adab1c85b86170ab585b839",
   "gemini": true,
   "headerIcon": false,
-  "colorMode": "system"
+  "colorMode": "system",
+  "followingOpml": "https://public.andrewshell.org/index.opml",
+  "wikiBase": "wiki"
 }
