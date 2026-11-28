@@ -1,0 +1,24 @@
+{
+  "post": "/2026/11/11ty-starter-for-the-web-of-markdown/",
+  "comments": [
+    {
+      "id": "0b61b72448562569",
+      "source": "webmention",
+      "kind": "mention",
+      "status": "pending",
+      "author": {
+        "name": "Nick",
+        "url": "https://txtbased.media/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "My recommendation right now is that, if you want to support the Web of Markdown as well as possible, you publish HTML and Markdown versions linked in this way. That way, most people who haven’t been…",
+        "html": "My recommendation right now is that, if you want to support the Web of Markdown as well as possible, you publish HTML and Markdown versions linked in this way. That way, most people who haven’t been…"
+      },
+      "submitted": "2026-11-28T22:18:45.000Z",
+      "addressHash": "40e33db28c2a24802bc46b79f62d9790",
+      "inReplyTo": null,
+      "url": "https://txtbased.media/webmentions/e6572ff5069d81758a5f8054ce5557c5e63f7b54407a80bcb964f9217968ee0a.html"
+    }
+  ]
+}
