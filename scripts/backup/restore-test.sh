@@ -20,16 +20,22 @@ archive=$(ls "$site"/restore/asdo_geekity-*.tar.gz)
 [ -s "$site/restore/.env" ] || { echo "FAIL the backup holds no .env" >&2; exit 1; }
 
 mkdir -p "$site/content" "$site/data" "$site/plugins" "$site/themes"
-cp "$root/compose.yaml" "$site/"
-cp -R "$root/themes/." "$site/themes/"
+# Backups from before 2026-11-29 hold only .env, so take the rest from this checkout.
+from="$site/restore"
+[ -f "$from/compose.yaml" ] || { echo "note: the backup holds no compose.yaml, themes/ or plugins/; using $root" >&2; from=$root; }
+cp "$from/compose.yaml" "$site/"
+cp -R "$from/themes/." "$site/themes/"
+[ -d "$from/plugins" ] && cp -R "$from/plugins/." "$site/plugins/"
 cat >"$site/.env" <<EOF
 GEEKITY_TAG=$(sed -n 's/^GEEKITY_TAG=//p' "$site/restore/.env")
 GEEKITY_BASE_URL=http://localhost:$port
 GEEKITY_HOST_PORT=$port
+GEEKITY_GEMINI_HOST_PORT=$((port + 1))
 GEEKITY_DEV_MODE=true
 GEEKITY_SEED_CONTENT=false
 EOF
 
+compose pull -q geekity
 compose run --rm --no-deps -T -v "$site/restore:/restore:ro" geekity \
   geekity import "/restore/$(basename "$archive")" --dev-mode --new-base-url
 compose up -d
@@ -41,8 +47,10 @@ done
 fail=0
 check() { if [ "$2" = "$3" ]; then echo "ok   $1: $2"; else echo "FAIL $1: $2 (expected $3)"; fail=1; fi; }
 check "posts" "$(ls "$site"/content/posts/*.md | wc -l | tr -d ' ')" "$(tar -tzf "$archive" | grep -c '^content/posts/.*\.md$')"
-check "uploads" "$(find "$site/content/uploads" -type f | wc -l | tr -d ' ')" "$(tar -tzf "$archive" | grep '^content/uploads/' | grep -vc '/$')"
+# The started site may fetch new cited pictures, so only count archived uploads that went missing.
+check "uploads missing" "$(comm -23 <(tar -tzf "$archive" | grep '^content/uploads/' | grep -v '/$' | sort) <(cd "$site" && find content/uploads -type f | sort) | wc -l | tr -d ' ')" 0
 check "signing keys" "$(ls "$site"/data/keys/*.jwk 2>/dev/null | wc -l | tr -d ' ')" "$(tar -tzf "$archive" | grep -c '^data/keys/.*\.jwk$')"
+[ "$from" = "$root" ] || check "theme" "$(ls "$site/themes")" "$(ls "$root/themes")"
 check "users.json" "$([ -s "$site/data/users.json" ] && echo present)" present
 check "dev mode" "$(compose exec -T geekity geekity dev-mode status)" "Dev mode is on."
 check "front page" "$(curl -s -o /dev/null -w '%{http_code}' "http://localhost:$port/")" 200

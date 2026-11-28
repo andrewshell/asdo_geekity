@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Back up the running site: `geekity export --with-credentials` (content/ and
-# everything in data/ that can't be rebuilt) plus .env, as one tar encrypted
+# everything in data/ that can't be rebuilt) plus .env, compose.yaml, themes/
+# and plugins/, so the backup alone restores the site, as one tar encrypted
 # with age to recipients.txt, copied to $BACKUP_REMOTE/daily/ and, on the 1st
 # of the month, to $BACKUP_REMOTE/monthly/. The bucket's lifecycle rules expire
 # them. Run from cron on the server; exits non-zero on any failure.
@@ -29,7 +30,7 @@ mkdir -p "$work"
 trap 'rm -f "$work/$name.tar.gz" "$work/$name.tar.age"' EXIT
 
 docker compose exec -T geekity geekity export --with-credentials --out "/site/$work/$name.tar.gz" >&2
-tar -cf - -C "$root/$work" "$name.tar.gz" -C "$root" .env | age -R "$recipients" -o "$work/$name.tar.age"
+tar -cf - -C "$root/$work" "$name.tar.gz" -C "$root" .env compose.yaml themes plugins | age -R "$recipients" -o "$work/$name.tar.age"
 
 # The key may only write, so rclone must not look at the bucket or the object.
 upload() { rclone copyto --s3-no-check-bucket --s3-no-head --no-check-dest "$work/$name.tar.age" "$BACKUP_REMOTE/$1/$name.tar.age"; }
