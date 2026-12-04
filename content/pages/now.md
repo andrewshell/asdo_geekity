@@ -1,10 +1,14 @@
 ---
 title: What I'm Doing Now
-updated: '2026-10-24T18:45:38.289Z'
+updated: '2026-12-04T13:03:01.392Z'
 permalink: /now/
 author: andrew
 migrated: true
 ---
+
+## Continuous Glucose Monitor
+
+On December 3rd, my [Dexcom Stelo](https://www.stelo.com/) was delivered, and I'll be starting to track how my food and activity impact my blood sugar. I had success back in 2024-25 with the Keto diet for about six months before falling off the wagon. It's been very difficult to restart, and after a few false starts, I'm hoping this will kick off a successful attempt.
 
 ## New Website/CMS
 
@@ -13,13 +17,3 @@ I've been working on a new CMS for my websites. It's still under active developm
 ## New Job at Denari
 
 On September 8th, I started a new job at [Denari](https://www.denari.com/), which so far has been really great. My focus has been on our Answers product, which is an AI chatbot with integrations to the other parts of the app. It has been fun learning about [Mastra](https://mastra.ai/), which is the core agentic framework we use.
-
-## rssCloud
-
-This year I've been putting a lot of work into the [rssCloud Server](https://rpc.rsscloud.io/). 
-
-In early May I worked to clean up the old codebase to a 3.0 release that mostly updated dependencies and removed the old MongoDB database. I might put MongoDB back in, but as an optional plugin. I didn't want it in core. I also added some [stats](https://rpc.rsscloud.io/stats) visibility.
-
-Then, after letting that settle a bit I started the [big 4.0 rewrite](/2026/07/announcing-the-rsscloud-server-4-0-release/) in June.
-
-Biggest update was the [inclusion of WebSub](/2026/07/rsscloud-server-4-0-now-supports-websub-notifications/) which made sense for [interop](http://scripting.com/2026/07/06/134045.html).
