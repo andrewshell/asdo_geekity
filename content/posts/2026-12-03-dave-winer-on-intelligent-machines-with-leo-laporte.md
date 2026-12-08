@@ -14,9 +14,9 @@ repost-of:
     name: Intelligent Machines
     url: https://www.youtube.com/@IntelligentMachinesPodcast
   photo:
-    url: /uploads/cited/8f37df5ca50a0111.jpg
-    width: 480
-    height: 360
+    url: /uploads/cited/ca2a211410d2fdf3.jpg
+    width: 1280
+    height: 720
     kind: thumbnail
     video: true
     alt: Rewriting the Web Episode Cover Art
