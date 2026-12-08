@@ -1,7 +1,8 @@
 ---
 date: '2026-11-27T15:07:43.610Z'
-updated: '2026-11-27T15:08:01.389Z'
+updated: '2026-12-08T13:26:49.432Z'
 permalink: /2026/11/reposted-let-the-web-speak-markdown/
+description: 'Reposting Joshua Morris on letting the web speak Markdown: a Markdown file should open as easily as a photo does.'
 author: andrew
 activitypub:
   published: '2026-11-27T15:07:43.610Z'

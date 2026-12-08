@@ -1,8 +1,9 @@
 ---
 title: Dave Winer on Intelligent Machines with Leo Laporte
 date: '2026-12-03T17:01:33.391Z'
-updated: '2026-12-03T17:03:18.337Z'
+updated: '2026-12-08T13:26:48.101Z'
 permalink: /2026/12/dave-winer-on-intelligent-machines-with-leo-laporte/
+description: Dave Winer joins Leo Laporte on the Intelligent Machines podcast. Watch the episode, "They Call Me Baba," on YouTube.
 author: andrew
 activitypub:
   published: '2026-12-03T17:01:33.391Z'

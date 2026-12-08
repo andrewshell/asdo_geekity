@@ -1,9 +1,10 @@
 ---
 date: '2026-04-27T14:11:56Z'
-updated: '2026-05-19T14:15:44Z'
+updated: '2026-12-08T13:26:50.218Z'
 permalink: /2026/04/wheres-the-ai-max-headroom/
 categories:
   - AI
+description: With all the advances in AI, why hasn't anyone built an interactive AI Max Headroom yet?
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=475
