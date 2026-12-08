@@ -1,6 +1,6 @@
 ---
 title: All Notes
-updated: '2026-10-24T03:09:19.551Z'
+updated: '2026-12-08T12:43:58.779Z'
 permalink: /notes/
 author: andrew
 migrated: true
@@ -12,6 +12,7 @@ migrated: true
 - [Unified Theory of Goal-Setting](/notes/unified-theory-of-goal-setting/)
 
 ## Programming
+- [Filtering User Submitted HTML With HTMLPurifier](/htmlpurifier-article/)
 - [Javascript Object References](/notes/javascript-object-references/)
 
 ## Projects

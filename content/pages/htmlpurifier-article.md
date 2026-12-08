@@ -1,5 +1,6 @@
 ---
-title: Filtering user submitted HTML with HTMLPurifier
+title: Filtering User Submitted HTML With HTMLPurifier
+updated: '2026-12-08T12:44:05.698Z'
 permalink: /htmlpurifier-article/
 author: andrew
 migrated: true
