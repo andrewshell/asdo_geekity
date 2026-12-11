@@ -107,5 +107,6 @@
   "headerIcon": false,
   "colorMode": "system",
   "followingOpml": "https://public.andrewshell.org/index.opml",
-  "wikiBase": "wiki"
+  "wikiBase": "wiki",
+  "pageTitlesAlone": true
 }
