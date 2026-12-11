@@ -1,7 +1,9 @@
 ---
 title: When Everything Important Becomes Nothing Important
 date: '2025-05-27T11:00:00Z'
-permalink: /2025/05/time-blocking/
+permalink: /2025/05/when-everything-important-becomes-nothing-important/
+redirect_from:
+  - /2025/05/time-blocking/
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=140

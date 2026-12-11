@@ -1,7 +1,7 @@
 ---
 title: What is a social network?
 date: '2013-10-28T06:00:00Z'
-updated: '2026-03-22T16:14:25Z'
+updated: '2026-12-11T13:20:33.290Z'
 permalink: /2013/10/what-is-a-social-network/
 author: andrew
 activitypub:
@@ -20,7 +20,7 @@ This made me reflect on all of the attempts that are being made to create a dece
 
 ## What exactly do we want?
 
-This is a hard nut to crack because everybody has a different priority of what a social network is. Although there are similarities between Twitter, Facebook and Google+ they all approach the problem differently. Is a news aggregator a social network? My [river](http://river.andrewshell.org/) looks an awful lot like twitter and my blog is available via RSS. I don't hear anybody really talking about this setup being a social network. Although isn't this pretty much what Tumblr is?
+This is a hard nut to crack because everybody has a different priority of what a social network is. Although there are similarities between Twitter, Facebook and Google+ they all approach the problem differently. Is a news aggregator a social network? My [river](https://river.geekity.com/lists/andrewshell/river) looks an awful lot like twitter and my blog is available via RSS. I don't hear anybody really talking about this setup being a social network. Although isn't this pretty much what Tumblr is?
 
 Do you have to have private messaging to be a social network? Do you need to have access levels so you can share semi-private information with your followers?
 

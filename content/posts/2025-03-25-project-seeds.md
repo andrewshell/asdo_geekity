@@ -1,7 +1,9 @@
 ---
 title: How I Channeled Unfocused Curiosity Into Clear Insight
 date: '2025-03-25T11:00:00Z'
-permalink: /2025/03/project-seeds/
+permalink: /2025/03/channeling-unfocused-curiosity/
+redirect_from:
+  - /2025/03/project-seeds/
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=130

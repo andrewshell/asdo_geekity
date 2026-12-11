@@ -1,7 +1,9 @@
 ---
 title: Why I Avoid Tracking (And Why I Need To Start)
 date: '2025-04-01T11:00:00Z'
-permalink: /2025/04/fixed-mindset/
+permalink: /2025/04/why-i-avoid-tracking/
+redirect_from:
+  - /2025/04/fixed-mindset/
 author: andrew
 activitypub:
   id: https://andrewshell.org/?p=131
