@@ -1,7 +1,9 @@
 ---
 date: '2026-12-17T01:14:51.943Z'
-updated: '2026-12-17T01:18:31.713Z'
+updated: '2026-12-18T00:03:38.610Z'
 permalink: /2026/12/im-really-bummed-out-by/
+tags:
+  - AnnasArchive
 author: andrew
 in-reply-to:
   url: https://annas-archive.pk/
