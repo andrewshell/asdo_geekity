@@ -1,9 +1,20 @@
 ---
+title: The Discover Debate and Why I Lean the Other Way
 date: '2026-12-18T13:08:59.869Z'
-updated: '2026-12-18T15:56:46.965Z'
-permalink: /2026/12/andy-sylvester-recently-brought-to/
-draft: true
+updated: '2026-12-18T17:26:07.414Z'
+permalink: /2026/12/discover-aggregator-debate/
+redirect_from:
+  - /2026/12/andy-sylvester-recently-brought-to/
+tags:
+  - indienews
+  - indieweb
+  - rss
 author: andrew
+activitypub:
+  id: https://andrewshell.org/2026/12/andy-sylvester-recently-brought-to/
+  published: '2026-12-18T13:08:59.869Z'
+syndication:
+  - https://news.indieweb.org/en/andrewshell.org/2026/12/discover-aggregator-debate/
 ---
 
 Andy Sylvester recently brought to my attention via his post [Concerning public display of RSS feed lists](https://andysylvester.com/2026/12/09/concerning-public-display-of-rss-feed-lists/) a rabbit hole leading to a thread on 32-Bit Cafe where people were having a [lively discussion](https://discourse.32bit.cafe/t/has-anyone-else-been-welcomed-to-discover/5582) about the legal vs. moral issues around including someone's RSS feed in a public aggregator without permission. In this instance, it's specifically about [Discover](https://discover.brine.dev/), which to me seems like a pretty sweet site.
@@ -50,6 +61,14 @@ Sadly, one solution people kept bringing up was simply removing RSS from their w
 
 > "RSS is, and always has been, an optional feature." — AetherAnne, [#31](https://discourse.32bit.cafe/t/has-anyone-else-been-welcomed-to-discover/5582/31)
 
-Brennan, who I enjoy reading (even when I disagree), made suggested making things harder to find and read (adding friction) is a good thing:
+[Brennan](https://brennan.day/), who I enjoy reading (even when I disagree), suggested making things harder to find and read (adding friction) is a good thing:
 
 > "The slowness and difficulty and having to take detours—that is what makes the independent web the human web." — brennan, [#35](https://discourse.32bit.cafe/t/has-anyone-else-been-welcomed-to-discover/5582/35)
+
+## What This Means
+
+As someone who really loves finding ways to pull together and remix things, especially machine-readable formats like RSS, it bothers me that people feel this way, even though their claims are valid and I at least understand them logically.
+
+This thread echoes another controversy I became aware of via [Open Source Does Not Require a Permission Slip](https://rejectedbyeditors.bearblog.dev/open-source-does-not-require-a-permission-slip/), where people are upset about people taking open source projects and porting them to other languages. I maintain many open source projects, and unless it's derivative of a GPL project (in which I keep it GPL), I pretty much license everything MIT so people can take it and run with it.
+
+It's clear that there are a lot of people out there who think very differently than I do on these subjects, and that's fine. I don't know what, if anything, it changes for me, but it's interesting.
