@@ -1,0 +1,24 @@
+{
+  "post": "/2026/12/discover-aggregator-debate/",
+  "comments": [
+    {
+      "id": "f487d66e32137698",
+      "source": "webmention",
+      "kind": "mention",
+      "status": "pending",
+      "author": {
+        "name": "Christian Praß",
+        "url": "https://prass.tech/",
+        "avatar": null
+      },
+      "content": {
+        "markdown": "andrewshell.org The Discover Debate and Why I Lean the Other Way people were having a lively discussion about the legal vs. moral issues around including someone's RSS feed in a public aggregator without permission That’s an interesting topic. I wonder whether those aggregators respect a X-Robots-Tag: noindex header. They should. That’s the signal to tell the internet that you don’t want your feed indexed. Making My Site Consumable Some very good pointers on how to make a site discoverable. I already do most of them, including an ActivityPub server. I try my best to adhere to accessibility standards (WCAG 2.2 AA, with AAA text contrast) for people reading my site. Strongly agree. Accessibility is where small indie sites can get ahead much easier than large sites and silos. Bots will read our sites anyways. There is no point in making it harder for humans to discover your content. #indieweb #publishing",
+        "html": "\n                    \n                <a href=\"https://andrewshell.org/2026/12/discover-aggregator-debate/\" rel=\"nofollow noopener noreferrer\">\n                    andrewshell.org\n                    The Discover Debate and Why I Lean the Other Way\n                </a>\n            \n                <blockquote>\n<p>people were having a lively discussion about the legal vs. moral issues around including someone's RSS feed in a public aggregator without permission</p>\n</blockquote>\n<p>That’s an interesting topic. I wonder whether those aggregators respect a <code>X-Robots-Tag: noindex</code> header. They should. That’s the signal to tell the internet that you don’t want your feed indexed.</p>\n<blockquote>\n<p>Making My Site Consumable</p>\n</blockquote>\n<p>Some very good pointers on how to make a site discoverable. I already do most of them, including an ActivityPub server.</p>\n<blockquote>\n<p>I try my best to adhere to accessibility standards (WCAG 2.2 AA, with AAA text contrast) for people reading my site.</p>\n</blockquote>\n<p>Strongly agree. Accessibility is where small indie sites can get ahead much easier than large sites and silos.</p>\n<p>Bots will read our sites anyways. There is no point in making it harder for humans to discover your content.</p>\n<p><a href=\"https://prass.tech/notes/tags/indieweb\" rel=\"nofollow noopener noreferrer\">#indieweb</a> <a href=\"https://prass.tech/notes/tags/publishing\" rel=\"nofollow noopener noreferrer\">#publishing</a></p>    "
+      },
+      "submitted": "2026-12-19T18:09:47.000Z",
+      "addressHash": "2ce11a8ad4b0b6c261162b07d919d090",
+      "inReplyTo": null,
+      "url": "https://prass.tech/notes/efa0d308-c5a8-40aa-8e8a-665f3a6f5de3"
+    }
+  ]
+}
