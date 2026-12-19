@@ -108,5 +108,8 @@
   "colorMode": "system",
   "followingOpml": "https://public.andrewshell.org/index.opml",
   "wikiBase": "wiki",
-  "pageTitlesAlone": true
+  "pageTitlesAlone": true,
+  "blogrollOpml": "https://opml.wompland.com/l/andrewshell/blogroll.opml",
+  "fediverseReplies": "known",
+  "dailyDigestTime": "20:00"
 }

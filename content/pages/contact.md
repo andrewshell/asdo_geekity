@@ -1,5 +1,6 @@
 ---
 title: Contact Me
+updated: '2026-12-19T22:27:37.040Z'
 permalink: /contact/
 author: andrew
 migrated: true

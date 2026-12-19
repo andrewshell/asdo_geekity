@@ -1,5 +1,6 @@
 ---
 title: About Me
+updated: '2026-12-19T22:27:24.266Z'
 permalink: /about/
 author: andrew
 migrated: true
