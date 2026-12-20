@@ -120,5 +120,7 @@
   "headingStyle": "regular",
   "bodyFont": "ET Book",
   "labelStyle": "regular",
-  "labelFont": "ET Book"
+  "labelFont": "ET Book",
+  "headingSpacing": "normal",
+  "headingFont": "ET Book"
 }
