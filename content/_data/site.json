@@ -115,5 +115,10 @@
   "blogrollOpml": "https://opml.wompland.com/l/andrewshell/blogroll.opml",
   "fediverseReplies": "known",
   "dailyDigestTime": "20:00",
-  "colorScheme": "paper"
+  "colorScheme": "paper",
+  "textStrength": "default",
+  "headingStyle": "regular",
+  "bodyFont": "ET Book",
+  "labelStyle": "regular",
+  "labelFont": "ET Book"
 }

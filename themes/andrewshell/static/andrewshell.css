@@ -16,12 +16,14 @@
   height: 14rem;
 }
 
+/* The bio and the welcome text, the size of the article summaries. */
 .front-bio .bio p:first-child,
-.front-bio .bio-note {
-  font-size: 1.1rem;
+.front-bio .bio-note,
+.front-bio + .page-body {
+  font-size: 1.05rem;
 }
 
-/* The webrings under the front page's links: the same small sans type, one
+/* The webrings under the front page's links: the same small label type, one
    step quieter, each ring's arrows and name kept together. */
 .webrings {
   display: flex;
@@ -30,7 +32,7 @@
   column-gap: 1.5rem;
   row-gap: 0.25rem;
   margin-top: 0.75rem;
-  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--font-label);
   font-size: 0.8rem;
   color: var(--color-muted);
 }
