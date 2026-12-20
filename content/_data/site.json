@@ -63,6 +63,9 @@
     },
     "@geekity/plugin-umami": {
       "enabled": true
+    },
+    "@geekity/plugin-riverwomp": {
+      "enabled": true
     }
   },
   "homepage": "home-page",
