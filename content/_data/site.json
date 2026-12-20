@@ -34,8 +34,8 @@
         "url": "/notes/"
       },
       {
-        "label": "Wishlist",
-        "url": "https://amzn.to/2gdI0Ua"
+        "label": "Blogroll",
+        "url": "/blogroll/"
       },
       {
         "label": "Search",
@@ -114,5 +114,6 @@
   "pageTitlesAlone": true,
   "blogrollOpml": "https://opml.wompland.com/l/andrewshell/blogroll.opml",
   "fediverseReplies": "known",
-  "dailyDigestTime": "20:00"
+  "dailyDigestTime": "20:00",
+  "colorScheme": "paper"
 }
