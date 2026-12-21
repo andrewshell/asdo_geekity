@@ -1,5 +1,6 @@
 ---
 title: FedWiki River
+updated: '2026-12-21T15:10:23.315Z'
 permalink: /notes/fedwiki-river/
 author: andrew
 migrated: true
@@ -19,17 +20,17 @@ Once a day I fetch a list of known wikis from [search.fed.wiki.org](http://searc
 
 ### Peer Domains
 
-If I don't have any items in my list of "peer domains" I refresh the list. A peer domain is a wiki domain that only has a different subdomain. So `andrew.dojo.fed.wiki` is a peer of `ward.dojo.fed.wiki`. My list of peer domains is created by filtering the list of all domains, removing any domains that already have a peer in the peer domain list.
+If I don't have any items in my list of "peer domains", I refresh the list. A peer domain is a wiki domain that only has a different subdomain. So `andrew.dojo.fed.wiki` is a peer of `ward.dojo.fed.wiki`. My list of peer domains is created by filtering the list of all domains, removing any domains that already have a peer in the peer domain list.
 
-Every minute I pull one peer domain off the list and fetch it's list of peers. This list is provided by the [present plugin](http://ward.dojo.fed.wiki/view/about-present-plugin). If it doesn't have the "present" plugin enabled, it returns one item. Here is an example of a [list of peers](http://andrew.dojo.fed.wiki/plugin/present/roll).
+Every minute I pull one peer domain off the list and fetch its list of peers. This list is provided by the [present plugin](http://ward.dojo.fed.wiki/view/about-present-plugin). If it doesn't have the "present" plugin enabled, it returns one item. Here is an example of a [list of peers](http://andrew.dojo.fed.wiki/plugin/present/roll).
 
-Any wiki in the list of peers that I haven't seen before gets added to the all feeds list as active, although if it isn't active it will get flagged as inactive after the first pull of its sitemap.
+Any wiki in the list of peers that I haven't seen before gets added to the all feeds list as active, although if it isn't active, it will get flagged as inactive after the first pull of its sitemap.
 
 ### Checking Feeds
 
-If I don't have any items in my list of inactive feeds, I refresh the list which is all inactive feeds grouped in 60 chunks (one chunk a minute.)
+If I don't have any items in my list of inactive feeds, I refresh the list, which is all inactive feeds grouped in 60 chunks (one chunk a minute)
 
-I then create a list of feeds to check which are all active feeds and one chunk from the inactive feed list.
+I then create a list of feeds to check, which are all active feeds and one chunk from the inactive feed list.
 
 This way, any wiki that is updated regularly should have updates show up in the river within a minute (or so) while stale wikis that don't get updated regularly don't gum up the system.
 
@@ -39,4 +40,4 @@ This way, any wiki that is updated regularly should have updates show up in the 
 
 However, fetching a roster the first time can be slow. Especially if it links out to other rosters or lists of references.
 
-So if a roster list or river is fetched, it will be added to a list of active rosters. These rosters will be checked at a rate of one roster a minute in a loop. If the list or river hasn't been fetched in over two weeks it's dropped from the list of active rosters and won't be kept fresh in the cache.
+So if a roster list or river is fetched, it will be added to a list of active rosters. These rosters will be checked at a rate of one roster per minute in a loop. If the list or river hasn't been fetched in over two weeks, it's dropped from the list of active rosters and won't be kept fresh in the cache.
