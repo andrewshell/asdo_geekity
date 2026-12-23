@@ -109,7 +109,7 @@
   "gemini": true,
   "headerIcon": false,
   "colorMode": "system",
-  "followingOpml": "https://public.andrewshell.org/index.opml",
+  "followingOpml": "https://opml.wompland.com/l/andrewshell/following.opml",
   "wikiBase": "wiki",
   "pageTitlesAlone": true,
   "blogrollOpml": "https://opml.wompland.com/l/andrewshell/blogroll.opml",
