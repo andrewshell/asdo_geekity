@@ -1,10 +1,14 @@
 ---
 title: What I'm Doing Now
-updated: '2026-12-04T13:03:01.392Z'
+updated: '2026-12-25T13:46:32.282Z'
 permalink: /now/
 author: andrew
 migrated: true
 ---
+
+## Autism Diagnosis
+
+On December 5, I officially got the diagnosis through prosper health that I am on the spectrum (level one). It doesn't change much for me since I already assumed I had it, but with so many people self diagnosing on the Internet I wanted to be sure.
 
 ## Continuous Glucose Monitor
 
