@@ -1,8 +1,8 @@
 {
-  "post": "/2026/03/learning-modern-wordpress-plugin-development/",
+  "post": "/2026/04/defending-the-open-web-is-not-enough/",
   "comments": [
     {
-      "id": "fd0929337364b7fc",
+      "id": "a089d3ba17297ad7",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
@@ -15,38 +15,15 @@
         "markdown": "",
         "html": ""
       },
-      "submitted": "2026-03-29T00:38:08.000Z",
-      "addressHash": null,
+      "submitted": "2026-04-08T13:34:20.000Z",
       "inReplyTo": null,
       "url": null,
       "migrated": true,
-      "origin": "https://indieweb.social/users/andrewshell/statuses/116309667885246286/activity",
+      "origin": "https://indieweb.social/users/andrewshell/statuses/116369343141563904/activity",
       "actor": "https://indieweb.social/users/andrewshell"
     },
     {
-      "id": "c7389b2aabf5ac22",
-      "source": "activitypub",
-      "kind": "like",
-      "status": "approved",
-      "author": {
-        "name": "CodeByJeff",
-        "url": "https://hachyderm.io/@codebyjeff",
-        "avatar": "https://media.hachyderm.io/accounts/avatars/109/243/702/425/501/534/original/c2606a1583a00d2e.jpg"
-      },
-      "content": {
-        "markdown": "",
-        "html": ""
-      },
-      "submitted": "2026-03-29T01:04:27.000Z",
-      "addressHash": null,
-      "inReplyTo": null,
-      "url": null,
-      "migrated": true,
-      "origin": "https://hachyderm.io/users/codebyjeff#likes/19589734",
-      "actor": "https://hachyderm.io/users/codebyjeff"
-    },
-    {
-      "id": "481243bee20570a7",
+      "id": "7b3a83f1d0301604",
       "source": "activitypub",
       "kind": "boost",
       "status": "approved",
@@ -59,13 +36,33 @@
         "markdown": "",
         "html": ""
       },
-      "submitted": "2026-03-29T01:21:30.000Z",
-      "addressHash": null,
+      "submitted": "2026-04-08T20:52:32.000Z",
       "inReplyTo": null,
       "url": null,
       "migrated": true,
-      "origin": "https://hachyderm.io/users/codebyjeff/statuses/116309838444071294/activity",
+      "origin": "https://hachyderm.io/users/codebyjeff/statuses/116371066219362852/activity",
       "actor": "https://hachyderm.io/users/codebyjeff"
+    },
+    {
+      "id": "6909642574d2c29a",
+      "source": "activitypub",
+      "kind": "like",
+      "status": "approved",
+      "author": {
+        "name": "James",
+        "url": "https://mastodon.social/@nonzerosumjames",
+        "avatar": "https://files.mastodon.social/accounts/avatars/110/635/833/467/728/192/original/6542e1173d7de345.png"
+      },
+      "content": {
+        "markdown": "",
+        "html": ""
+      },
+      "submitted": "2026-04-09T03:30:58.000Z",
+      "inReplyTo": null,
+      "url": null,
+      "migrated": true,
+      "origin": "https://mastodon.social/users/nonzerosumjames#likes/286751565",
+      "actor": "https://mastodon.social/users/nonzerosumjames"
     }
   ]
 }

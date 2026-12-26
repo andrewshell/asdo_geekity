@@ -16,7 +16,6 @@
         "html": ""
       },
       "submitted": "2026-07-05T14:31:51.000Z",
-      "addressHash": null,
       "inReplyTo": null,
       "url": null,
       "migrated": true,
@@ -38,7 +37,6 @@
         "html": ""
       },
       "submitted": "2026-07-05T14:31:52.000Z",
-      "addressHash": null,
       "inReplyTo": null,
       "url": null,
       "migrated": true,
@@ -60,7 +58,6 @@
         "html": "<p>[…] thinking a lot about where I want to go after the first round of new functionality. I noticed that Andrew Shell came out with a new version of his open source rssCloud hub server, which we use here, that now […]</p>\n"
       },
       "submitted": "2026-07-06T15:56:00.000Z",
-      "addressHash": null,
       "inReplyTo": null,
       "url": "https://daveverse.org/2026/07/06/the-web-is-about-interop/",
       "migrated": true,

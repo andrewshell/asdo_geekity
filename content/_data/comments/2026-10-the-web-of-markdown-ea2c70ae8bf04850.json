@@ -16,7 +16,6 @@
         "html": ""
       },
       "submitted": "2026-10-07T23:06:18.000Z",
-      "addressHash": null,
       "inReplyTo": null,
       "url": null,
       "migrated": true,
@@ -38,7 +37,6 @@
         "html": ""
       },
       "submitted": "2026-10-07T23:20:39.000Z",
-      "addressHash": null,
       "inReplyTo": null,
       "url": null,
       "migrated": true,
@@ -60,7 +58,6 @@
         "html": ""
       },
       "submitted": "2026-10-07T23:26:06.000Z",
-      "addressHash": null,
       "inReplyTo": null,
       "url": null,
       "migrated": true,
@@ -82,7 +79,6 @@
         "html": ""
       },
       "submitted": "2026-10-08T04:41:02.000Z",
-      "addressHash": null,
       "inReplyTo": null,
       "url": null,
       "migrated": true,
@@ -104,7 +100,6 @@
         "html": ""
       },
       "submitted": "2026-10-08T08:51:09.000Z",
-      "addressHash": null,
       "inReplyTo": null,
       "url": null,
       "migrated": true,
@@ -126,7 +121,6 @@
         "html": "<p>Indeed it kind of already exists Implemented this for my indiekit blog but only for Articles post type rmendes.net/llms.txt</p>\n<p>Also added an AI transparency JSON-LD custom property that declare if AI was used per post</p>\n<p>Also integrated with my Plume Micropub Browser extension</p>\n"
       },
       "submitted": "2026-10-08T11:33:50.000Z",
-      "addressHash": null,
       "inReplyTo": null,
       "url": "https://rmendes.net/replies/2026/10/08/d8763",
       "migrated": true,
@@ -147,7 +141,6 @@
         "html": "<p>Thanks for picking up the ball here Andrew. I love the look, but I want it to run without Chrome. And I want all the affordances -- Bookmarks, History, connection to a search engine (but only if they can produce Markdown pages). I want to start the migration away from Chrome. A lot of people love this idea, I've been hearing from them. And then we're going to need Markdown-only blogging software, and there's already a good start there with all the Tools for Thought products that work in Markdown.</p>\n"
       },
       "submitted": "2026-10-08T13:50:48.000Z",
-      "addressHash": null,
       "inReplyTo": null,
       "url": null,
       "migrated": true
@@ -167,7 +160,6 @@
         "html": "<p>Thanks Dave! Right now this is just a web app so you can eliminate Chrome by using Firefox or Safari. :-)</p>\n<p>This bootstrap can be used on any desktop or a phone right now. Creating a native app next would be a fun project but this gives people a way to browse the web of markdown and it's already shown me a bunch of places where my markdown wasn't up to par.</p>\n"
       },
       "submitted": "2026-10-08T14:37:00.000Z",
-      "addressHash": null,
       "inReplyTo": "930bfa9961aed683",
       "url": null,
       "migrated": true,
@@ -188,7 +180,6 @@
         "html": "<p>THIS is how i want to read the web -and publish to it. Q: is there a simple way to configure WordPress to output Markdown versions of any / all pages on request, i wonder?</p>\n"
       },
       "submitted": "2026-10-08T15:01:56.000Z",
-      "addressHash": null,
       "inReplyTo": null,
       "url": null,
       "migrated": true
@@ -208,7 +199,6 @@
         "html": "<p>I would *so* go for this.</p>\n"
       },
       "submitted": "2026-10-08T16:20:42.000Z",
-      "addressHash": null,
       "inReplyTo": null,
       "url": null,
       "migrated": true
@@ -228,7 +218,6 @@
         "html": "<p>One can in theory do this on their own site with a rewrite rule that rewrites '/doc.md' to a php or python cgi script '/mdrender.php?src=doc.md' that renders the markdown as HTML.</p>\n"
       },
       "submitted": "2026-10-08T16:24:17.000Z",
-      "addressHash": null,
       "inReplyTo": null,
       "url": null,
       "migrated": true
@@ -248,7 +237,6 @@
         "html": "<p>Yes, I'm using the <a href=\"https://wordpress.org/plugins/mescio-for-agents/\" rel=\"nofollow ugc\">Mescio for Agents</a> plugin. It leaves something to be desired, but overall not too bad.</p>\n"
       },
       "submitted": "2026-10-08T16:27:30.000Z",
-      "addressHash": null,
       "inReplyTo": "65a25a059130ef56",
       "url": null,
       "migrated": true,
@@ -269,7 +257,6 @@
         "html": "<p>Hi Andrew, I posted a native rendering of your Markdown blog on X at <a href=\"https://x.com/jy/status/2110438661900714103\" rel=\"nofollow ugc\">https://x.com/jy/status/2110438661900714103</a></p>\n"
       },
       "submitted": "2026-10-14T19:08:42.000Z",
-      "addressHash": null,
       "inReplyTo": null,
       "url": "https://jy.blogwarp.com/comments/01m4xx27b00r4ftn4gmk0ms847",
       "migrated": true,
@@ -290,7 +277,6 @@
         "html": "<p>Thanks for making me aware of this idea! As a first step I made all my web pages emit markdown and it works in your browser beautifully.</p>\n"
       },
       "submitted": "2026-10-16T17:28:33.000Z",
-      "addressHash": null,
       "inReplyTo": null,
       "url": null,
       "migrated": true
@@ -310,7 +296,6 @@
         "html": "<p>Awesome!</p>\n"
       },
       "submitted": "2026-10-16T17:36:41.000Z",
-      "addressHash": null,
       "inReplyTo": "490dc25e42bf22e9",
       "url": null,
       "migrated": true,
@@ -331,7 +316,6 @@
         "html": "<p>Andrew I was just re-reading this and the note about my blogroll really stood out to me. It gave me a feeling of a little community starting up there. I put up something with no idea how it will be used, and then a couple of years later Andrew was looking for other sites that supported Markdown and the blogroll helped, because of standard formats you could plug it into your software.</p>\n"
       },
       "submitted": "2026-10-20T22:43:02.152Z",
-      "addressHash": "31b18c275ee4e5c7d8d8726231bd4819",
       "inReplyTo": null,
       "url": null
     }
