@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "id": "278c32e2-c2e7-496d-9d5d-38c6eaecf555",
+    "quote": "https://mastodon.social/users/RonJeffries/statuses/117621452077070931",
+    "post": "https://andrewshell.org/2026/11/this-article-does-a-good/",
+    "request": "https://mastodon.social/users/RonJeffries/quote_requests/3e389eb4-e1ef-4441-a534-548b732baa07",
+    "actor": "https://mastodon.social/users/RonJeffries",
+    "authorizedAt": "2026-12-27T18:35:49.294Z"
+  }
+]

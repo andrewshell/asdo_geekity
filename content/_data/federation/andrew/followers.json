@@ -98,5 +98,15 @@
     "iconUrl": "https://masto.es/system/accounts/avatars/115/018/770/786/502/468/original/76168be119397fd5.jpeg",
     "url": "https://masto.es/@crul",
     "followedAt": "2026-11-15T15:56:35.576Z"
+  },
+  {
+    "actorId": "https://dobbs.town/users/andrewshell",
+    "inboxId": "https://dobbs.town/users/andrewshell/inbox",
+    "sharedInboxId": "https://dobbs.town/inbox",
+    "handle": "@andrewshell@dobbs.town",
+    "name": "Andrew Shell",
+    "iconUrl": "https://cdn.masto.host/dobbstown/accounts/avatars/000/001/161/original/b107e23cc2cefbfe.jpeg",
+    "url": "https://dobbs.town/@andrewshell",
+    "followedAt": "2026-12-27T18:32:23.882Z"
   }
 ]
